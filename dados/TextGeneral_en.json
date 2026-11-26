@@ -1,0 +1,812 @@
+{
+  "items": [
+    {
+      "key": "startgame",
+      "value": "Bora!"
+    },
+    {
+      "key": "continue",
+      "value": "Continuar"
+    },
+    {
+      "key": "settings",
+      "value": "Configurações"
+    },
+    {
+      "key": "quit",
+      "value": "Sair"
+    },
+    {
+      "key": "gameplay",
+      "value": "Jogabilidade"
+    },
+    {
+      "key": "savegame",
+      "value": "Save"
+    },
+    {
+      "key": "kbm",
+      "value": "Teclado e mouse"
+    },
+    {
+      "key": "controller",
+      "value": "Controle"
+    },
+    {
+      "key": "graphics",
+      "value": "Gráficos"
+    },
+    {
+      "key": "audio",
+      "value": "Áudio"
+    },
+    {
+      "key": "volume_master",
+      "value": "Geral"
+    },
+    {
+      "key": "volume_sfx",
+      "value": "Efeitos sonoros"
+    },
+    {
+      "key": "volume_music",
+      "value": "Música"
+    },
+    {
+      "key": "volume_environment",
+      "value": "Ambiente"
+    },
+    {
+      "key": "graphics_resolution",
+      "value": "Resolução"
+    },
+    {
+      "key": "graphics_fullscreenmode",
+      "value": "Modo de tela cheia"
+    },
+    {
+      "key": "graphics_vsync",
+      "value": "V-sync"
+    },
+    {
+      "key": "graphics_texture_quality",
+      "value": "Qualidade das texturas"
+    },
+    {
+      "key": "graphics_shadow_quality",
+      "value": "Qualidade das sombras"
+    },
+    {
+      "key": "graphics_aa_quality",
+      "value": "Antisserrilhamento"
+    },
+    {
+      "key": "graphics_level_of_detail",
+      "value": "Nível de detalhe"
+    },
+    {
+      "key": "graphics_soft_particles",
+      "value": "Partículas suaves"
+    },
+    {
+      "key": "graphics_max_framerate",
+      "value": "Taxa de quadros máx."
+    },
+    {
+      "key": "gameplay_language",
+      "value": "Idioma"
+    },
+    {
+      "key": "gameplay_language_en",
+      "value": "Inglês"
+    },
+    {
+      "key": "gameplay_language_jp",
+      "value": "日本語"
+    },
+    {
+      "key": "gameplay_camera_fov",
+      "value": "Campo de visão da câmera"
+    },
+    {
+      "key": "gameplay_camera_sensitivity",
+      "value": "Sensibilidade da câmera"
+    },
+    {
+      "key": "option_on",
+      "value": "Ligado"
+    },
+    {
+      "key": "option_off",
+      "value": "Desligado"
+    },
+    {
+      "key": "option_off",
+      "value": "Desligado"
+    },
+    {
+      "key": "option_very_low",
+      "value": "Muito baixo"
+    },
+    {
+      "key": "option_low",
+      "value": "Baixo"
+    },
+    {
+      "key": "option_medium",
+      "value": "Médio"
+    },
+    {
+      "key": "option_high",
+      "value": "Alto"
+    },
+    {
+      "key": "option_very_high",
+      "value": "Muito alto"
+    },
+    {
+      "key": "option_fullscreen",
+      "value": "Tela cheia"
+    },
+    {
+      "key": "option_fullscreen_windowed",
+      "value": "Janela em tela cheia"
+    },
+    {
+      "key": "option_maximized_window",
+      "value": "Janela maximizada"
+    },
+    {
+      "key": "option_windowed",
+      "value": "Janela"
+    },
+    {
+      "key": "option_action_navigate",
+      "value": "Navegar"
+    },
+    {
+      "key": "option_action_select",
+      "value": "Confirmar"
+    },
+    {
+      "key": "option_action_cancel",
+      "value": "Voltar"
+    },
+    {
+      "key": "option_action_open_menu",
+      "value": "Fechar"
+    },
+    {
+      "key": "option_action_close_menu",
+      "value": "Fechar"
+    },
+    {
+      "key": "option_action_default_setting",
+      "value": "Restaurar padrão"
+    },
+    {
+      "key": "savegame_delete",
+      "value": "Apagar save"
+    },
+    {
+      "key": "savegame_delete_desc",
+      "value": "Se quiser apagar seu progresso até agora e começar um jogo novo, aperte o botão \"Apagar save\"."
+    },
+    {
+      "key": "savegame_delete_confirm",
+      "value": "Tem certeza de que quer apagar seu progresso e começar um jogo novo?"
+    },
+    {
+      "key": "button_forward",
+      "value": "Frente"
+    },
+    {
+      "key": "button_backwards",
+      "value": "Trás"
+    },
+    {
+      "key": "button_right",
+      "value": "Direita"
+    },
+    {
+      "key": "button_left",
+      "value": "Esquerda"
+    },
+    {
+      "key": "button_gamepad_move",
+      "value": "Mover"
+    },
+    {
+      "key": "button_gamepad_look",
+      "value": "Olhar"
+    },
+    {
+      "key": "button_jump",
+      "value": "Pular"
+    },
+    {
+      "key": "button_dive",
+      "value": "Mergulhar"
+    },
+    {
+      "key": "button_action",
+      "value": "Ação"
+    },
+    {
+      "key": "button_center_camera",
+      "value": "Centralizar câmera"
+    },
+    {
+      "key": "button_hud",
+      "value": "Mostrar HUD"
+    },
+    {
+      "key": "button_letter",
+      "value": "Mostrar cartas"
+    },
+    {
+      "key": "talk",
+      "value": "Falar"
+    },
+    {
+      "key": "inspect",
+      "value": "Examinar"
+    },
+    {
+      "key": "close",
+      "value": "Fechar"
+    },
+    {
+      "key": "hide",
+      "value": "Ocultar"
+    },
+    {
+      "key": "loading",
+      "value": "Carregando"
+    },
+    {
+      "key": "jump",
+      "value": "Pular"
+    },
+    {
+      "key": "move",
+      "value": "Mover"
+    },
+    {
+      "key": "break",
+      "value": "Frear"
+    },
+    {
+      "key": "putback",
+      "value": "Guardar"
+    },
+    {
+      "key": "TakeTrain",
+      "value": "Ir"
+    },
+    {
+      "key": "DontTaketrain",
+      "value": "Parar"
+    },
+    {
+      "key": "Home",
+      "value": "Início"
+    },
+    {
+      "key": "Hairball City",
+      "value": "Hairball City"
+    },
+    {
+      "key": "Trash Kingdom",
+      "value": "Turbine Town"
+    },
+    {
+      "key": "Salmon Creek Forest",
+      "value": "Salmon Creek Forest"
+    },
+    {
+      "key": "Public Pool",
+      "value": "Public Pool"
+    },
+    {
+      "key": "The Bathhouse",
+      "value": "The Bathhouse"
+    },
+    {
+      "key": "Tadpole HQ",
+      "value": "Tadpole HQ"
+    },
+    {
+      "key": "Garys Garden",
+      "value": "Gary's Garden"
+    },
+    {
+      "key": "hamsterballStop",
+      "value": "Voltar"
+    },
+    {
+      "key": "ToStart",
+      "value": "Voltar ao trem"
+    },
+    {
+      "key": "notification",
+      "value": "Você conseguiu! \nVenha falar comigo para pegar sua recompensa."
+    },
+    {
+      "key": "CoastGaurd",
+      "value": "##nameHasselhop;##nikoimg5;Não ouse..."
+    },
+    {
+      "key": "CassetteCoinCantBuy",
+      "value": "##nameMitch;##nikoimg1;Volte aqui quando tiver pelo menos 5 fitas!"
+    },
+    {
+      "key": "CassetteCoinNotBought",
+      "value": "##nameMitch;##nikoimg1;Ei, você! ##newbox;Quer trocar 5 fitas por 1 moeda? ##addinput:Não!;skip0; ##addinput:Sim, por favor!;skip1; ##newbox;Beleza, talvez depois. ##end;##newbox; Beleza, fechado! ##fx0;"
+    },
+    {
+      "key": "CassetteCoinBought",
+      "value": "##nameMitch;##nikoimg1;Música me deixa com a sensação boa!"
+    },
+    {
+      "key": "CassetteCoinCantBuy2",
+      "value": "##nameMai;##nikoimg1;Volte aqui quando tiver pelo menos 5 fitas!"
+    },
+    {
+      "key": "CassetteCoinNotBought2",
+      "value": "##nameMai;##nikoimg1;Ei ei ei! ##newbox;Quer trocar 5 fitas por 1 moeda? ##addinput:Não!;skip0; ##addinput:Sim, por favor!;skip1; ##newbox;Beleza, talvez depois. ##end;##newbox; Beleza, fechado! ##fx0;"
+    },
+    {
+      "key": "CassetteCoinBought2",
+      "value": "##nameMai;##nikoimg1;Música é a minha vida!"
+    },
+    {
+      "key": "ArcadeQuest",
+      "value": "##nameBlippy;Alguém jogou uma moeda  ##fx0;ENORME dentro de mim. ##newbox;Estou com dor de barriga. ##newbox;Dá pra tirar? ##newbox;Mergulhe em mim pra achar."
+    },
+    {
+      "key": "ArcadePost",
+      "value": "##nameBlippy;Muito obrigado! ##newbox;##fx0;Piu piu"
+    },
+    {
+      "key": "ArcadeBoneQuest",
+      "value": "##nameBlippy;Alguém jogou uma moeda  ##fx0;ENORME dentro de mim. ##newbox;Estou com dor de barriga. ##newbox;Dá pra tirar? ##newbox;Mergulhe em mim pra achar."
+    },
+    {
+      "key": "ArcadeBonePost",
+      "value": "##nameBlippy;Muito obrigado! ##newbox;##fx0;Piu piu"
+    },
+    {
+      "key": "dogeBoneQuest",
+      "value": "##nameBone Dog;Ache todos os  O S S O S  e eu te mostro moeda! ##newbox;##fx0;*Sons de cachorro feliz*"
+    },
+    {
+      "key": "dogeBonePost",
+      "value": "##nameBone Dog;Tchan! Aqui está moeda. ##newbox;##fx0;*Sons de cachorro muito feliz*"
+    },
+    {
+      "key": "pepperRandom1",
+      "value": "##namePepper;Sem saber o que fazer? ##newbox;Que tal ver o que está rolando ali? ##cam1;"
+    },
+    {
+      "key": "pepperRandom2",
+      "value": "##namePepper;##talkerimg7;Hmmm . . . ##newbox;O que fazer? O que fazer? ##newbox;Talvez tenha algo pra fazer ali? ##cam1;"
+    },
+    {
+      "key": "pepperRandom3",
+      "value": "##namePepper;##talkerimg9;Batendo o ponto, é? ##newbox;Que tal dar uma olhada nisso? ##cam1;"
+    },
+    {
+      "key": "pepperRandom4",
+      "value": "##namePepper;##talkerimg4;Hora de pôr a mão na massa! ##newbox;Deve ter algo pra fazer. ##cam1;"
+    },
+    {
+      "key": "pepperRandom5",
+      "value": "##namePepper;##talkerimg6;Olha! ##talkerimg4;Te fiz olhar, né? ##newbox;##talkerimg0;É porque tem algo pra fazer ali. ##cam1;"
+    },
+    {
+      "key": "pepperRandom6",
+      "value": "##namePepper;##talkerimg6;Você nem imagina como estou feliz de te ver. ##newbox;##talkerimg2;E você, está feliz de ver isso? ##newbox;##talkerimg0;Vá fazer amizade ali. ##cam1;"
+    },
+    {
+      "key": "pepperRandom7",
+      "value": "##namePepper;##talkerimg8;Ribbit ribbit ribbit, ribbit ribbit. ##newbox;##talkerimg2;Ha, tô só zoando. ##newbox;##talkerimg0;Mas vá ver o que está coaxando ali. ##cam1;"
+    },
+    {
+      "key": "pepperRandom8",
+      "value": "##namePepper;##talkerimg7;É um pássaro? É um avião? ##newbox;##talkerimg5;Não! ##newbox;É algo pra você fazer! ##cam1;"
+    },
+    {
+      "key": "pepperRandom9",
+      "value": "##namePepper;##talkerimg4;Terra à vista! ##newbox;##talkerimg9;Mas aquilo não é terra. ##newbox;##talkerimg5;É trabalho, camarada! ##cam1;"
+    },
+    {
+      "key": "pepperGotAllCoins",
+      "value": "##namePepper;Nossa! ##newbox;Não sobrou nenhuma moeda pra ganhar aqui. ##newbox;Ótimo trabalho! ##newbox;Dê uma olhada no quadro pra ver se deixou passar algo."
+    },
+    {
+      "key": "DustanFirstTime",
+      "value": "##nameDustan;##nikoimg2; . . . ##newbox;O que você está fazendo aqui em cima? ##newbox;Estou procurando lugares que só eu consigo alcançar.  ##newbox;Achei que tinha encontrado. Mas você também está aqui. ##newbox;Suponho que isso faça de você meu ##fx0;##talkerimg1;rival. ##newbox;##talkerimg0;Bem jogado, rival. Que nos encontremos de novo. ##nikoimg3;##newbox;Isto é pra você."
+    },
+    {
+      "key": "waveTrigger",
+      "value": "É uma lista de números de telefone! ##newbox;Mandar mensagem? ##addinput:Sim;skip0; ##addinput:É!;skip0; ##addinput:Simzão;skip0; ##addinput:Aham;skip0; ##newbox;##fx1;. . . ##newbox;Boas notícias! ##newbox;O pessoal está agradecendo por você ter consertado os trilhos do trem. ##newbox;Graças a você, mais gente pode usar o trem. ##newbox;As ilhas que você visitou agora têm mais coisas pra fazer! ##newbox;##cam1;Vá para outras ilhas entrando no trem. ##newbox;Piuí! ##fx0;"
+    },
+    {
+      "key": "letter1",
+      "value": "Que droga. É como se eu fosse um fantasma. Nada do que eu falo tem resposta. Eles acham que eu sou maluco. Talvez eu seja um pouco maluco, mas isso é problema deles, pra ser sincero. \n-Niko"
+    },
+    {
+      "key": "letter2",
+      "value": "Estou aos poucos percebendo que preciso ir embora, e logo. Mas pra onde? Acho que tem muitas opções. Dormir na floresta debaixo de uma pilha de gravetos parece mais aconchegante do que isto aqui. \n-Niko"
+    },
+    {
+      "key": "letter3",
+      "value": "Meus pais são l o u c o s. As coisas que eles sugerem saíram direto da boca de um vilão de quadrinhos. Qual é a próxima? Vão me jogar num tanque cheio de tubarões? Tenho certeza de que tubarões seriam companhia melhor que vocês dois. \n-Niko"
+    },
+    {
+      "key": "letter4",
+      "value": "Estou tão sozinho. Meus pais me trancaram no quarto. Mandar estas mensagens é a única comunicação que tenho. Não que eu espere muita resposta. \n-Niko"
+    },
+    {
+      "key": "letter5",
+      "value": "Sara, sei que você provavelmente não vai receber isto, mas vale a tentativa. \nDeve estar se perguntando onde eu andei. Bom, as coisas ficaram meio complicadas. \nPreciso sair daqui, mas ainda não sei como. Vou dar um jeito. \nPor enquanto, sinto sua falta. \n-Niko"
+    },
+    {
+      "key": "letter6",
+      "value": "Hoje é o dia mais empolgante e mais assustador da minha vida. Finalmente estou indo embora. \nCom muita ajuda da Sara, e uma atuação impecável da minha parte, consegui escapar. \nEsta será minha última mensagem na garrafa, porque acabei de ganhar meu próprio celular! \nAdeus, vida antiga. Vou sentir sua falta, acho. \n-Niko"
+    },
+    {
+      "key": "letter7",
+      "value": "Sinto sua falta, Niko!! Achei algumas das suas garrafas. Tudo isso é um SACO!! >:( \nTenho perguntado por aí de todo jeito que sei. \nQuando você conseguir escapar, venha me ver! Estou bolando um plano de fuga incrível. \nVocê é o melhor, Niko. Não esqueça disso. <3 \n-Sara"
+    },
+    {
+      "key": "letter8",
+      "value": "OI, GENTE!! Meu amigo Niko precisa de um lugar novo pra morar. Se souberem de algum barato, me liguem. Merci beaucoup!! >:) \n-Sara"
+    },
+    {
+      "key": "letter9",
+      "value": "OI, GENTE!! Meu amigo Niko está procurando emprego. Ele é bom basicamente em tudo. Vão contratar!! Senão . . .  >:) \n-Sara"
+    },
+    {
+      "key": "letter10",
+      "value": "Ok, vou precisar de ajuda. Comprei esta gravata de clipe, que no anúncio dizia ser ''a coisa mais fácil de usar do mundo!'' Pois não é. \nObs.: Tirando meus óculos, estou pelado (Tudo bem, sou um sapo). \nAlguém tem alguma dica de como eu posso usar isto? \n-Pepper"
+    },
+    {
+      "key": "letter11",
+      "value": "É hora da moda! Vou precisar de conselhos. \nQuais óculos dizem ''sério'', mas também ''acessível''. \nJá experimentei uns cem pares, mas todos só gritam “sapo de óculos”. O que eu faço? \n-Pepper"
+    },
+    {
+      "key": "letter12",
+      "value": "Tenho tentado dar uma incrementada nas minhas manhãs fazendo arte de cappuccino. Parecia uma ótima forma de começar o dia . . . \nPor que ninguém me avisou que era difícil?! \nToda vez acaba parecendo uma bola de lama. Alguém indica bons tutoriais? \n-Pepper"
+    },
+    {
+      "key": "noteTravis",
+      "value": "QUÊÊÊ? \nVenha falar comigo pra pegar seu prêmio!"
+    },
+    {
+      "key": "noteTrixie",
+      "value": "UAU UAU UAU! \nVenha falar comigo pra pegar seu prêmio!"
+    },
+    {
+      "key": "noteGabi",
+      "value": "Hã? Você conseguiu?\nVenha falar comigo para pegar sua recompensa."
+    },
+    {
+      "key": "notePeli",
+      "value": "Hã? O vento voltou?\nVenha falar comigo para pegar sua recompensa."
+    },
+    {
+      "key": "noteBlessley",
+      "value": "Trabalho incrível, querido!\nVenha falar comigo, tenho uma coisinha pra você."
+    },
+    {
+      "key": "noteGamer",
+      "value": "COMO VOCÊ FEZ ISSO?\nVenha falar comigo pra pegar seu espólio!"
+    },
+    {
+      "key": "noteMoomy",
+      "value": "Você achou todas as sementes de girassol!\nVenha falar comigo para pegar sua recompensa."
+    },
+    {
+      "key": "noteNina",
+      "value": "Lindo!!! \nVenha falar comigo pra pegar uma grana."
+    },
+    {
+      "key": "noteFrogReward",
+      "value": "Tenho uma recompensa pra você. \nVenha buscar!"
+    },
+    {
+      "key": "noteFrogBucket",
+      "value": "Ei! \nPode me ajudar? \nEstou na frente do trem."
+    },
+    {
+      "key": "noteDispatcher",
+      "value": "Você tem moedas suficientes.\nFale comigo quando estiver pronto."
+    },
+    {
+      "key": "notePepperAlmostEnough",
+      "value": "Só mais uma moeda! \nSe não souber o que fazer,\nfale comigo."
+    },
+    {
+      "key": "notePepperAssist",
+      "value": "Com dificuldade, é? \nVenha falar comigo pra pegar uma dica!"
+    },
+    {
+      "key": "endingThankyou",
+      "value": "Obrigado por jogar!"
+    },
+    {
+      "key": "theEnd",
+      "value": "Fim"
+    },
+    {
+      "key": "monthFrogParty",
+      "value": "##nameInfo frog;Ei, você! Já ouviu falar do funcionário do mês? ##newbox;Dê uma olhada lá na Tadpole HQ! ##newbox;Ribbit Ribbit!"
+    },
+    {
+      "key": "nikoHBCSnack",
+      "value": "##nikoimg6;Hmmm, eu amar lanchinho . . ."
+    },
+    {
+      "key": "nikoHBCSticky",
+      "value": "##nikoimg9;Estas caixas estão bem grudentas de tanto refrigerante que carregaram."
+    },
+    {
+      "key": "nikoHBCSticky",
+      "value": "##nikoimg9;Estas caixas estão bem grudentas de tanto refrigerante que carregaram."
+    },
+    {
+      "key": "nikoHBCBench",
+      "value": "##nikoimg7;Este banco está posicionado perfeitamente pra curtir uma sombra! ##newbox;##nikoimg2;Preciso sentar e ver como está meu bichinho virtual. ##newbox;(Se eu ficar em cima de um banco por um tempo, eu sento)"
+    },
+    {
+      "key": "nikoHBCStatue",
+      "value": "##nikoimg9;O site da Tadpole Inc. mencionou que existe um rei sapo . . . ##newbox;Ele deve comandar a empresa. ##newbox;Acho que é um figurão."
+    },
+    {
+      "key": "nikoHBCHarbor",
+      "value": "##nikoimg2;Acho que é aqui que os navios atracam. ##newbox;##nikoimg9;Parece que a maioria entrega mais refrigerante. ##newbox;Tem muita gente borbulhante por aqui."
+    },
+    {
+      "key": "nikoTTHaring",
+      "value": "##nikoimg5;Que diabos aquele sapo está fazendo? ##newbox;##nikoimg9;É isso que chamam de 'haring happen'?"
+    },
+    {
+      "key": "nikoTTGate",
+      "value": "##nikoimg9;Este portão tem uma vibe ruim. ##newbox;Acho melhor não passar por ele."
+    },
+    {
+      "key": "nikoSpacefrogs",
+      "value": "##nikoimg5;S s sss . . . ##newbox;##fx0;SAPOS ESPACIAIS? ##newbox;##nikoimg8;Acho melhor não incomodar. ##newbox;##nikoimg0;Parece que vieram em paz."
+    },
+    {
+      "key": "nikoTTCollider",
+      "value": "##nikoimg5;Andar nesses blocos de concreto é bem estranho. ##newbox;Acho que um monte de cubos girados aleatoriamente não dá bons colisores . . ."
+    },
+    {
+      "key": "nikoTTTown",
+      "value": "##nikoimg2;Então esta é Turbine Town. ##newbox;É até meio charmosa, de certo modo . . ."
+    },
+    {
+      "key": "nikoMoneySmell",
+      "value": "##nikoimg8;Esta caverna é bem escura e assustadora. ##newbox;Mas . . . ##newbox;##nikoimg6;*Fungada fungada* ##newbox;##nikoimg7;Acho que estou sentindo cheiro de dinheiro!"
+    },
+    {
+      "key": "nikoSCFall",
+      "value": "##nikoimg2;Ou o outono chegou . . . ##newbox;##nikoimg6;Ou estas árvores só estão se achando."
+    },
+    {
+      "key": "nikoSCRocks",
+      "value": "##nikoimg9;Nada aqui, nada . . . ##newbox;##nikoimg8;ugh . . . ##newbox;Isto é uma pedra no sapato."
+    },
+    {
+      "key": "nikoPP2D",
+      "value": "##nikoimg3;Este estilo de jogo combina muito com a minha aparência. ##newbox;##nikoimg9;Será por quê?"
+    },
+    {
+      "key": "nikoPPBath",
+      "value": "##nikoimg9;Aqueles prédios parecem majestosos. ##newbox;Está nevando lá?"
+    },
+    {
+      "key": "nikoBHButton",
+      "value": "##nikoimg2;Acho que ouvi um barulho vindo do prédio principal . . . ##newbox;##cam1;Foi aquele ar-condicionado?"
+    },
+    {
+      "key": "nikoBHMaintain",
+      "value": "##nikoimg2;Parece um prédio de manutenção. ##newbox;Eles devem ter muita coisa pra manter."
+    },
+    {
+      "key": "nikoBHNinja",
+      "value": "##nikoimg9;Acho que não posso estar aqui em cima. ##newbox;##nikoimg3;Toda essa furtividade me faz sentir um ninja . . . ##newbox;##nikoimg5;Ou um criminoso."
+    },
+    {
+      "key": "nikoBHEcho",
+      "value": "##nameNiko;##nikoimg7;OLÁ!  olá   olá     olá ##newbox;HAHA DEVE SER A MINHA PRÓPRIA VOZ ECOANDO PELO TÚNEL! . . .  ##nikoimg3;##newbox;. . .  ##newbox;. . . ##newbox;##nikoimg5;Eu eu não ouvi dessa vez . . . ##fx0;"
+    },
+    {
+      "key": "nikoBHGold",
+      "value": "Também vêm em dourado? ##newbox;Aposto que é só uma camada fina cobrindo o tesouro de verdade . . . ##newbox;Chocolate!"
+    },
+    {
+      "key": "nikoBHMainBuilding",
+      "value": "É lindo . . . ##newbox;O cheiro também é bom. ##newbox;Como um buquê de flores e ervas navegando numa brisa suave."
+    },
+    {
+      "key": "nikoBHHaiku",
+      "value": "##nikoimg6;Pegadas na neve ##newbox;São uma doce lembrança ##newbox;De uma juventude brincalhona"
+    },
+    {
+      "key": "nikoTPINightmare",
+      "value": "Já tive um pesadelo assim uma vez. ##newbox;Que bom saber que os sonhos se realizam."
+    },
+    {
+      "key": "inspectTPIPond",
+      "value": "##nameNiko;##nikoimg7;Festa na lagoa, festa na lagoa!! ##newbox;Vamos pirar e tomar umas bebidas adequadas à nossa idade!"
+    },
+    {
+      "key": "nikoPPVape",
+      "value": "##nikoimg9;Que estranho . . . ##newbox;Cheira a algodão-doce."
+    },
+    {
+      "key": "Underhero",
+      "value": "##nameElizabeth IV;Eu disse pra virar à esquerda, garoto! ##newbox;Era pra gente estar relaxando numa piscina com algum outro personagem de participação especial. ##newbox;Mas agora estou congelando até o cabo!##newbox;##nameMasked Kid;##cam1;. . ."
+    },
+    {
+      "key": "Achievements",
+      "value": "Conquistas"
+    },
+    {
+      "key": "AchievementUnlock",
+      "value": "Conquista desbloqueada!"
+    },
+    {
+      "key": "nameFROG_FAN",
+      "value": "Fã de sapos"
+    },
+    {
+      "key": "descFROG_FAN",
+      "value": "Bateu em sapos 1000 vezes."
+    },
+    {
+      "key": "nameLOST_AT_SEA",
+      "value": "Perdido no mar"
+    },
+    {
+      "key": "descLOST_AT_SEA",
+      "value": "Tentou sair da ilha."
+    },
+    {
+      "key": "nameHOPELESS_ROMANTIC",
+      "value": "Romântico incurável"
+    },
+    {
+      "key": "descHOPELESS_ROMANTIC",
+      "value": "Achou todos os sapos Handsome."
+    },
+    {
+      "key": "nameEMLOYEE_OF_THE_MONTH",
+      "value": "Funcionário do mês!"
+    },
+    {
+      "key": "descEMLOYEE_OF_THE_MONTH",
+      "value": "Pegou todas as moedas."
+    },
+    {
+      "key": "nameBOTTLED_UP",
+      "value": "Engarrafado"
+    },
+    {
+      "key": "descBOTTLED_UP",
+      "value": "Achou todas as mensagens em garrafas."
+    },
+    {
+      "key": "nameVOLLEY_DREAMS",
+      "value": "Sonhos de vôlei"
+    },
+    {
+      "key": "descVOLLEY_DREAMS",
+      "value": "Fez 10 em todos os jogos de vôlei."
+    },
+    {
+      "key": "nameSNAIL_FASHION_SHOW",
+      "value": "Desfile de moda dos caracóis"
+    },
+    {
+      "key": "descSNAIL_FASHION_SHOW",
+      "value": "Pegou todas as roupas de caracol."
+    },
+    {
+      "key": "GarySender",
+      "value": "##name???; . . .  ##addinput:Não;skip1; ##addinput:Sim;skip0;##newbox;. . . ##fx0;  ##newbox;. . .  ##end;"
+    },
+    {
+      "key": "Gary0",
+      "value": "##nameGary;Olá! Prazer em conhecê-lo. ##newbox;Bem-vindo ao meu querido jardim. ##newbox;Ou pelo menos o que restou dele. ##newbox;Veja bem, com o passar dos anos, ##newbox;a maior parte afundou nas ondas. ##newbox;Você toparia ajudar uma velha alma? ##newbox;##cam1;Por favor, vá até lá e pegue aquela semente pra mim."
+    },
+    {
+      "key": "Gary1",
+      "value": "##nameGary;Maravilhoso! ##newbox;Parece que cada semente recuperada faz parte do meu jardim voltar à superfície. ##newbox;Vocês, jovens, têm muita energia, né? ##newbox;Não? ##newbox;Tudo bem. ##newbox;##cam1;Enfim, parece que outra semente surgiu ali."
+    },
+    {
+      "key": "Gary2",
+      "value": "##nameGary;Ah, que adorável! ##newbox;Você sabe mesmo como fazer uma velha alma sorrir. ##newbox;Este jardim significa o mundo pra mim. ##newbox;Existem poucas coisas que amo mais do que jardinagem. ##newbox;##cam1;Se meus velhos olhos não me enganam, há outra semente ali."
+    },
+    {
+      "key": "Gary3",
+      "value": "##nameGary;Eu vinha aqui todo dia, ##newbox;junto com minha filha Grace. ##newbox;Ela era tudo pra mim. ##newbox;Ela não gostava tanto de jardinagem quanto eu. ##newbox;Preferia desenhar as flores que encontrava pelo jardim. ##newbox;##cam1;Ah, outra semente ali."
+    },
+    {
+      "key": "Gary4",
+      "value": "##nameGary;Grace acabou encontrando o amor. ##newbox;E logo ela já não vinha mais sozinha ao jardim. ##newbox;Não consigo dizer o quanto sou abençoado por ter dois netos adoráveis. ##newbox;##cam1;Você está indo muito bem, mas ainda não terminamos."
+    },
+    {
+      "key": "Gary5",
+      "value": "##nameGary;Em certo momento, devido a uma grande tragédia, ##newbox;fiquei com a guarda das duas crianças. ##newbox;Se não fosse por elas, eu teria definhado de tristeza. ##newbox;. . . ##newbox;##cam1;. . ."
+    },
+    {
+      "key": "Gary6",
+      "value": "##nameGary;Meus netos pegaram gosto pela jardinagem. ##newbox;Ensinei tudo o que sei. ##newbox;Com o tempo, o mais velho dos dois é que estava me ensinando. ##newbox;##cam1;Mais do meu jardim está voltando pra nós."
+    },
+    {
+      "key": "Gary7",
+      "value": "##nameGary;Obrigado por aguentar as lengalengas de um velho. ##newbox;E por arriscar a vida pegando essas sementes! ##newbox;##cam1;Ho ho ho. Faltam só 3!"
+    },
+    {
+      "key": "Gary8",
+      "value": "##nameGary;Quase todo o meu jardim voltou. ##newbox;Isso é realmente emocionante! ##newbox;##cam1;Viu aquela parte subir agora há pouco?"
+    },
+    {
+      "key": "Gary9",
+      "value": "##nameGary;Só mais uma semente! ##newbox;##cam1;Use o canhão pra chegar lá. ##newbox;Mas . . . ##newbox;##cam0;antes de ir. ##newbox;Obrigado. ##newbox;Obrigado por tudo."
+    },
+    {
+      "key": "Gary10",
+      "value": "##nameGunter;##cam1;. . . ##newbox;##cam0;Eu não via este lugar desde que o vovô se foi. ##newbox;Está exatamente como me lembro. ##newbox;Vê-lo agora me enche de lembranças maravilhosas.  ##voice1;##newbox;##nameGabi;##cam2;Você é um destroço melancólico como sempre. ##newbox;Vou admitir, ##newbox;é bom ver o jardim do vovô de novo.  ##voice0;##newbox;##nameGunter;##cam0; Foi você que fez isso? ##newbox;Não acredito. ##newbox;Obrigado, Niko!  ##voice1;##newbox;##nameGabi;##cam2; Eu não demonstro gratidão com palavras. ##newbox;Eu demonstro com dinheiro, como uma pessoa normal."
+    },
+    {
+      "key": "GaryFrog1",
+      "value": "##nameDanger frog;Dizem que não se deve correr com tesouras. ##newbox;Mas e correr em direção a tesouras?"
+    },
+    {
+      "key": "GaryFrog2",
+      "value": "##nameBird;Piu piu!"
+    },
+    {
+      "key": "GaryFrog3",
+      "value": "##nameDream frog;Ontem à noite sonhei que um yeti estava me perseguindo. ##newbox;Ele gritava: ''Quando eu te pegar, vou te transformar numa pelúcia vendável!'' ##newbox;Desde então estou com medo demais de fechar os olhos."
+    },
+    {
+      "key": "GaryFrog4",
+      "value": "##nameSnip frog;Estas tesouras estão podando este jardim pra ele voltar à forma. ##newbox;Tente não ser podado também!"
+    },
+    {
+      "key": "GaryFrog5",
+      "value": "##nameFear frog;Consegui subir até aqui, mas estou com medo demais de descer! ##newbox;Aah!"
+    },
+    {
+      "key": "GaryFrog6",
+      "value": "##nameDance frog;Aquelas tesouras parecem estar dançando. ##newbox;Voltem ao trabalho, tesouras!!"
+    },
+    {
+      "key": "GaryFrog7",
+      "value": "##nameTourist frog;Esses jardins modernos não são nada amigáveis aos turistas. ##newbox;Quase me afoguei pra chegar aqui. ##newbox;Não que eu não saiba nadar!"
+    },
+    {
+      "key": "GaryFrog8",
+      "value": "##nameHungry frog;Dica de ouro: por mais fome que você tenha, não coma aquelas pétalas brancas. ##newbox;Dizem que têm um gosto horrível, ouvi de um amigo. ##newbox;Eu não sou comedor de folhas. Juro!"
+    },
+    {
+      "key": "GaryFrog9",
+      "value": "##nameHandsome frog;Mal sobrevivi passando por aquelas tesouras. ##newbox;Ou será que não? ##newbox;##fx0;##talkerimg1;Porque você deve ser um anjo!"
+    },
+    {
+      "key": "GaryFrog10",
+      "value": "##nameFlower frog;Não conte pra ninguém que eu colhi estas flores. ##newbox;Acho que não é permitido e ainda estou em liberdade condicional."
+    },
+    {
+      "key": "GaryFrog11",
+      "value": "##nameConspiracy frog;Você já conheceu o Pepper? ##newbox;Ele é um sapo como o resto de nós, mas não se chama 'algo-frog'. ##newbox;Não só isso, uma vez eu lambi ele e nem tem gosto de pimenta! ##newbox;Não fecha a conta. ##newbox;Simplesmente não fecha."
+    }
+  ]
+}

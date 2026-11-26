@@ -1,0 +1,332 @@
+{
+  "items": [
+    {
+      "key": "HairballCity",
+      "value": "Hairball City"
+    },
+    {
+      "key": "hbc",
+      "value": "##name; ##newbox; ##newbox; ##newbox; ##newbox; ##newbox;"
+    },
+    {
+      "key": "pepperMain",
+      "value": "##namePepper;##talkerimg5;Chegamos! ##newbox;##talkerimg4;Hairball City. ##newbox;##talkerimg0;Tem muita coisa pra fazer por aqui. ##newbox;##talkerimg7;E a gente precisa de um monte de moedas pra chegar ao próximo destino. ##newbox;##cam1;##talkerimg0;Acho que um bom começo é lá em cima. ##newbox;Aquele cara parece que não recusaria um amigo."
+    },
+    {
+      "key": "kioskNomoney",
+      "value": "##nameDispatcher;Quer ir pra Turbine Town? ##newbox;Tem um monte de lixo nos trilhos, então não vai rolar. ##newbox;Custa 5 moedas pra limpar."
+    },
+    {
+      "key": "kioskBuy",
+      "value": "##nameDispatcher;Quer ir pra Turbine Town? ##newbox;Custa 5 moedas pra limpar o lixo dos trilhos. ##addinput:Eu pago!;skip1; ##addinput:Nem pensar!;skip0; ##newbox;Beleza, até mais. ##end;##newbox; Que ótimo. ##fx1;  ##newbox; Vou te mandar pra Turbine Town agora mesmo. ##newbox;Até mais. ##newbox;##fx0;  "
+    },
+    {
+      "key": "kioskBought",
+      "value": "##nameDispatcher; Você pode ir pra Turbine Town quando quiser. ##newbox;É só pegar um trem e escolher o destino."
+    },
+    {
+      "key": "kioskNomoneySCF",
+      "value": "##nameDispatcher;Quer ir pra Salmon Creek Forest? ##newbox;Tem um monte de folhas nos trilhos, então não vai rolar. ##newbox;Custa 5 moedas pra limpar."
+    },
+    {
+      "key": "kioskBuySCF",
+      "value": "##nameDispatcher;Quer ir pra Salmon Creek Forest? ##newbox;Custa 5 moedas pra limpar as folhas dos trilhos. ##addinput:Nem pensar!;skip0; ##addinput:Eu pago!;skip1; ##newbox;Beleza, até mais. ##end;##newbox; Que ótimo. ##fx1;  ##newbox; Vou te mandar pra Salmon Creek Forest agora mesmo. ##newbox;Até mais. ##newbox;##fx0;  "
+    },
+    {
+      "key": "kioskBoughtSCF",
+      "value": "##nameDispatcher; Você pode ir pra Salmon Creek Forest quando quiser. ##newbox;É só pegar um trem e escolher o destino."
+    },
+    {
+      "key": "hbcCarrot",
+      "value": "##nameCarrot;O topo daquele arranha-céu parece aconchegante! ##newbox;Se o prédio tivesse elevador, eu iria dar uma olhada. ##newbox;Ei! Sei o que você tá pensando. ##newbox;##nikoimg1;Eu não sou preguiçoso. Só fiz muita coisa hoje. ##newbox;##nikoimg0;Sem motivo pra se cansar à toa, né?"
+    },
+    {
+      "key": "Britney",
+      "value": "##nameBritney;##cam1;Tá vendo aquela turbina eólica enorme no horizonte? ##fx0;##newbox;É lá que fica Turbine Town. ##newbox;##cam0;Aqueles pássaros têm os melhores petiscos, pode crer."
+    },
+    {
+      "key": "frogFloaty",
+      "value": "##nameSalty frog;Essa água é salgada demais. ##newbox;Eu devia ter ido na piscina pública, umas ilhas pra lá. ##newbox;Eles têm uma piscininha infantil bacana também. ##newbox;Não que eu não saiba nadar. ##newbox;Eu nado muito bem. ##newbox;Para de me interrogar!"
+    },
+    {
+      "key": "frogSmallTalk",
+      "value": "##nameSmall talk frog;Ei! Você é o garoto que acabou de se mudar, né? ##newbox;Ouvi dizer que tem muita obra rolando naquele bairro novo. ##newbox;Espero que não esteja incomodando muito."
+    },
+    {
+      "key": "trainFrog",
+      "value": "##nameTrain frog;Aaah! ##newbox;Eu amo trens! ##newbox;Sabia que alguns trens têm uma segunda locomotiva que empurra o trem lá de trás?"
+    },
+    {
+      "key": "dog1",
+      "value": "##nameDog;##talkerimg2;Quem é que faz uma moeda desse tamanho? ##newbox;##talkerimg9;Vale mais como sucata."
+    },
+    {
+      "key": "dog2",
+      "value": "##nameDog;##talkerimg2;Uau, você conseguiu entrar no fliperama! ##newbox;Tá gostando de ser personagem de videogame? ##newbox;##talkerimg8;.##sp6; ##sp0;.##sp6; ##sp0;."
+    },
+    {
+      "key": "kappa",
+      "value": "##nameKappa;##talkerimg2;kappa bom ##newbox;cachorro mau"
+    },
+    {
+      "key": "officeCat",
+      "value": "##nameBobby;Ai não, ai não, ai não, ai não, ai não! ##newbox;Eu devia estar fazendo minha entrevista de emprego neste prédio, ##sp8; ##sp0;mas ele não tem porta! ##newbox;Ai não, ai não, ai não, ai não, ai não!"
+    },
+    {
+      "key": "BugQuest",
+      "value": "##nameBlessley;##nikoimg1;Ora, olá. ##newbox;Desculpe, garoto, ##nikoimg9;estou ocupado demais pra tirar selfie com você. ##newbox;Você não ia pedir uma selfie? ##nikoimg0;##newbox;Não sabe quem eu sou? ##nikoimg8;##newbox;Eu sou ##talkerimg1;##nikoimg7;##fx0;##sp3;O##sp0; Blessley, \nde ##fx1;BLESSLEY'S##sp6; ##sp0;##fx1;BLESSED##sp6; ##sp0;##fx1;BITES! ##newbox;##talkerimg0;##nikoimg9;Sou blogueiro de gastronomia, principalmente de insetos. ##newbox;Vim provar as famosas borboletas de Hairball City. ##newbox;##nikoimg2;Ei, você por acaso não tem 30 BORBOLETAS aí, tem?"
+    },
+    {
+      "key": "BugReward",
+      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Será que sinto cheiro##sp5; . . .##sp0; de insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÁ ISSO! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg0;##newbox;Nossa! Isso estava delicioso. ##newbox;##talkerimg1;##fx2;Valeu, querido. ##newbox;Você aceita cartão de crédito? ##newbox;Hmmm, acho que tenho uma moeda por aqui. ##newbox;Toma."
+    },
+    {
+      "key": "BugPost",
+      "value": "##nameBlessley;##talkerimg1;Valeu, querido."
+    },
+    {
+      "key": "FlowerQuest",
+      "value": "##nameLittle Gabi;Aargh! ##nikoimg2;##newbox;Preciso colocar flores em todos esses vasos. ##newbox;São 3 canteiros de vasos, e todos precisam estar cheios de flores. ##newbox;Isso é difícil demais."
+    },
+    {
+      "key": "FlowerReward",
+      "value": "##nameLittle Gabi;Você conseguiu . . . ##nikoimg6;##newbox;Valeu, acho. ##nikoimg2;##newbox;Toma, fica com isso:##nikoimg7;"
+    },
+    {
+      "key": "FlowerPost",
+      "value": "##nameLittle Gabi;O que você quer? ##nikoimg8; Mais dinheiro?"
+    },
+    {
+      "key": "FlowerShovel",
+      "value": "##nameshovelin' Frog;Pegue a pá e pule pra remover as flores e recuperar os bulbos. ##nikoimg7;"
+    },
+    {
+      "key": "FlowerPlant",
+      "value": "##nameFlowery Frog;Pegue os bulbos e pule num vaso pra plantá-los! ##nikoimg7;"
+    },
+    {
+      "key": "GamerQuest",
+      "value": "##nameGame Kid;##nikoimg5;##talkerimg2;Tá olhando o quê? ##newbox;##nikoimg0;Tô no meio de uma jogatina ##sp2;##fx0;SÉRIA. ##sp0;##newbox;Você não entenderia. ##nikoimg2;Um verdadeiro gamer nunca descansa até vencer o desafio! ##newbox;Topa um desafio?##nikoimg1; ##newbox;##nikoimg2;Pule do arranha-céu direto na água. Sem tocar o chão. ##voice1;##newbox;##sp3;##talkerimg0;Hahaha ##sp0;##newbox;##voice0;Você não tem o que é preciso. ##nikoimg4;"
+    },
+    {
+      "key": "GamerReward",
+      "value": "##nameGame Kid;##nikoimg5;##talkerimg1;##fx0;NÃO ACREDITO! ##newbox;Você é O MAIS LEGAL! ##nikoimg3;##newbox;Você pulou direto daquele arranha-céu como se fosse personagem de videogame. ##newbox;##nikoimg2;##talkerimg2;Eu já comi, então pode ficar com o dinheiro do meu lanche. ##newbox;É tipo os itens colecionáveis dos videogames! ##voice1;##sp3;Hahaha"
+    },
+    {
+      "key": "GamerPost",
+      "value": "##nameGame Kid;##nikoimg1;##talkerimg2;Acho que você é meio legal. ##newbox;Mas não tanto quanto eu. ##nikoimg4;##newbox;##nikoimg2;##talkerimg0;Já viu meus recordes?"
+    },
+    {
+      "key": "graffitiQuestNina",
+      "value": "##nameNina;Ei, ei! Você parece um rebelde de verdade. ##nikoimg7;##newbox;Quer entrar pra nossa gangue? ##nikoimg6;##newbox;Pra entrar na gangue, você precisa fazer DUAS coisas! ##nikoimg2; ##newbox;UMA: Tomar leite de morango. \nDUAS: Pintar grafite. ##newbox;E nosso leite de morango acabou.  Então só pintar já tá bom. ##nikoimg9;"
+    },
+    {
+      "key": "graffitiQuestStijn",
+      "value": "##nameStijn;##nikoimg2;Relaxa, carinha. ##newbox;A Nina quer parecer durona, mas . . .##nikoimg2;##newbox;A gente foi tirar uma licença ontem. ##nikoimg0;"
+    },
+    {
+      "key": "graffitiQuestMelissa",
+      "value": "##nameMelissa;Quer pintar um grafite? ##nikoimg6;##newbox;##nikoimg2;É só pegar uma lata de spray e sair pulando! ##newbox;Você pode usar o esfregão pra limpar as partes que não gostar. ##newbox;Ouvi dizer que dá pra mudar o tamanho e as cores também, mas eu mesma nunca tentei. ##nikoimg7;"
+    },
+    {
+      "key": "graffitiRewardNina",
+      "value": "##nameNina;##talkerimg1;##nikoimg1;UAU UAU UAU! ##newbox;Isso é O MÁXIMO. ##nikoimg3;##newbox;Eu sabia que você tinha potencial, seu pequeno rebelde. ##newbox;Toma!"
+    },
+    {
+      "key": "graffitiRewardStijn",
+      "value": "##nameStijn;##talkerimg1;##nikoimg1;Ótimo trabalho, carinha! ##newbox;Você é muito bom nisso. ##nikoimg3;"
+    },
+    {
+      "key": "graffitiRewardMelissa",
+      "value": "##nameMelissa;##talkerimg1;##nikoimg1;Incrível! ##nikoimg3;##newbox;Você deixou este lugar MUITO mais legal. ##newbox;Pode usar o esfregão pra limpar partes e fazer ajustes. ##newbox;Ou recomeçar do zero, se quiser."
+    },
+    {
+      "key": "graffitiTooFewNina",
+      "value": "##nameNina;##nikoimg9;É um bom começo. Continua assim. ##nikoimg8;"
+    },
+    {
+      "key": "graffitiPostNina",
+      "value": "##nameNina;##talkerimg1;Volte pra pintar com a gente qualquer hora. ##nikoimg6;"
+    },
+    {
+      "key": "MoomyQuest",
+      "value": "##nameMoomy;##nikoimg9;##sp3;Eu . . . ##sp0;Eu perdi minhas sementes de girassol. Eu tinha 10, mas perdi todas. ##newbox;##talkerimg1;##voice2;##nikoimg7;Ei! Que tal você testar minha nova invenção? ##nikoimg2; ##newbox;Quem sabe você consegue usá-la pra achar minhas sementes de girassol.  ##nikoimg6; ##newbox;##nikoimg9;Minha invenção é essa bola de hamster gigante aqui. ##newbox;Pra usar, é só mergulhar nela! ##nikoimg6;##newbox;##nikoimg9;Não precisa achar todas de uma vez. \nFaça uma pausa também.##nikoimg6;"
+    },
+    {
+      "key": "MoomyReward",
+      "value": "##nameMoomy;##nikoimg3;Você achou todas as minhas sementes de girassol! ##newbox;Muito obrigado! ##newbox;##nikoimg0;Gostou da minha invenção?##nikoimg6; ##newbox;##nikoimg4;Espero que não tenha batido muito a cabeça. ##nikoimg0;"
+    },
+    {
+      "key": "MoomyPost",
+      "value": "##nameMoomy;##nikoimg1;Essas sementes de girassol são tão deliciosas. ##newbox;##nikoimg7;Sem elas, não consigo me animar a trabalhar na minha invenção."
+    },
+    {
+      "key": "DustanReward",
+      "value": "##nameDustan;##fx0;##talkerimg1;Rival?! ##newbox;##talkerimg0;Não achei que você também encontraria este lugar. ##newbox;Eu devia ter imaginado. ##newbox;Faróis foram feitos pra serem vistos, afinal. ##newbox;Um rival como você saberia olhar aqui em cima. ##newbox;Suponho que você mereça uma recompensa, então."
+    },
+    {
+      "key": "DustanPost",
+      "value": "##nameDustan;Em minhas viagens, nunca encontrei alguém à minha altura. ##nikoimg3;##newbox;Não tenha tanta certeza de que isso se repetirá##nikoimg5;, ##fx0;##talkerimg1;rival. ##newbox;##talkerimg0;##nikoimg0;Agora preciso de um tempo pra pensar. Pra onde vou agora?"
+    },
+    {
+      "key": "SerschelSearch",
+      "value": "##nameSerschel;##sp1;Ei, você aí!##nikoimg1; ##newbox;##nikoimg2;Viu uma tartaruga bonitão por aqui? ##newbox;Ele é meu marido e tem um talento pra se perder. ##newbox;Se você achar ele, pode trazê-lo de volta pra mim? ##newbox;Estou bem preocupada."
+    },
+    {
+      "key": "SerschelHappy",
+      "value": "##nameSerschel;##nikoimg5;##fx0;VOCÊ ACHOU ELE! ##newbox;##nikoimg0;##sp1;Onde foi que aquele cabeça-de-casco encrenqueiro se meteu dessa vez? ##newbox;##nikoimg2;Ele vive se perdendo desde que a gente se conheceu. ##newbox;Mesmo depois de tantos anos, ainda fico preocupada quando ele some de vista."
+    },
+    {
+      "key": "LouistLost",
+      "value": "##nameLouist;##sp1;Hum, ah . . .##nikoimg2; ##newbox;O-olá, querido. ##newbox;Parece que eu me perdi!  ##newbox;Se não for incômodo, poderia me levar de volta ao meu marido? Ele é uma tartaruga. Igual a mim!##nikoimg3;  ##newbox;##nikoimg2;Pra me pegar, é só esbarrar em mim! ##newbox;Mais uma coisa! ##newbox;Por favor, não pule nem mergulhe mais de 3 vezes."
+    },
+    {
+      "key": "LouistReward",
+      "value": "##nameLouist;##sp1;##nikoimg1;##fx1;Obrigado! ##newbox;Finalmente estou com meu querido marido de novo. ##newbox;Agora podemos continuar aproveitando nossa viagenzinha. ##newbox;##nikoimg3;Obrigado do fundo do meu coração. ##newbox;Aqui está uma lembrancinha, um presente pra você!"
+    },
+    {
+      "key": "LouistHappy",
+      "value": "##nameLouist;##sp1;Obrigado de novo, meu querido. ##newbox;Direção não é o meu forte. ##newbox;Espero que o Serschel esteja bem. Ele sempre se preocupa tanto. ##newbox;Preciso comprar uns doces pra animá-lo."
+    },
+    {
+      "key": "hbcNervousFrog",
+      "value": "##namenervous Frog;o . . .##newbox;Oo . . . ##newbox;Ol . . . ##newbox;olá, amigo ##talkerimg1;"
+    },
+    {
+      "key": "hbcToughFrog",
+      "value": "##nametough Frog;##talkerimg1;##nikoimg2;E aí! ##newbox;##nikoimg5;Sou verde e sou mau! ##newbox;##talkerimg0;##nikoimg4;Era piada ##newbox;##nikoimg0;Sou só verde"
+    },
+    {
+      "key": "hbcHandsomeFrog",
+      "value": "##nameHandsome Frog;##nikoimg3;Ei, você me achou! ##newbox;##nikoimg0;Te ver me deu uma ideia de ##nikoimg1;charada. ##newbox;##nikoimg0;Quer ouvir? ##newbox;Como se escreve seu nome com só duas letras?##newbox;##nikoimg5;##fx0;##talkerimg1;QT!"
+    },
+    {
+      "key": "BugQuest",
+      "value": "##nameBlessley;##nikoimg1;Ora, olá. ##newbox;Desculpe, garoto, ##nikoimg9;estou ocupado demais pra tirar selfie com você. ##newbox;Você não ia pedir uma selfie? ##nikoimg0;##newbox;Não sabe quem eu sou? ##nikoimg8;##newbox;Eu sou ##fx1;##talkerimg1;##nikoimg7;##sp3;O##sp0; Blessley, \nde ##fx0;BLESSLEY'S##sp6; ##sp0;##fx0;BLESSED##sp6; ##sp0;##fx0;BITES! ##newbox;##talkerimg0;##nikoimg9;Sou blogueiro de gastronomia, principalmente de insetos. ##newbox;Vim provar as famosas borboletas de Hairball City. ##newbox;##nikoimg2;Ei, você por acaso não tem 30 borboletas aí, tem?"
+    },
+    {
+      "key": "BugReward",
+      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Será que sinto cheiro##sp5; . . .##sp0; de insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;ME DÁ ISSO! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##fx2;##newbox;Nossa! Isso estava delicioso. ##newbox;Valeu, querido. ##newbox;Você aceita cartão de crédito? ##newbox;Hmmm, acho que tenho uma moeda por aqui. ##newbox;Toma."
+    },
+    {
+      "key": "BugPost",
+      "value": "##nameBlessley;##talkerimg1;Valeu, querido."
+    },
+    {
+      "key": "hbcImpatientFrog",
+      "value": "##nameImpatient Frog;Se alguém tá falando demais, você pode sair da conversa. ##newbox;É só segurar qualquer direção por tempo suficiente. ##newbox;Por que não tenta comigo? ##newbox;Eu não paro de falar se você não for embora. ##newbox;Vou continuar tagarelando. ##newbox;Sem fim nesse papo furado. ##newbox;Curtindo o clima? ##newbox;Eu não. ##newbox;Por que acha que eu estaria debaixo desta sombrinha. ##newbox;Ainda aqui? ##newbox;Educado demais pra ir embora? ##newbox;Tem certeza que não quer tentar? ##newbox;Tá bom. Você venceu. ##newbox;Já tô me entediando a esta altura."
+    },
+    {
+      "key": "VlogFrog",
+      "value": "##nameVlog Frog ;Ei, garoto, ignora eu. ##newbox;##nikoimg6;Sou só o cara da câmera."
+    },
+    {
+      "key": "Scarefrog",
+      "value": "##nameScare Frog ;Shhhhhhh . . . ##newbox;##nikoimg9;Tô disfarçado."
+    },
+    {
+      "key": "hbcTravis",
+      "value": "##nameTravis;##nikoimg1;Ei, você! ##newbox;Vejo em seus olhos a paixão ardente de um verdadeiro ##nikoimg5;##voice2;##talkerimg1;##fx0;CAMPEÃO ##sp7; ##sp0;##fx0;DE ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;BIG VOLLEY! ##newbox;##voice2;##talkerimg1;##nikoimg5;##fx0;BIG ##sp7; ##sp0;##fx0;VOLLEY ##talkerimg0;##voice0;é um esporte que eu mesmo criei. ##nikoimg0;##newbox;##voice1;Hi hi hi ##newbox;##voice0;##nikoimg9;É bem simples: ##nikoimg9; ##newbox;Não deixe a bola tocar na areia. ##nikoimg6;##newbox;Mas não crie muitas esperanças. ##nikoimg4; ##newbox;Ninguém nunca conseguiu me devolver a bola MAIS de 4 vezes."
+    },
+    {
+      "key": "hbcTravisWin",
+      "value": "##nameTravis;##talkerimg2;##nikoimg3;##sp5;##fx1;QUÊÊÊ? ##sp0;##newbox;##nikoimg3;Você é incrível nisso. ##newbox;##nikoimg1;Tome um presente. ##newbox;Invista no seu ##voice2;##talkerimg1;##nikoimg5;##fx0;BIG ##sp7; ##sp0;##fx0;VOLLEY ##sp7; ##sp0;##talkerimg0;##voice0;futuro! ##nikoimg6;"
+    },
+    {
+      "key": "hbcTravisWon",
+      "value": "##nameTravis;##nikoimg1;Sempre topo mais uma rodada de ##sp3;##talkerimg1;##nikoimg5;##voice2;##fx0;BIG ##sp7; ##sp0;##fx0;VOLLEY! ##sp7; ##sp0;##talkerimg0;##sp0;##newbox;##voice1;##nikoimg0;Hi hi hi ##newbox;##voice0;É bem simples:##nikoimg9;##newbox;Não deixe a bola do ##voice2;##talkerimg1;##nikoimg5;##fx0;BIG ##sp7; ##sp0;##fx0;VOLLEY ##sp7; ##sp0;##talkerimg0;##voice0;tocar na areia.##nikoimg6;"
+    },
+    {
+      "key": "hbcToffee",
+      "value": "##nameToffee;Você também veio admirar os peixes? ##newbox;##nikoimg1;É incrível como cada um é único. ##newbox;##nikoimg0;Eu poderia ficar horas olhando, reparando em cada detalhe."
+    },
+    {
+      "key": "hbcJiji",
+      "value": "##nameJiji;##nikoimg1;Eu bebi esse engradado inteiro de refrigerante num dia só! ##newbox;##nikoimg0;E depois disso, soltei o arroto mais alto e mais incrível! ##newbox;Mas não tinha ninguém por perto pra ouvir. ##newbox;Então você provavelmente não vai acreditar. ##newbox;Que pena. ##newbox;##nikoimg2;Mas pelo menos eu curti, e isso conta pra alguma coisa."
+    },
+    {
+      "key": "hbcMaggie",
+      "value": "##nameMaggie;Eu acabei de chegar. ##newbox;Quer dizer, cheguei faz uma hora. ##newbox;Tenho medo de que, se eu for pra ilha principal, alguém tente falar comigo. ##newbox;##talkerimg1;##nikoimg2;Eek!"
+    },
+    {
+      "key": "hbcMinoes",
+      "value": "##nameMinoes;Eu vi um filme uma vez em que o protagonista morava num farol numa ilha longe da loucura da cidade. ##newbox;Aí pensei: ''Ei, isso parece perfeito pra mim!'' ##newbox;##nikoimg2;Acontece que é bem solitário. ##newbox;Você é a primeira pessoa com quem falo o ano todo. ##newbox;Mas não se preocupe comigo. ##newbox;##nikoimg5;##fx0;Tenho umas mil horas de sitcoms em VHS."
+    },
+    {
+      "key": "breakFrog",
+      "value": "##nameFrog of Destruction;Às vezes dá vontade de destruir tudo, né? ##newbox;Ouvi dizer que alguns blocos quebram se você bater no ponto certo. "
+    },
+    {
+      "key": "hbcSimon",
+      "value": "##nameSimon;Ei, valorizo a atenção. ##newbox;##nikoimg2;Mas você é meio pesado."
+    },
+    {
+      "key": "hbcGunter",
+      "value": "##nameGunter;##nikoimg1;Ah, oi. ##newbox;##nikoimg0;##fx0;Estou aqui em cima pra curtir a vista. ##newbox;##nikoimg2;##talkerimg1;Não devia mentir. ##newbox;Estou aqui em cima porque não gosto de ficar perto de gente. ##newbox;##talkerimg0;Mas você parece legal. ##newbox;##talkerimg2;. . . ##newbox;Você ainda está aqui. ##newbox;##talkerimg0;Tudo bem. ##newbox;##nikoimg1;Pode ficar o quanto quiser. ##newbox;##talkerimg2; Então, hum . . . ##newbox;##talkerimg1;Você gosta de plantas? ##newbox;##nikoimg1;Acho elas legais. ##newbox;##nikoimg0;##talkerimg0;Trouxe elas aqui pra me fazerem companhia. ##newbox;##talkerimg2;Plantas não são más com a gente. ##newbox;##nikoimg2;Né? ##newbox;##talkerimg0;Ei, conversar com você foi muito ##nikoimg1;divertido! ##newbox;. . . ##newbox;##nikoimg0;##talkerimg2;Acho que . . . ##newbox;Acho que quero tentar descer um pouquinho. ##newbox;##nikoimg1;##talkerimg0;Obrigado. Pode ficar com isso, se quiser."
+    },
+    {
+      "key": "hbcGunter1",
+      "value": "##nameGunter;##nikoimg1;Ah, oi. ##newbox;##nikoimg0;Estou aqui em cima pra curtir a vista. ##newbox;##nikoimg2;Não devia mentir. ##newbox;Estou aqui em cima porque não gosto de ficar perto de gente. ##newbox;Mas você parece legal."
+    },
+    {
+      "key": "hbcGunter2",
+      "value": "##nameGunter;Você ainda está aqui. ##newbox;Tudo bem. ##newbox;##nikoimg1;Pode ficar o quanto quiser."
+    },
+    {
+      "key": "hbcGunter3",
+      "value": "##nameGunter;Então, hum . . . ##newbox;Você gosta de plantas? ##newbox;##nikoimg1;Acho elas legais. ##newbox;##nikoimg0;Trouxe elas aqui pra me fazerem companhia. ##newbox;Plantas não são más com a gente. ##newbox;##nikoimg2;Né?"
+    },
+    {
+      "key": "hbcGunterEnd",
+      "value": "##nameGunter;Ei, conversar com você foi muito ##nikoimg1;divertido! ##newbox; . . . ##newbox;##nikoimg0;Acho que ##newbox;Acho que quero tentar descer um pouquinho. ##newbox;##nikoimg1;Obrigado. Pode ficar com isso, se quiser."
+    },
+    {
+      "key": "hbcGunterDown",
+      "value": "##nameGunter;Oi ##newbox;Obrigado por me dar coragem de descer até aqui. ##newbox;O lago é lindo mesmo! ##newbox;Se eu cansar, volto pro meu jardim. ##newbox;##nikoimg1;Mas por enquanto, estou me divertindo!"
+    },
+    {
+      "key": "FischerAll",
+      "value": "##nameFischer;##nikoimg1;##talkerimg0;Pegamos todos os peixes! ##newbox;##nikoimg0;Muito obrigado pela ajuda. ##newbox;Gaste bem essa moeda!"
+    },
+    {
+      "key": "fish0",
+      "value": "##nameFischer;##talkerimg1;Nossa! Isso é . . . ##cam2;##nikoimg2;##newbox;tão chique. ##nikoimg3;##newbox;##nikoimg1;##cam1;Vai ser uma ótima adição ao lago.  ##sp3;. . . ##fx0; ##nikoimg1;"
+    },
+    {
+      "key": "fish1",
+      "value": "##nameFischer;Nossa! Isso é . . . ##cam2;##nikoimg2;##newbox;##talkerimg2;espero que não seja marca registrada. ##nikoimg9;##newbox;##nikoimg1;##talkerimg1;##cam1;Vamos jogar no lago.  ##sp3;. . . ##fx0; ##nikoimg1;"
+    },
+    {
+      "key": "fish2",
+      "value": "##nameFischer;##talkerimg2;Nossa! Isso é . . .  ##cam2;##nikoimg2;##newbox;meio assustador. ##nikoimg9;##newbox;Você quer mesmo ficar com esse? ##nikoimg6;##newbox;Hum ##newbox;##nikoimg1;##cam1;Tudo bem, vamos colocar no lago.  ##sp3;. . . ##fx0; ##nikoimg1;"
+    },
+    {
+      "key": "fish3",
+      "value": "##nameFischer;##talkerimg1;Nossa! Isso é . . . ##cam2;##nikoimg2;##newbox;Meu peixe favorito! ##nikoimg3;##newbox;Obrigado por pescar esse. ##newbox;##nikoimg1;##cam1;Há tempos eu queria ele no lago.  ##sp3;. . . ##fx0; ##nikoimg1;"
+    },
+    {
+      "key": "fish4",
+      "value": "##nameFischer;##talkerimg1;Nossa! ##cam2;##nikoimg2;##newbox;##cam2;Como isso foi parar no oceano? ##nikoimg9;##newbox;##nikoimg1;##cam1;Tenho certeza de que vai ficar melhor no lago.  ##sp3;. . . ##fx0; ##nikoimg1;"
+    },
+    {
+      "key": "FischerIdle",
+      "value": "##nameFischer;Ahoy! ##nikoimg1;##newbox;##talkerimg2;Perdi meu maldito anzol. ##nikoimg7;##newbox;Como vou pescar agora? ##nikoimg8;##newbox;##talkerimg0;Já sei! ##nikoimg7;##newbox;Que tal eu te amarrar na minha linha? ##nikoimg5;##newbox;Você pula na água e pega os peixinhos! ##newbox;##nikoimg2;O que me diz? ##newbox;É só esbarrar em mim pra dar o nó! ##newbox;##nikoimg3;Força aí!"
+    },
+    {
+      "key": "FischerNonFish",
+      "value": "##nameFischer;##talkerimg2;##nikoimg1;Nossa! Você pescou alguma coisa! ##nikoimg3;##newbox;##nikoimg4;##cam2;Mas acho que não é um peixe. ##newbox;##nikoimg0;Tudo bem! Não temos pressa."
+    },
+    {
+      "key": "FischerOldFish",
+      "value": "##nameFischer;##nikoimg2;Nossa! Você pescou um peixe! ##nikoimg3;##newbox;##nikoimg0;##cam2;Como já pescamos um desses antes, vou devolvê-lo ao oceano. ##nikoimg6;"
+    },
+    {
+      "key": "brooklynFrog",
+      "value": "##nameBrooklyn frog;Semana passada, meu pai me chamou num canto e disse: \n##nikoimg9;''Filho, um dia você vai assumir nossa lanchonete'' ##newbox;##talkerimg1;Eu num quero ficar enrolando almôndega \npelo resto da vida. ##newbox;##nikoimg2;##talkerimg0;Aí, sabe o que eu falei? ##voice2;##newbox;##nikoimg0;##fx0; ##sp6; ##sp0;##morenikoimg2;##voice0; ESQUECE ISSO!"
+    },
+    {
+      "key": "frogHUD",
+      "value": "##nameHUD frog;Aperte este botão pra conferir todas as suas coisas!##newbox;Sempre tem mais coisa pra encontrar.##newbox;Não esqueça de valorizar as coisas que você já tem!"
+    }
+  ]
+}

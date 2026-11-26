@@ -1,0 +1,272 @@
+{
+  "items": [
+    {
+      "key": "interview",
+      "value": "##namePepper;##talkerimg3;Que bom, você chegou! ##newbox;##talkerimg9;Chegou a hora da sua tarefa final. ##newbox;##talkerimg2;Consegue adivinhar qual é? ##newbox;##talkerimg4;É uma entrevista de emprego! ##newbox;##talkerimg5;Não dá pra contratar ninguém sem aquele clássico corporativo que é a entrevista formal. ##newbox;##extratalkerimg0;Aviso: a gente gosta de esticar o significado de 'formal'. ##newbox;##extratalkerimg1;Música, maestro! ##fx1; ##newbox;##fx3;##extratalkerimg1;PERGUNTA 1 a primeira: ##newbox;##talkerimg1;Qual é o meu nome? ##addinput:Peppy;skip1; ##addinput:Carl;skip0; ##addinput:Pepper;skip2;  ##addinput:sapo;skip0; ##newbox;##talkerimg8;Não estou bravo, só decepcionado. ##skip2;##newbox;##talkerimg7;Quase lá.  ##skip1;##newbox;##talkerimg6;Ding ding! Não existem respostas certas numa entrevista de emprego, mas essa é boa. ##newbox;##fx3;##extratalkerimg1;PERGUNTA 2 a que vem depois da primeira: ##newbox;##talkerimg0;Qual é o seu nome? ##addinput:Niko;skip1; ##addinput:Confidencial;skip0; ##addinput:Carl;skip0; ##addinput:Por que isso é múltipla escolha?;skip0; ##newbox;##talkerimg7;Vou mandar um recado pro RH. ##skip1;##newbox;##talkerimg9;Anotado! ##newbox;##fx3;##extratalkerimg1;PERGUNTA 3 a que me mataria se eu tivesse um olhão brilhante: ##newbox;##talkerimg8;Quantas décadas de experiência você tem como amigo profissional? ##addinput:0;skip0;  ##addinput:1;skip0; ##addinput:10;skip0; ##addinput:Quantas você precisar;skip1; ##newbox;##talkerimg7;Hmm, que pena. ##skip1;##newbox;##talkerimg9;Perfeito! ##newbox;##fx3;##extratalkerimg1;PERGUNTA 4 a que é só pra VC: ##newbox;##talkerimg4;O que mais te empolga nessa vaga? ##addinput:Ajudar os outros;skip0; ##addinput:Dinheiro;skip0; ##addinput:Horário flexível;skip1; ##addinput:Buffet grátis;skip1; ##newbox;##extratalkerimg0;Te entendo, parceiro. ##skip1;##newbox;##talkerimg7;Quem te contou isso? ##newbox;##fx3;##extratalkerimg1;PERGUNTA 5 no meio dessa interação social estressante: ##newbox;##talkerimg2;Quanto é 31 ao quadrado? ##addinput:31;skip0; ##addinput:961;skip0; ##addinput:-31;skip0; ##addinput:972;skip0;##newbox;##talkerimg6;Correto! ##newbox;##talkerimg7;Acho. ##newbox;##talkerimg4;Não faço ideia. ##newbox;##talkerimg8;Escola de sapo não ensina matemática. ##newbox;##fx3;##extratalkerimg1;PERGUNTA 6 guarde isso na cabeça: ##newbox;##talkerimg7;Quantas perguntas eu já fiz? ##addinput:5;skip0; ##addinput:6;skip0; ##addinput:7;skip1; ##newbox;##talkerimg2;Não exatamente!  ##skip1;##newbox;##talkerimg5;Correto! ##newbox;##talkerimg4;Estamos na pergunta 6 da entrevista, mas antes de começar eu perguntei 'Chegou a hora da sua tarefa final. Consegue adivinhar qual é?' ##newbox;##fx3;##extratalkerimg1;PERGUNTA 7 o que é mais estressante que interações sociais? ##talkerimg5;O futuro: ##newbox;##talkerimg7;Onde você se vê daqui a 5 anos? ##addinput:Não quero pensar nisso;skip0; ##addinput:Aqui mesmo;skip0; ##addinput:Nadando em dinheiro;skip0; ##addinput:Presidente da Lua;skip0;##newbox;##extratalkerimg0;Siga seus sonhos, garoto! ##newbox;##fx3;##extratalkerimg1;PERGUNTA 8: ##newbox;Estamos chegando ao fim. ##newbox;Qual é o nome da floresta que visitamos? ##addinput:Pretty Forest;skip0; ##addinput:Salmon Creek;skip1;  ##addinput:Crimson Acorn Forest;skip0; ##addinput:Sorrow Peak;skip0;##newbox;##extratalkerimg4;Não te culpo por não prestar atenção na cena de introdução. ##skip1;##newbox;##talkerimg6;Alguém aqui tem boa memória! ##newbox;##fx3;##extratalkerimg1;PERGUNTA 9 a penúltima: ##newbox;Você acha que vai conseguir esse emprego? ##addinput:Sim;skip0; ##addinput:Não;skip0; ##newbox;##talkerimg8;Anotado. ##newbox;##fx3;##extratalkerimg1;PERGUNTA 10 A final: ##newbox;Só mais uma pergunta. ##newbox;##talkerimg7;Você curtiu ser um amigo profissional? ##addinput:Sim;skip0;  ##addinput:com certeza;skip0;##newbox;##talkerimg6;Perfeito. ##newbox;##talkerimg8;Ninguém melhora sem se divertir. ##newbox;##talkerimg0;Essas eram todas as perguntas que eu tinha.##newbox;##talkerimg8;Preciso processar isso. ##fx2;##newbox;Se você conseguiu o emprego ou não, eu não posso dizer. ##newbox;A gente te manda um e-mail amanhã. ##newbox;##talkerimg5;Foi um período de teste corrido. Você deve estar cansado. ##newbox;##talkerimg0;Obrigado pelo seu tempo. ##newbox;##talkerimg3;Vou te mandar pra casa agora. ##newbox;Tchau. ##newbox; ##fx0;"
+    },
+    {
+      "key": "elevatorNoMoney",
+      "value": "##nameFix frog;Procurando o Pepper? ##newbox;Ele está no topo deste arranha-céu. ##newbox;Mas o canhão de refri está quebrado. ##newbox;Essas coisas são bem caras. ##newbox;Vai custar 15 moedas pra consertar."
+    },
+    {
+      "key": "elevatorBuy",
+      "value": "##nameFix frog;Procurando o Pepper? ##newbox;Ele está no topo deste arranha-céu. ##newbox;Mas o canhão de refri está quebrado. ##newbox;Essas coisas são bem caras. ##newbox;Vai custar 15 moedas pra consertar. ##addinput:Tchau;skip1; ##addinput:Eu pago!;skip0; ##newbox;##fx0;##fx1;Nossa, que generoso! ##sp9;. . . . .    ##end;##newbox;Tchau, tchau"
+    },
+    {
+      "key": "elevatorBought",
+      "value": "##nameFix frog;Fique à vontade pra usar o canhão de refri quando quiser!"
+    },
+    {
+      "key": "pepperMain",
+      "value": "##namePepper;##talkerimg7;Nosso querido Rei Sapo precisa de ajuda com o seu . . . ##newbox;Assistente? ##newbox;##cam1;Ele está lá embaixo se você quiser ajudar."
+    },
+    {
+      "key": "signManagement",
+      "value": "Gerência"
+    },
+    {
+      "key": "signAccounting",
+      "value": "Contabilidade"
+    },
+    {
+      "key": "signConference",
+      "value": "Sala de Conferência"
+    },
+    {
+      "key": "signGame",
+      "value": "Desenvolvimento de Jogos"
+    },
+    {
+      "key": "signMonth",
+      "value": "Funcionário do Mês"
+    },
+    {
+      "key": "monthFrogPre",
+      "value": "##nameFuncionário do mês;Ei, pirralho. ##newbox;Você está olhando pro funcionário do mês pela 10ª vez! ##newbox;Autógrafos custam 10 pratas cada. ##newbox;Você parece querer ser funcionário do mês também. ##voice1;##newbox;Rá! ##voice0;##newbox;Não é tão fácil, pirralho. ##newbox;Quem sabe quando eu me aposentar você tem uma chance! ##voice1;##newbox;Rá rá rá rá rá rá rá rá rá!"
+    },
+    {
+      "key": "monthFrogPost",
+      "value": "##nameEx-funcionário do mês;Não acredito que você fez isso. ##newbox;O que eu faço agora? ##newbox;Conto pros meus filhos que o pai deles é um completo idiota, um fracasso épico? ##newbox;Isso é ridículo. ##newbox;Eu poderia ter juntado essas moedas facilmente se tivesse tempo. ##newbox;Alguém precisa ficar aqui pra manter minhas fotos limpas. ##newbox;Argh . . . ##newbox;Parabéns, eu acho."
+    },
+    {
+      "key": "VlogFrogMonth",
+      "value": "##namesapo vlogueiro;Acho que peguei o seu melhor ângulo."
+    },
+    {
+      "key": "MelissaStijn",
+      "value": "##nameMelissa;##voice1;##cam1;  . . .   \nEntão é daqui que vêm os videogames. ##voice0;##newbox;##nameStijn;##cam0;Eu sempre achei que vinham da loja. ##newbox;Parece que dá muito trabalho. ##voice1;##newbox;##nameMelissa;##cam1;Quem em sã consciência gastaria o tempo fazendo videogames?"
+    },
+    {
+      "key": "frogSushi",
+      "value": "##nameSapo do sushi;Itadakimasu!"
+    },
+    {
+      "key": "ricky",
+      "value": "##nameRicky;Por que o seu script de borboleta precisa de 20 cálculos de seno?"
+    },
+    {
+      "key": "sweatFrog",
+      "value": "##nameSapo do código;Eu . . . Eu . . . ##newbox;Não sei, senhor!"
+    },
+    {
+      "key": "gameFrog",
+      "value": "##nameSapo gamedev;Bem-vindo à filial de desenvolvimento de jogos da Tadpole Inc.! ##newbox;Porque toda empresa precisa de uma filial de desenvolvimento de jogos, certo?"
+    },
+    {
+      "key": "taxFrog",
+      "value": "##nameSapo dos impostos;Que raios é Imposto sobre Ganhos de Capital?"
+    },
+    {
+      "key": "RNDFrog2",
+      "value": "##nameSapo de P&D;Quando me candidatei, achei que P&D era Pastel e Dumplings. ##newbox;Argh . . . ##newbox;Tô morrendo de fome."
+    },
+    {
+      "key": "RNDFrog3",
+      "value": "##nameSapo de P&D;Tenho pesquisado os custos de colocar escadinhas no nosso equipamento padrão. ##newbox;Gente alta também precisa de amigos!"
+    },
+    {
+      "key": "slackFrog",
+      "value": "##nameSapo folgado;Esse é o meu lugar favorito. ##newbox;Fora de vista, pro chefão não ver que estou matando o dia inteiro."
+    },
+    {
+      "key": "RNDfrog",
+      "value": "##nameSapo de P&D;Olá! ##newbox;Sou o chefe de P&D aqui na Tadpole Inc. ##newbox;Quer ouvir sobre o nosso projeto mais recente? ##newbox;Olha só. ##newbox;Em vez de dizer ''Estou aqui por você.'' ##newbox;nossos amigos profissionais poderiam passar a dizer ''Eu te escuto.'' ##newbox;São 40% menos palavras! ##newbox;Vamos economizar uma fortuna!"
+    },
+    {
+      "key": "frogacc",
+      "value": "##nameSapo contador;Este andar é dedicado à contabilidade. ##newbox;Isso significa que a gente inventa números aleatórios e manda pra receita. ##newbox;##voice1;Haha, ##voice0;brincadeira. ##newbox;Isso seria fraude."
+    },
+    {
+      "key": "RoboFrog",
+      "value": "##nameRobo Fr0g;OLÁ, EU SOU O ROBO FR0G!##newbox;ESTOU AQUI PARA MELHORAR SUA EXPERIÊNCIA DE JOGO!##newbox;GOSTARIA QUE EU AJUDASSE MOVENDO UM DISCO COLORIDO? ##newbox;TALVEZ VOCÊ PREFIRA QUE EU MOVA UM PIÃO?"
+    },
+    {
+      "key": "Alice",
+      "value": "##nameAlice;Ei, você é aquele garoto de quem o Pepper vive falando! ##newbox;Prazer em conhecer. ##newbox;Quer ser meu amigo? ##newbox;Relaxa, não vou cobrar ##voice1;haha"
+    },
+    {
+      "key": "VRfrog",
+      "value": "##nameSapo de RV;Com essa nova tecnologia, finalmente posso sentir 8294400 luzinhas de LED piscando rapidamente na frente dos meus olhos."
+    },
+    {
+      "key": "Frogbucks",
+      "value": "##namesapo;Bem-vindo à Tadpole HQ! ##newbox;Somos a maior empresa do ramo da amizade. ##newbox;##fx0;##talkerimg1;Peraí, eu te conheço!!! ##newbox;##talkerimg0;O Pepper falou de você no grupo da empresa. ##newbox;Ele não parava de se gabar de você. ##newbox;Enfim, divirta-se na HQ. ##newbox;Fique à vontade!"
+    },
+    {
+      "key": "FrogMagic",
+      "value": "##nameFrogucus, o Verde;##fx0;##talkerimg2;Meu Deus, o que aconteceu com o seu rosto?! ##newbox;##talkerimg0;Sem problemas, eu arrumo pra você. ##newbox;##fx1;##morenikoimg3;##talkerimg1;HOCUS CROAKUS ! ! ! ##newbox;##talkerimg0;Pronto, bem melhor. ##newbox;O quê? ##newbox;Você não devia ser um sapo? ##newbox;Então o que você devia ser? ##newbox;Muito peculiar. ##newbox;##talkerimg2;Eu desfaço se é isso que você realmente quer. ##newbox;##fx1;##nikoimg5;##talkerimg1;CROAKUS BOGUS ! ! ! ##newbox;##talkerimg2;Pronto, de volta a seja lá o que isso for. ##newbox;##talkerimg0;Boa sorte por aí."
+    },
+    {
+      "key": "VlogFrog",
+      "value": "##namesapo vlogueiro;Lembre-se de sempre manter um sorrisão no rosto. ##newbox;Você nunca sabe quem está tirando foto . . ."
+    },
+    {
+      "key": "king1",
+      "value": "##nameRei Sapo;Ei, você? ##nikoimg9;##newbox;Você trabalha aqui? ##newbox;Não que isso importe. ##newbox;##cam2;Esse cara, ##newbox;meu assistente, ##newbox;precisa de férias imediatas. ##newbox;Olha como ele está infeliz. ##newbox;##cam0;Fale comigo se estiver a fim do trabalho."
+    },
+    {
+      "key": "king2",
+      "value": "##nameRei Sapo;##fx0;Ah, você está pronto pra ser meu novo assistente! ##nikoimg1;##newbox;##cam2;Pras férias, amigão! ##fx1;##nikoimg9;##newbox;##nikoimg2;##cam0;Então o trabalho do meu assistente é ouvir o que eu tenho a dizer. ##newbox;Sabe, minha agenda, minhas preocupações, meus maiores medos, paixonites! ##newbox;. . . ##newbox;Enfim, blá blá, sinergia corporativa, blá blá, receita anual. ##newbox;##fx0;AÍ, alguém me perguntou 'Onde você se vê daqui a 5 anos' e eu pensei 'sapos nem vivem tanto assim'. ##newbox;Resumindo, entrei numa espiral e agora tenho uma moto e tipo 3 skates. ##newbox;O que eu vou fazer com isso? ##newbox;##fx0;Sou um sapo! ##newbox;Outra coisa, ##newbox;você já se perguntou, ##newbox;tipo, ##newbox;qual é a do oceano? ##newbox;É tão grande e tão mas tão fundo. ##newbox;O que vive nas partes mais profundas é fofo de um jeito estranho ou extremamente assustador. ##newbox;Alguém precisa descobrir essas coisas assustadoras! ##newbox;Você guarda segredo? ##newbox;Semana passada conheci alguém por quem fiquei totalmente a fim. ##newbox;E parecia que a pessoa também estava a fim de mim. ##newbox;Muito bonito, um sorriso atencioso. ##newbox;Acontece que eu estava olhando pra uma coisa chamada\n 'e s p e l h o'. ##newbox;Você acharia que eu ficaria bravo, mas o primeiro passo pra encontrar o amor é amar a si mesmo, sabe? ##newbox;##nikoimg0;. . . ##newbox;Isso fez bem. ##newbox;Valeu, assistente número 23. ##newbox;Hi hô, uma grana pra você!"
+    },
+    {
+      "key": "kingPost",
+      "value": "##nameRei Sapo;##nikoimg3;Você é um bom assistente, número 23."
+    },
+    {
+      "key": "assistant",
+      "value": "##nameSapo assistente;tô ##newbox;cansado"
+    },
+    {
+      "key": "masterNotEnough",
+      "value": "##nameMestre;Isso é um novato que eu vejo? ##newbox;Você quer aprender minha técnica supersecreta, não é? ##newbox;Não vou revelar meu segredo pra qualquer um, sabe. ##newbox;Volte com 250 maçãs e eu te ensino. ##newbox;Paciência, jovem abelhinha. ##newbox;##fx0; HYA!"
+    },
+    {
+      "key": "masterBuy",
+      "value": "##nameMestre;Vejo que você está carregando 250 maçãs. ##newbox;Entregue-as a mim. ##fx1; ##newbox;. . . ##newbox;Minha técnica secreta é bem simples. ##newbox;PRIMEIRO: tenha certeza de que tem 10 maçãs. ##newbox;SEGUNDO: Aperte pular e segure. \nNão solte 'pular' até estar completamente esmagado. ##newbox;Então, solte e . . . ##newbox;##fx0; HYA!  ##newbox;Acha que consegue fazer isso?"
+    },
+    {
+      "key": "masterBought",
+      "value": "##nameMestre;Minha técnica secreta é bem simples. ##newbox;PRIMEIRO: tenha certeza de que tem 10 maçãs. ##newbox;SEGUNDO: Aperte pular e segure. \nNão solte 'pular' até estar completamente esmagado. ##newbox;Então, solte e . . . ##newbox;##fx0; HYA!  ##newbox;Lembre-se, jovem abelhinha, a prática é a chave."
+    },
+    {
+      "key": "trainFrog",
+      "value": "##nameSapo do trem;OBRIGADO POR CONSERTAR OS TRILHOS DO TREM! ##newbox;Eu amo trens!!"
+    },
+    {
+      "key": "nikoStatue",
+      "value": "##nikoimg9;Então essas estátuas devem representar o Rei Sapo. ##newbox;##cam1;Não vejo muita semelhança."
+    },
+    {
+      "key": "nikoFish",
+      "value": "Essas estátuas parecem estar todas tomando banho juntas. ##newbox;É meio . . . ##newbox;##nikoimg9;fofo?"
+    },
+    {
+      "key": "dog",
+      "value": "##nameCachorro;##fx0;##talkerimg1;Eba, estou livre! ##newbox;##talkerimg0;Finalmente posso voltar a cheirar uns traseiros. ##newbox;##talkerimg2;##nikoimg5;##fx1;fungada"
+    },
+    {
+      "key": "BugQuest",
+      "value": "##nameBlessley;##fx1;Sim! Não sou só uma conhecedora de comida. Sou também uma empresária de alto risco. ##newbox;Mas não estou aqui a negócios. ##newbox;Essa ilha abriga uma variedade de insetos. ##newbox;Você pode me trazer uma mistura de insetos com cerca de ##fx1;30 espécimes? ##newbox;Vlw!"
+    },
+    {
+      "key": "BugReward",
+      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Será que sinto cheiro de##sp5; . . .##sp0; insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÁ ELES! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Eles combinam tão lindamente. ##newbox;Muito gostoso. ##newbox;Como empresária de alto risco, tenho de sobra. ##newbox;##talkerimg1;##fx2;Pegue essa moeda, querido."
+    },
+    {
+      "key": "BugPost",
+      "value": "##nameBlessley;##talkerimg1;Vlw, querido."
+    },
+    {
+      "key": "SerschelSearch",
+      "value": "##nameSerschel;##nikoimg2;##sp1;O Louist disse que ia procurar um banheiro. ##newbox;Pra falar a verdade, acho que esses sapos não têm banheiro. ##newbox;Eu devia ter ido com aquele velho safado."
+    },
+    {
+      "key": "SerschelHappy",
+      "value": "##nameSerschel;##nikoimg2;Somos velhos demais pra trabalhar num escritório assim. ##newbox;Morar nele também não parece um bom plano. ##newbox;Mas foi divertido estar num lugar assim de novo. ##newbox;##nikoimg0;Que nostalgia."
+    },
+    {
+      "key": "LouistLost",
+      "value": "##nameLouist;##sp1;Eu estava procurando um banheiro, mas me perdi. ##newbox;Pode me levar de volta pro Serschel? ##newbox;Não pule mais de 2 vezes!! ##fx0;por favor."
+    },
+    {
+      "key": "LouistReward",
+      "value": "##nameLouist;##sp1;##nikoimg1;##fx1;Dankjewel! ##newbox;##nikoimg6;Esses sapos realmente deviam resolver essa situação do banheiro."
+    },
+    {
+      "key": "LouistHappy",
+      "value": "##nameLouist;##nikoimg7;##sp1;Eu trabalhava num escritório. Dá pra acreditar? ##newbox;##nikoimg9;Não era nada divertido."
+    },
+    {
+      "key": "FlowerQuest",
+      "value": "##nameLittle Gabi;Acho que esses prédios são onde vendem os bulbos de flores. ##newbox;Ainda bem que ninguém me viu me esgueirando. ##newbox;Você não foi seguido, né? ##newbox;Aqui tem 4 canteiros que precisam de flores."
+    },
+    {
+      "key": "FlowerReward",
+      "value": "##nameLittle Gabi;##nikoimg3;Você conseguiu! ##newbox;##nikoimg6;Foram difíceis, vou admitir. ##newbox;##nikoimg2;Pretendo dar todas essas flores brancas pro meu irmão Gunter no casamento dele! ##newbox;Ele ainda é solteiro, mas acho que isso vai acender uma fogueira no traseiro dele. ##newbox;Ele não pode deixar todas essas flores murcharem. Não sem antes ter um casamento. ##newbox;##nikoimg1;Obrigada pela ajuda. Aqui está o seu dinheiro."
+    },
+    {
+      "key": "FlowerPost",
+      "value": "##nameLittle Gabi;##nikoimg2;Pretendo dar todas essas flores brancas pro meu irmão Gunter no casamento dele! ##newbox;Ele ainda é solteiro, mas acho que isso vai acender uma fogueira no traseiro dele. ##newbox;Ele não pode deixar todas essas flores murcharem. Não sem antes ter um casamento."
+    },
+    {
+      "key": "hbcTravis",
+      "value": "##nameTravis;Chegou a hora. ##newbox;Está pronto? ##newbox;##nikoimg5;##voice2;##talkerimg1;##fx0;O ENORME ##sp7; ##sp0;##fx0;VÔLEI  ##sp7; ##sp0;ESTÁ SOBRE NÓS.##talkerimg0;##voice0;##nikoimg0;##newbox;Rebata a bola de volta pra mim 5 vezes. ##newbox;Não deixe cair no chão.##nikoimg6;"
+    },
+    {
+      "key": "hbcTravisWin",
+      "value": "##nameTravis;##voice2;##sp5;##talkerimg1;##nikoimg5;##fx1;QUUUUUUUÊ?! ##voice0;##newbox;##talkerimg0;##sp0;##nikoimg0;Você é o campeão dos campeões! ##newbox;Obrigado por me desafiar. ##newbox;Leve esse prêmio e invista na sua ##nikoimg5;##voice2;##talkerimg1;##fx0;ENORME ##sp7; ##sp0;##fx0;VÔLEI  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;aposentadoria. ##nikoimg9;"
+    },
+    {
+      "key": "hbcTravisWon",
+      "value": "##nameTravis;Não consigo fazer uma bola maior que essa. ##newbox;Mas podemos continuar jogando. ##nikoimg1;"
+    },
+    {
+      "key": "coffeeFrog",
+      "value": "##namesapo contador;eu stv com sno e agr nã! ##fx0;##newbox;##fx0;td stá indo tão dvgr! ##newbox;##fx0;e tnho q vlt pro trbalho! ##newbox;##fx0;nmeros!! 14% - 5% + mmmmm ##newbox;##fx0;mmmmm ##newbox;##fx0;d i n h e i r o"
+    },
+    {
+      "key": "classicNiko",
+      "value": "##nameNiko a0.45;Disseram que eu seria a estrela do meu próprio jogo. ##newbox;Acontece que só me usaram pra protótipo. ##newbox;Você se acha chique? Com essas cores todas. ##newbox;Pra mim, você é só um babaca cafona. ##newbox;Some daqui, otário."
+    },
+    {
+      "key": "FischerAll",
+      "value": "##nameFischer;##nikoimg1;##talkerimg0;Pegamos todos os peixes! ##newbox;##nikoimg0;Muito obrigado pela ajuda. ##newbox;Gaste bem essa moeda!"
+    },
+    {
+      "key": "fish0",
+      "value": "##nameFischer;##talkerimg1;Minha nossa! Isto é . . . ##cam2;##nikoimg2;##newbox;##nikoimg1;um camarão-fada azul! ##newbox;##nikoimg0;O mirtilo do mar. ##newbox;##nikoimg1;##cam1;Pro lago com você! ##sp5;. . . ##fx0;  ##nikoimg1;"
+    },
+    {
+      "key": "fish1",
+      "value": "##nameFischer;Minha nossa! Isto é . . . ##cam2;##nikoimg2;##newbox;##nikoimg1;lindo! ##newbox;##nikoimg0;Meu neto sempre dizia que parecia uma nave espacial. ##newbox;Agora ele diz que é a cara de um bluestreak cleaner wrasse. ##newbox;##nikoimg1;##talkerimg1;##cam1;Talvez ajude a limpar o lago! ##sp3;. . . ##fx0; ##nikoimg1;"
+    },
+    {
+      "key": "fish2",
+      "value": "##nameFischer;##talkerimg1;Minha nossa! Isto é . . . ##cam2;##nikoimg2;##newbox;##nikoimg1;um gurami-mel! ##newbox;##nikoimg9;Não se engane. Tem gosto de peixe.  ##newbox;##nikoimg1;##cam1;Então vai pro lago! ##sp3;. . . ##fx0;  ##nikoimg1;"
+    },
+    {
+      "key": "fish3",
+      "value": "##nameFischer;##talkerimg1;Minha nossa! Isto é . . . ##cam2;##nikoimg2;##newbox;##nikoimg1;um loach! ##newbox;##nikoimg0;Igualzinho ao meu treinador de futebol. ##voice1;##newbox;ha ha ##voice0;##newbox;Eu era um craque dos esportes no meu tempo. ##newbox;Eu chutaria uma bola com você, mas nessa idade pescar é mais a minha velocidade.  ##newbox;##nikoimg1;##cam1;Pro lago com esse aqui! ##sp3;. . . ##fx0;  ##nikoimg1;"
+    },
+    {
+      "key": "fish4",
+      "value": "##nameFischer;##talkerimg1;Minha nossa! Isto é . . . ##cam2;##nikoimg2;##newbox;##nikoimg1;um tetra-neon! ##newbox;Ou, como eu gosto de chamar: meio octo-neon! ##nikoimg4;##voice1;##newbox;Hi hi  ##voice0;##newbox;##nikoimg1;##cam1;Pro lago com esse aqui! ##sp3;. . . ##fx0;  ##nikoimg1;"
+    },
+    {
+      "key": "FischerIdle",
+      "value": "##nameFischer;Ahoy! ##nikoimg1;##newbox;Cadê meu anzol? ##newbox;##nikoimg4;Sumiu! ##newbox;##nikoimg9;Estou começando a achar que talvez eu os perca de propósito. ##newbox;Talvez eu continue perdendo porque é muito mais divertido pescar com alguém . . ."
+    },
+    {
+      "key": "FischerNonFish",
+      "value": "##nameFischer;##talkerimg2;##nikoimg1;Minha nossa! Você pescou alguma coisa! ##nikoimg3;##newbox;##nikoimg4;##cam2;Mas acho que não é um peixe. ##newbox;##nikoimg0;Tudo bem! Não temos pressa."
+    },
+    {
+      "key": "Borbie",
+      "value": "##nameBorb;...... ##newbox;................. ##newbox;##nikoimg9;............................... ##newbox;....... ##newbox;##talkerimg1;##nikoimg5;!!!!!"
+    },
+    {
+      "key": "FischerOldFish",
+      "value": "##nameFischer;##nikoimg2;Minha nossa! Você pescou um peixe! ##nikoimg3;##newbox;##nikoimg0;##cam2;Como já pescamos um desses antes, vou devolvê-lo ao oceano. ##nikoimg6;"
+    }
+  ]
+}

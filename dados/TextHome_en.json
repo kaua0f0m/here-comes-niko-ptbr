@@ -1,0 +1,184 @@
+{
+  "items": [
+    {
+      "key": "HairballCity",
+      "value": "Hairball City"
+    },
+    {
+      "key": "pepperMeet",
+      "value": "##namePepper;##talkerimg3;Bom dia! ##newbox;##talkerimg1;Eu sou a Pepper. ##newbox;Sou a gerente executiva da Tadpole Incorporated. ##newbox;##talkerimg2;Vou cuidar da sua candidatura. ##newbox;##talkerimg5;Antes de começar, precisamos ir até Hairball City. ##newbox;##cam1;##talkerimg7;Pode falar com o despachante sobre como chegar lá?"
+    },
+    {
+      "key": "mataMeet",
+      "value": "##nameMata;Ei, vizinho! ##newbox;Você acabou de se mudar, né? ##newbox;Tenho a impressão de que não pretende ficar muito tempo. ##newbox;Mas preciso dizer. ##newbox;Este lugar é bem aconchegante. ##newbox;Quem sabe ele não cresce em você. ##newbox;Ah, é melhor você ir. ##newbox;##cam1;Tem um sapo de óculos te procurando. ##newbox;##cam0;Até mais!"
+    },
+    {
+      "key": "kioskNomoney",
+      "value": "##nameDispatcher;Quer ir para Hairball City? ##newbox;Tem um monte de areia nos trilhos, então não vai rolar. ##newbox;Custa 1 moeda para limpar."
+    },
+    {
+      "key": "kioskBuy",
+      "value": "##nameDispatcher;Quer ir para Hairball City? ##newbox;Custa 1 moeda para limpar a areia dos trilhos. ##addinput:Eu pago!;skip1; ##addinput:Nem pensar!;skip0;  ##newbox;Beleza, até mais. ##end;##newbox; Que fantástico. ##fx1;  ##newbox; Vou te mandar para Hairball City agora mesmo. ##newbox;Até mais. ##newbox;##fx0;  "
+    },
+    {
+      "key": "kioskBought",
+      "value": "##nameDispatcher; Você pode ir para Hairball City quando quiser. ##newbox;É só pegar um trem e escolher o destino."
+    },
+    {
+      "key": "CoastGaurd",
+      "value": "##nameHasselhop;##nikoimg1;Nem se atreva..."
+    },
+    {
+      "key": "BlastFrog",
+      "value": "##nameBlast Frog;Estes canhões de refrigerante te lançam para onde eles apontarem. ##newbox;Cuidado!"
+    },
+    {
+      "key": "FetchQuest",
+      "value": "##nameHigh Frog;Não acho a minha marmita. ##newbox;Que fome!"
+    },
+    {
+      "key": "FetchReward",
+      "value": "##nameHigh Frog;Iupii! Você me achou! ##newbox;Essa é a minha marmita? ##newbox;Valeu por trazer ela para mim. ##newbox;Pega esta moeda!"
+    },
+    {
+      "key": "FetchPost",
+      "value": "##nameHigh Frog;O jeito mais rápido de voltar é pelo canhão de refrigerante atrás de mim."
+    },
+    {
+      "key": "FetchInfo",
+      "value": "##nameLow Frog;Ei! ##newbox;O High Frog subiu ##cam1; naquela torre ali para almoçar. ##newbox;##cam0;Mas deixou a marmita aqui. Pode levar para ele? ##newbox;Para carregar a marmita, é só esbarrar nela."
+    },
+    {
+      "key": "FetchInfoPost",
+      "value": "##nameLow Frog;Valeu pela ajuda!"
+    },
+    {
+      "key": "everyoneCheer",
+      "value": "##cam1;VOCÊ ESTÁ CONTRATADO! ##fx0;"
+    },
+    {
+      "key": "pepperParty",
+      "value": "##namePepper;##fx0;##talkerimg6;Surpresa! Você está contratado! ##newbox;##extratalkerimg2;Você passou no período de teste com louvor. ##newbox;Organizei esta festa para te dar as boas-vindas à família. ##newbox;##extratalkerimg3;Você não acredita no quão rápido eu tive que nadar para chegar antes de você. ##newbox;Estou exausta. ##newbox;##talkerimg5;Vá dar uma volta. Tem muita gente que quer te ver. ##newbox;##extratalkerimg2;Estou tão orgulhosa de você."
+    },
+    {
+      "key": "MoomyParty",
+      "value": "##nameMoomy;Parabéns! ##newbox;Preciso admitir, fiquei meio decepcionado quando soube da notícia. ##newbox;Eu ia te contratar como testador de veículos em tempo integral! ##newbox;Mas pensando bem, nosso plano de saúde provavelmente não cobre esse tipo de trabalho. ##newbox;Enfim, a gente devia comer sementes de girassol juntos qualquer dia!"
+    },
+    {
+      "key": "BlessleyParty",
+      "value": "##nameBlessley;QUERIDO!##fx0; VOCÊ ARRUMOU UM EMPREGO!##fx0; ##newbox;Tem que registrar esse momento, né, Vlog Frog! ##voice1;##newbox;##nameVlog Frog;##cam1;OK! ##voice2;##sp3; ##fx1; ##fx1; ##fx1; ##fx1; ##fx1; ##fx1; ##fx1;"
+    },
+    {
+      "key": "VlogFrogParty",
+      "value": "##nameVlog Frog;Sorria! ##voice1;##sp6; ##fx0; "
+    },
+    {
+      "key": "LouistParty",
+      "value": "##nameLouist;##sp1;Surpresa! ##newbox;Dessa vez eu te encontrei! ##newbox;Esta festa é divertida. ##newbox;Perfeita para uma pessoa adorável como você."
+    },
+    {
+      "key": "SerschelParty",
+      "value": "##nameSerschel;##sp1;Conseguimos chegar aqui sem o Louist sair vagando nem uma vez! ##newbox;Acho que ele estava muito animado para comemorar a sua conquista. ##newbox;Proficiat!"
+    },
+    {
+      "key": "DustanParty",
+      "value": "##nameDustan;##fx0;Rival! Você me superou na única coisa que eu nunca consegui fazer. ##newbox;arrumar um emprego ##newbox;Muito bem! ##newbox;Mas não vou te deixar escapar tão fácil. ##newbox;Seremos rivais para todo o sempre. ##newbox;Eu vou garantir isso."
+    },
+    {
+      "key": "TravisParty",
+      "value": "##nameTravis;##fx0;Surpresa! ##newbox;Quando você for um grande figurão dos negócios, não esqueça o fogo no seu coração que é o vôlei. ##newbox;Afinal, você é o campeão."
+    },
+    {
+      "key": "TrixieParty",
+      "value": "##nameTrixie;##fx0;Surpresa! ##newbox;Você conseguiu esse emprego como um incrível emprego pegando dragão! ##newbox;Continue assim. ##newbox;Você está mandando bem."
+    },
+    {
+      "key": "MitchParty",
+      "value": "##nameMitch;Vou ser sincero. ##newbox;A gente nunca teve conversas muito variadas. ##newbox;Isso provavelmente é culpa minha. ##newbox;Mesmo assim, estou muito orgulhoso de você. ##newbox;Você conseguiu! ##newbox;Você conseguiu tudo!"
+    },
+    {
+      "key": "MaiParty",
+      "value": "##nameMai;Ei, ei, ei! ##newbox;Finalmente a gente consegue conversar. ##newbox;Ver você andando por aí sendo um amigo tão bom para todo mundo. ##newbox;É INSPIRADOR! ##newbox;Você é o mais legal."
+    },
+    {
+      "key": "GunterParty",
+      "value": "##nameGunter;Oi! ##newbox;Tem muita gente aqui. ##newbox;É meio assustador. ##newbox;Mas eu não me perdoaria se perdesse a sua festa!"
+    },
+    {
+      "key": "GabiParty",
+      "value": "##nameLittle Gabi;Ah, oi. ##newbox;Parabéns e tal. ##newbox;Foi a primeira festa em que não precisei arrastar o Gunter. ##newbox;Ele está bem animado. ##newbox;Parece que está se dando bem com o pessoal também."
+    },
+    {
+      "key": "BlippyParty",
+      "value": "##nameBlippy;Parabéns! ##newbox;Você conseguiu o emprego! ##newbox;Foi uma longa caminhada para um fliperama de 136 quilos. ##newbox;Muito obrigado por jogar o meu jogo!"
+    },
+    {
+      "key": "GameKidParty",
+      "value": "##nameGame Kid;É você! ##newbox;Você arrumou um emprego. ##newbox;Legal, eu acho. ##newbox;Emprego é meio chato. ##newbox;Mas se isso te permite fazer os meus desafios épicos, acho que tudo bem."
+    },
+    {
+      "key": "NinaParty",
+      "value": "##nameNina;Você arrumou um emprego!? ##newbox;Nada rebelde, eu diria. ##newbox;Mas muito legal mesmo assim. ##newbox;Continue se rebelando!"
+    },
+    {
+      "key": "NinaParty2",
+      "value": "##nameNina;Ei! ##newbox;Ficou bonito aqui. ##newbox;Toma uma moeda."
+    },
+    {
+      "key": "StijnParty",
+      "value": "##nameStijn;Ei, garoto. ##newbox;Arrumou um emprego, é? ##newbox;Você está crescendo rápido. ##newbox;Não esqueça de tirar um momento para absorver tudo isso, tá?"
+    },
+    {
+      "key": "MelissaParty",
+      "value": "##nameMelissa;Olha só você! ##newbox;Um figurão dos negócios. ##newbox;Ouvi dizer que você é amigo profissional. ##newbox;Parece o trabalho perfeito para você."
+    },
+    {
+      "key": "FischerParty",
+      "value": "##nameFischer;Ora, ora! ##newbox;Você fisgou um emprego! ##newbox;A melhor pescaria do ano, eu diria. ##newbox;Sabe . . . ##newbox;Eu sempre andava com o meu anzol. ##newbox;Naquela época eu pescava com o meu neto todo santo dia. ##newbox;Quando ele se mudou para estudar biologia marinha, fiquei muito feliz por ele. ##newbox;Mas a pescaria nunca mais foi a mesma. ##newbox;Até você aparecer!"
+    },
+    {
+      "key": "FrogKingParty",
+      "value": "##nameFrog King;Bem-vindo à equipe. ##newbox;Com um pouco de esforço, você pode virar o funcionário do mês."
+    },
+    {
+      "key": "PoppyParty",
+      "value": "##namePoppy;Que maravilha saber que você está começando bem a carreira. ##newbox;Não esqueça de ter uma vida fora do trabalho, tá?"
+    },
+    {
+      "key": "PaulParty",
+      "value": "##namePaul;Parabéns, parabéns. ##newbox;Você me impressiona, garoto."
+    },
+    {
+      "key": "FrogtectiveParty",
+      "value": "##nameFrogtective;Parece que a Pepper mandou você para casa só para te surpreender com esta festa enorme. ##newbox;Ela sabia que você estava contratado desde o começo. ##newbox;Caso encerrado!"
+    },
+    {
+      "key": "MataParty",
+      "value": "##nameMata;Ei! ##newbox;Aí está você. ##newbox;Eu desvio o olhar um instante e de repente você é a sensação da cidade. ##newbox;O que me diz? ##newbox;Este lugar é bem legal, não é?"
+    },
+    {
+      "key": "PelicanParty",
+      "value": "##nameConstruction Pelican;Parabéns, peixinho! ##newbox;Você arrumou um emprego. ##newbox;Não deixe o seu chefe te mandar em você."
+    },
+    {
+      "key": "MinoesParty",
+      "value": "##nameMinoes;Ninguém falou comigo ainda. ##newbox;Tem alguma coisa no meu rosto?"
+    },
+    {
+      "key": "MaggieParty",
+      "value": "##nameMaggie;Faz uma eternidade que não vejo tanta gente. ##newbox;Isso deve bastar de socialização pela próxima década."
+    },
+    {
+      "key": "CarrotParty",
+      "value": "##nameCarrot;Estou sentado aqui porque estou um pouco cansado. ##newbox;Não sou preguiçoso! ##newbox;Foi uma longa caminhada desde o trem."
+    },
+    {
+      "key": "DispatchedParty",
+      "value": "##nameDispatcher;O trem para a estabilidade financeira saiu da estação, e você está nele!"
+    },
+    {
+      "key": "MahjongFrog",
+      "value": "##nameMahjong frog;##fx0;Peng!!"
+    }
+  ]
+}

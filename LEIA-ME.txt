@@ -1,0 +1,33 @@
+HERE COMES NIKO! - TRADUÇÃO PT-BR  v1.0.0
+=========================================
+Tradução de fãs, sem fins lucrativos e sem vínculo com a Frog Vibes,
+feita por IA (Claude Code, Sonnet) e testada no jogo pelo criador.
+Você precisa ter o Here Comes Niko! original na Steam.
+Este pacote NÃO contém arquivos do jogo: ele altera a sua cópia local.
+
+COMO INSTALAR
+  1. Feche o jogo.
+  2. Dê dois cliques em Instalar-HereComesNiko-PTBR.exe
+  3. Digite 1 (Instalar) e Enter. Leva de 1 a 2 minutos.
+  4. Abra o jogo pela Steam, com o idioma em English.
+
+  Se o Windows mostrar "O Windows protegeu o computador", clique em
+  "Mais informações" e depois em "Executar assim mesmo". O programa não é
+  assinado digitalmente; alguns antivírus o marcam por engano.
+
+COMO DESINSTALAR
+  Rode o instalador de novo e digite 2 (Restaurar), ou use na Steam:
+  Propriedades > Arquivos instalados > Verificar integridade.
+
+DEPOIS DE UMA ATUALIZAÇÃO DO JOGO
+  Rode o instalador de novo (opção 1). Os originais ficam guardados em
+  "_backup_ptbr" dentro da pasta do jogo (cerca de 1 GB).
+
+PROBLEMAS CONHECIDOS
+  - Textos desenhados dentro de imagens (como o logo) não foram traduzidos.
+  Testado na versão da Steam build 12160917.
+
+CRÉDITOS
+  Criador: kaua0f0m
+  Tradução: Claude Code (Sonnet), modelo de IA da Anthropic
+  Jogo original: Frog Vibes

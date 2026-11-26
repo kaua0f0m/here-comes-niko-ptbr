@@ -1,0 +1,280 @@
+{
+  "items": [
+    {
+      "key": "pepperMain",
+      "value": "##namePepper;##talkerimg7;Um passarinho me contou que a turbina eólica não está girando. ##newbox;##cam1;##talkerimg9;Esse passarinho aqui, para ser exato. ##newbox;Vai perguntar o que houve."
+    },
+    {
+      "key": "kioskNomoney",
+      "value": "##nameDispatcher;Quer ir para Salmon Creek Forest? ##newbox;Tem um monte de folhas nos trilhos, então não vai rolar. ##newbox;Custa 5 moedas para limpar."
+    },
+    {
+      "key": "kioskBuy",
+      "value": "##nameDispatcher;Quer ir para Salmon Creek Forest? ##newbox;Custa 5 moedas para limpar as folhas dos trilhos. ##addinput:Eu pago!;skip1; ##addinput:Nem pensar!;skip0; ##newbox;Beleza, até mais. ##end;##newbox; Fantástico. ##fx1;  ##newbox; Vou te mandar para Salmon Creek Forest agora mesmo. ##newbox;Até mais. ##newbox;##fx0;  "
+    },
+    {
+      "key": "kioskBought",
+      "value": "##nameDispatcher; Você pode ir para Salmon Creek Forest quando quiser. ##newbox;É só pegar um trem e escolher o destino."
+    },
+    {
+      "key": "trainFrog",
+      "value": "##nametip frog;Você pode voltar às ilhas que já visitou entrando no trem!"
+    },
+    {
+      "key": "trainFrog2",
+      "value": "##nameTrain frog;CHUUU CHUUU! ##newbox;Eu preciso de trens!! ##newbox;Alguns trens funcionam com óleo vegetal! ##newbox;Imagino que cheirem a batata frita."
+    },
+    {
+      "key": "VlogFrog",
+      "value": "##nameVlog frog;Mostra esse sorriso lindo, baby! ##fx0;"
+    },
+    {
+      "key": "ForestGull",
+      "value": "##nameGull friend;Ei, gaivotinha! ##newbox;Está gostando de Turbine Town? ##newbox;Eu já enjoei um pouco. ##newbox;É tão agitado. ##newbox;Queria arranjar tempo para uma viagem a Salmon Creek Forest. ##newbox;É uma floresta enorme em volta de uma montanha gigante. ##newbox;Muita natureza e tranquilidade.  ##newbox;Quero um pouco disso!"
+    },
+    {
+      "key": "HQGull",
+      "value": "##nameGull friend;Há um tempo fui num tour pela sede da Tadpole Inc. ##newbox;Foi impressionante e tudo mais . . .  ##newbox;mas quando perguntei onde ficava o banheiro, disseram que eles mijavam na lagoa. ##newbox;Que nojo! ##newbox;Acabei largando um barro no voo de volta. ##newbox;Como uma ave respeitável."
+    },
+    {
+      "key": "townGullNoline",
+      "value": "##nameFry loving gull;Turbine Town tem muitas gaivotas. ##newbox;Dá para imaginar o caos total quando alguém derruba as batatas fritas no chão."
+    },
+    {
+      "key": "babyGull",
+      "value": "##nameBaby gull;Você tem duas opções, amigão. ##newbox;Ou me dá comida, ##newbox;ou some da ##fx0;PORRA DA MINHA FRENTE!!"
+    },
+    {
+      "key": "Britney",
+      "value": "##nameBritney;E aí, parceiro? ##newbox;Só curtindo o tempo. ##newbox;Sem ondas grandes, mais um dia de bobeira com a barriga cheia de petiscos. ##newbox;Não vou reclamar."
+    },
+    {
+      "key": "cultureGull",
+      "value": "##nameCulture gull;Só porque Turbine Town é bem mais nova que Hairball City não quer dizer que não temos cultura! ##newbox;Temos muita cultura, tipo . . . ##newbox;Comer petiscos e gritar uns com os outros!"
+    },
+    {
+      "key": "nikoSCF",
+      "value": "Será que tem o que lá? ##newbox;Parece uma floresta em volta de uma montanha."
+    },
+    {
+      "key": "dragon",
+      "value": "##nameWind Dragon;Hm . . . ##newbox;O que você está fazendo aqui? ##newbox;Desculpa, não recebo muitas visitas hoje em dia. ##newbox;Acho que o povo não precisa mais tanto de dragões do vento. ##newbox;É bom ter companhia. ##newbox;Quer ver o que eu sei fazer? ##addinput:Sim, por favor!;skip2; ##addinput:Nem tanto;skip0; ##newbox;Tudo bem. ##newbox;Que a gente se encontre de novo. ##end; ##newbox;Que tal uma brisa agradável? ##fx0;##newbox;##cam2;Tchan! ##newbox;Nada mal, né? ##newbox;##cam0;Foi divertido. ##newbox;Temos que conversar de novo depois. ##newbox;Estou bem ocupado, sabe. ##newbox;Até dragão do vento precisa fazer o imposto de renda. ##newbox;nojento"
+    },
+    {
+      "key": "dragonPost",
+      "value": "##nameWind Dragon;Olá, pequenino. ##newbox;Tudo certo?"
+    },
+    {
+      "key": "pellyQuest",
+      "value": "##namePelly the Engineer;Meu chefe disse que a turbina eólica não estava girando. ##newbox;Mas pelo que vejo não há nada de errado com ela. ##newbox;##cam2;O problema é que não tem vento. ##newbox;##cam0;Como vou consertar isso? Sou engenheiro, não um deus. ##newbox;O quê? ##newbox;Quer ajudar? ##newbox;Acho que não tem muito o que você possa fazer. ##newbox;##cam1;Se você insiste . . . ##newbox;Talvez perguntar pela cidade?"
+    },
+    {
+      "key": "pellyReward",
+      "value": "##namePelly the Engineer;O vento voltou. ##newbox;Você teve algo a ver com isso? ##newbox;Hehe, seria impossível. ##newbox;Valeu por tentar, mesmo assim. ##newbox;Toma um trocado, amigão."
+    },
+    {
+      "key": "pellyPost",
+      "value": "##namePelly the Engineer;Esses malditos chefes, né?"
+    },
+    {
+      "key": "MelissaStijn",
+      "value": "##nameMelissa;##cam1;##voice0;Caramba, turbinas eólicas são enormes de perto! ##voice1;##newbox;##nameStijn;##cam0;Nem me fale. Me deu inspiração para uma batida foda. ##voice2;##newbox;Pts kts pts kts pts kts! ##voice0;  ##newbox;##nameMelissa;##cam1;. . .  ##newbox;Parece que você só está cuspindo."
+    },
+    {
+      "key": "tipGull1",
+      "value": "##nameKnowledgeable gull;Dizem que se você passar por todos os portais torii, ##cam1;poderá entrar no mundo espiritual."
+    },
+    {
+      "key": "tipGull2",
+      "value": "##nameSuperstitious gull;Não passe pelo ##cam1;portal torii  b r a n c o!  ##newbox;Dá azar."
+    },
+    {
+      "key": "tipGull3",
+      "value": "##nameMythology gull;Você conhece o dragão do vento? ##newbox;É uma besta espiritual que controla o vento.  ##newbox;Se quiser conhecê-lo, só precisa descobrir como entrar no mundo espiritual. ##newbox;Haha ##newbox;Como se isso fosse possível . . ."
+    },
+    {
+      "key": "lockBird",
+      "value": "##nameLock gull;Está vendo esse cadeado? ##newbox;Se você tiver uma chave, pode abri-lo. ##newbox;O melhor jeito de abrir é mergulhar de cabeça nele!"
+    },
+    {
+      "key": "townGull1",
+      "value": "##nameFry gull;Será que estou vendo uma cara nova? ##newbox;O que traz você aqui? ##newbox;Eu vim atrás de batata frita."
+    },
+    {
+      "key": "townGull2",
+      "value": "##nameFriendly gull;Bem-vindo a Turbine Town! ##newbox;##cam1;Batizada em homenagem à nossa majestosa turbina eólica. ##newbox;##cam2;A cidade é toda feita de contêineres. ##newbox;##cam0;Como eles vieram parar aqui? ##newbox;Ficamos pedindo um monte de petiscos online. ##newbox;Depois de um tempo, a transportadora simplesmente largou tudo na ilha, contêiner e tudo. ##newbox;Imóvel de graça!"
+    },
+    {
+      "key": "townGull3",
+      "value": "##nameAC gull;Que tal esses aparelhos de ar-condicionado? ##newbox;Eles fazem uma ventania danada. ##newbox;Alguns ligam e desligam dependendo da cor em que você deixa o botão."
+    },
+    {
+      "key": "hbcHandsomeFrog",
+      "value": "##nameHandsome Frog;Sapos são de sangue frio ##newbox;mas ##newbox;##nikoimg5;##talkerimg1;##fx0;quando vejo você meu coração esquenta numa chama ardente de amor."
+    },
+    {
+      "key": "ButtonBird",
+      "value": "##nameButton Bird;Esses botões mudam se os objetos rosa ou azuis ficam ativos. ##newbox;Se ao menos o manual explicasse como desativar meu eterno sentimento de pavor."
+    },
+    {
+      "key": "dog",
+      "value": "##nameDog;Veio buscar a moeda? ##newbox;Sua coragem me impressiona! ##fx0;"
+    },
+    {
+      "key": "dog2",
+      "value": "##nameDog;B 4 R 1<!"
+    },
+    {
+      "key": "kappa",
+      "value": "##nameKappa;qUaSe ##fx0;lÁ! ##fx0;"
+    },
+    {
+      "key": "BugQuest",
+      "value": "##nameBlessley;Oi, querido! ##newbox;Por que estou neste lixão, você pergunta? ##newbox;Aqui é o melhor lugar para achar deliciosas borboletas verdes e vermelhas. ##newbox;Pode trazer 30 delas para mim? ##newbox;Vlw!"
+    },
+    {
+      "key": "BugReward",
+      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Estou sentindo cheiro##sp5; . . .##sp0; de insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÁ ELES! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Meio salgado demais. Boa textura. ##newbox;##talkerimg1;##fx2;Toma uma moeda, querido."
+    },
+    {
+      "key": "BugPost",
+      "value": "##nameBlessley;##talkerimg1;Vlw, querido."
+    },
+    {
+      "key": "FlowerQuest",
+      "value": "##nameLittle Gabi;##nikoimg9;Ai ##newbox;##nikoimg2;Preciso de mais flores, mas os 3 canteiros estão no topo daquelas torres enormes! ##newbox;Não consigo subir, é perigoso demais. ##newbox;##nikoimg9;Tenho tipo 10 anos ou algo assim."
+    },
+    {
+      "key": "FlowerReward",
+      "value": "##nameLittle Gabi;##nikoimg3;Você plantou todas as flores. ##newbox;##nikoimg0;Isso deve me aproximar da minha meta. ##newbox;##nikoimg1;Toma a grana."
+    },
+    {
+      "key": "FlowerPost",
+      "value": "##nameLittle Gabi;Ainda preciso de mais flores para chegar na minha meta. ##newbox;E você parece querer mais grana. ##newbox;Talvez em outra ilha."
+    },
+    {
+      "key": "FlowerShovel",
+      "value": "##nameshovelin' Frog;Pegue a pá e pule para remover as flores e devolver os bulbos. ##nikoimg7;"
+    },
+    {
+      "key": "FlowerPlant",
+      "value": "##nameFlowery Frog;Pegue os bulbos e pule num vaso para plantá-los! ##nikoimg7;"
+    },
+    {
+      "key": "DustanReward",
+      "value": "##nameDustan;É você, meu ##fx0;##talkerimg1;rival. ##newbox;##talkerimg0;Você me encontrou mais uma vez. ##nikoimg3;##newbox;##nikoimg2;Minha jornada em busca de terreno inexplorado ainda não acabou. ##newbox;Você leva sua recompensa. Eu continuo minha busca. ##nikoimg6;"
+    },
+    {
+      "key": "DustanPost",
+      "value": "##nameDustan;Quem pensa em escalar uma turbina eólica? ##newbox;Pelo visto, pelo menos duas pessoas. ##nikoimg6;"
+    },
+    {
+      "key": "SerschelSearch",
+      "value": "##nameSerschel;##sp1;Perdi meu marido de novo! ##newbox;##nikoimg9;Este lugar não parece muito seguro, espero que ele esteja bem."
+    },
+    {
+      "key": "SerschelHappy",
+      "value": "##nameSerschel;##nikoimg5;##fx0;LÁ ESTÁ ELE! ##newbox;##nikoimg2;##sp1;Estamos procurando um bom lugar para morar. ##newbox;##nikoimg9;Acho que Turbine Town é um pouco caótica demais para nós."
+    },
+    {
+      "key": "LouistLost",
+      "value": "##nameLouist;##sp1;Me perdi de novo. ##newbox;##nikoimg2;Pode me levar até meu marido? ##newbox;Não pule nem mergulhe, por favor. Estou com dor de barriga."
+    },
+    {
+      "key": "LouistReward",
+      "value": "##nameLouist;##sp1;##nikoimg1;##fx1;Merci! ##newbox;##nikoimg2;Nossas viagens estão longe de acabar. ##newbox;##nikoimg7;Aqui está um doce de metal para você, querido."
+    },
+    {
+      "key": "LouistHappy",
+      "value": "##nameLouist;##sp1;##nikoimg2;Este lugar é uma bagunça, ##newbox;##nikoimg7;mas contanto que eu esteja com Serschel, me sinto à ##fx1;vontade."
+    },
+    {
+      "key": "hbcTravis",
+      "value": "##nameTrixie;##nikoimg7;Ei, você! ##newbox;##nikoimg0;Como veio parar aqui em cima? ##newbox;Não tem medo de altura? ##nikoimg3;##newbox;Então ouça isto. ##nikoimg9;##newbox;Inventei um esporte novo chamado ##nikoimg5;##voice2;##talkerimg1;##fx0;VÔLEI ##sp7; ##sp0;##fx0;AÉREO  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;##newbox;Não deixe a bola tocar a quadra. ##newbox;Devolva para mim cinco vezes e você ganha! ##newbox;Um conselho: ##nikoimg9;Segure PULO ao subir na rajada para ganhar mais altura. ##newbox;Tente acertar a bola quando estiver bem alta!"
+    },
+    {
+      "key": "hbcTravisWin",
+      "value": "##nameTrixie;##nikoimg1;##talkerimg2;Ei ei ei! Você conseguiu! ##newbox;##talkerimg0;Você é um mestre dos céus. ##newbox;Volte se quiser melhorar suas habilidades de ##nikoimg5;##voice2;##talkerimg1;##fx0;VÔLEI ##sp7; ##sp0;##fx0;AÉREO  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;. ##newbox;Ah, ##sp6; ##sp0;pegue este troféu em forma de moeda. Você merece."
+    },
+    {
+      "key": "hbcTravisWon",
+      "value": "##nameTrixie;Já conheceu meu irmão, Travis? ##newbox;Ele acha que esporte é só questão de tamanho. ##newbox;Ele jamais conceberia algo tão incrível quanto ##nikoimg5;##voice2;##talkerimg1;##fx0;VÔLEI ##sp7; ##sp0;##fx0;AÉREO  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;"
+    },
+    {
+      "key": "FischerAll",
+      "value": "##nameFischer;##nikoimg1;##talkerimg0;Pegamos todos os peixes! ##newbox;##nikoimg0;Muito obrigado pela ajuda. ##newbox;Gaste bem essa moeda!"
+    },
+    {
+      "key": "fish0",
+      "value": "##nameFischer;Meu Deus! Isto é . . . ##cam2;##nikoimg2;##newbox;um Corydoras albino, se meus olhos não me enganam. ##nikoimg9;##newbox;##nikoimg1;##talkerimg1;##cam1;Vamos colocar num dos meus contêineres! ##sp3;. . . ##fx0;"
+    },
+    {
+      "key": "fish1",
+      "value": "##nameFischer;Meu Deus! Isto . . .##cam2; ##nikoimg2;##newbox;é a cara de um amigo meu. ##nikoimg9;##newbox;##nikoimg1;##talkerimg1;##cam1;Para o contêiner você vai! ##sp3;. . . ##fx0; "
+    },
+    {
+      "key": "fish2",
+      "value": "##nameFischer;##talkerimg2;Meu Deus! Isto é . . .  ##cam2;##nikoimg2;##newbox;##nikoimg5;##talkerimg2; uma piranha?! ##newbox;Por que você me daria isso? ##newbox;Aaah! ##newbox;##cam1;Rápido, para o contêiner! ##sp3;. . . ##fx0; "
+    },
+    {
+      "key": "fish3",
+      "value": "##nameFischer;##talkerimg1;Meu Deus! Isto é . . . ##cam2;##nikoimg2;##newbox;##nikoimg8;algum tipo de pipa? ##newbox;Parece um peixe, eu acho. ##newbox;##nikoimg1;##cam1;Então vai para o contêiner! ##sp3;. . . ##fx0; "
+    },
+    {
+      "key": "fish4",
+      "value": "##nameFischer;##talkerimg1;Meu Deus! Isto é . . . ##cam2;##newbox;um camarão da areia! ##newbox;O mais arenoso dos camarões. ##newbox;##nikoimg1;##cam1;Para o contêiner, carinha! ##sp3;. . . ##fx0; "
+    },
+    {
+      "key": "FischerIdle",
+      "value": "##nameFischer;Ahoy! ##nikoimg1;##newbox;##talkerimg2;##nikoimg4;Perdi meu anzol de novo. ##nikoimg7;##newbox;##nikoimg2;Por que fazem essas coisas tão pequenas, afinal? ##newbox;Peixe tem boca grande o bastante. ##newbox;##talkerimg0;##nikoimg0;Pode me ajudar de novo? ##newbox;Vocês, jovens, são cheios de energia, né?"
+    },
+    {
+      "key": "FischerNonFish",
+      "value": "##nameFischer;##talkerimg2;##nikoimg1;Meu Deus! Você pescou alguma coisa! ##nikoimg3;##newbox;##nikoimg4;Mas acho que não é um peixe. ##newbox;##nikoimg0;Tudo bem! Não temos pressa."
+    },
+    {
+      "key": "FischerOldFish",
+      "value": "##nameFischer;##nikoimg2;Meu Deus! Você pescou um peixe! ##nikoimg3;##newbox;##nikoimg0;Como já pegamos um desses antes, vou devolvê-lo ao oceano. ##nikoimg6;"
+    },
+    {
+      "key": "Postman",
+      "value": "##nameNoah;##sp5;##nikoimg9;Ufa . . . ##sp0;##newbox;##nikoimg0;Passei o dia inteiro arrastando correspondência nova para esses caras ##newbox;##nikoimg5;e ainda não vejo o fim."
+    },
+    {
+      "key": "song0CantBuy",
+      "value": "##nameMusic Frog;##nikoimg1;Volte aqui quando tiver pelo menos 3 fitas cassete!"
+    },
+    {
+      "key": "song0NotBought",
+      "value": "##nameMusic Frog;##nikoimg1;Ei, você! ##newbox;Me dê 3 fitas cassete e eu coloco uma música legal. ##addinput:Não!;skip0; ##addinput:Sim, por favor!;skip1; ##newbox;Beleza, talvez depois. ##end;##newbox; Beleza, fechado! ##fx0;"
+    },
+    {
+      "key": "song0Bought",
+      "value": "##nameMusic Frog;##nikoimg1;É ISSO AÍ!"
+    },
+    {
+      "key": "song1CantBuy",
+      "value": "##nameMusic Frog;##nikoimg1;Volte aqui quando tiver pelo menos 3 fitas cassete!"
+    },
+    {
+      "key": "song1NotBought",
+      "value": "##nameMusic Frog;##nikoimg1;Ei, você! ##newbox;Me dê 3 fitas cassete e eu coloco uma música apimentada. ##addinput:Não!;skip0; ##addinput:Sim, por favor!;skip1; ##newbox;Beleza, talvez depois. ##end;##newbox; Beleza, fechado! ##fx0;"
+    },
+    {
+      "key": "song1Bought",
+      "value": "##nameMusic Frog;##nikoimg1;É ISSO AÍ!"
+    },
+    {
+      "key": "song2CantBuy",
+      "value": "##nameMusic Frog;##nikoimg1;Volte aqui quando tiver pelo menos 3 fitas cassete!"
+    },
+    {
+      "key": "song2NotBought",
+      "value": "##nameMusic Frog;##nikoimg1;Ei, você! ##newbox;Me dê 3 fitas cassete e eu coloco uma música saltitante. ##addinput:Não!;skip0; ##addinput:Sim, por favor!;skip1; ##newbox;Beleza, talvez depois. ##end;##newbox; Beleza, fechado! ##fx0;"
+    },
+    {
+      "key": "song2Bought",
+      "value": "##nameMusic Frog;##nikoimg1;É ISSO AÍ!"
+    }
+  ]
+}

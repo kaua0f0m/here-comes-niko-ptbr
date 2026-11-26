@@ -1,0 +1,312 @@
+{
+  "items": [
+    {
+      "key": "HairballCity",
+      "value": "Hairball City"
+    },
+    {
+      "key": "hbc",
+      "value": "##name; ##newbox; ##newbox; ##newbox; ##newbox; ##newbox;"
+    },
+    {
+      "key": "pepperMain",
+      "value": "##namePepper;##talkerimg7;Recebemos uma denúncia de que algo terrível aconteceu nesta piscina. ##newbox;##cam1;##talkerimg7;Parece que já tem um detetive no caso. ##newbox;Vá perguntar se ele precisa de ajuda."
+    },
+    {
+      "key": "detectiveQuest",
+      "value": "##nameFrogtective;Ei, novato! ##newbox;Eu sou o Frogtective. ##newbox;Você também está nesse caso? ##newbox;Bom, prepare-se, é meio macabro. ##newbox;Olha só, a boia deste pobre garoto foi . . . ##newbox;##fx2;ASSASSINADA!  ##voice2;##newbox;##nameCulley;##cam1;Minha boia, minha pobre boia!  ##voice0;##newbox;##nameFrogtective;##cam0;Casos assim fazem a gente pensar. ##newbox;Como o mundo chegou a este ponto? ##newbox;Mas agora não é hora de se distrair. ##newbox;##cam3;##fx3;##name???;é que eu preciso fazer xixi ##newbox;##nameFrogtective;##cam0;. . . ##newbox;Não, temos um caso para resolver! ##newbox;##fx4;Você! ##newbox;Novato. ##newbox;##cam2;Vá examinar a cena do crime e veja o que descobre. ##newbox;##cam0;Volte aqui quando tiver dado uma boa olhada. "
+    },
+    {
+      "key": "detectiveReward",
+      "value": "##nameFrogtective;Espero que tenha dado uma boa olhada. ##newbox;Porque vamos resolver este caso aqui e agora! ##fx4;##newbox;Vamos repassar o que sabemos. ##newbox;Primeiro, quem é a vítima? ##addinput:Eu;skip1; ##addinput:A boia;skip0; ##addinput:A sociedade;skip1; ##newbox;##fx5;Correto! ##skip1;##newbox;Gosto do seu raciocínio. Mas sabemos que foi a boia deste garoto que foi assassinada. ##newbox;Segundo, qual é a arma do crime? ##addinput:Insultos;skip1; ##addinput:Canhão laser;skip1; ##addinput:Tesoura;skip0; ##newbox;Correto! ##fx5;##skip1;##newbox;É uma ideia bonita, mas vamos dizer que foi algo mais realista. Tipo uma tesoura! ##newbox;Por fim, há alguma prova que diga quem ou o quê cometeu este crime? ##addinput:As pegadas!;skip0; ##addinput:A areia meio escura!;skip1; ##addinput:A tesoura!;skip1; ##addinput:A fita amarela!;skip1; ##newbox;Sim! ##fx5;##skip1;##newbox;Não exatamente . . . ##newbox;##cam3;Se olharmos de perto essas pegadas, acho que resolvemos o caso. ##newbox;São pegadas inconfundíveis de um coelho! ##newbox;##cam0;Isso significa que o culpado é ##newbox;. . . ##newbox;. . . ##newbox;. . . ##newbox;##fx1;Este coelhinho! ##newbox;O próprio dono da boia! ##voice2;##newbox;##nameCulley;##cam1;Eu . . . ##newbox;Eu . . . ##newbox;EU CONFESSO! ##newbox;FUI EU QUEM ASSASSINOU A BOIA. ##newbox;MINHA MÃE DISSE QUE EU TINHA QUE USÁ-LA. ##newbox;MAS JÁ TENHO IDADE PARA NADAR SOZINHO. ##newbox;SOU UM MENINO GRANDE!  ##voice0;##newbox;##nameFrogtective;##cam0;##fx7;Caso encerrado. ##newbox;Ótimo trabalho, novato. ##newbox;Precisamos de mais gente como você do nosso lado. ##newbox;Tenho uma coisinha para você. "
+    },
+    {
+      "key": "detectivePost",
+      "value": "##nameFrogtective;Dá para pensar que eu trabalho com a polícia, mas não. ##newbox;Sou um sapo, não um porco. ##newbox;Sou só um desvendador de mistérios em busca da verdade."
+    },
+    {
+      "key": "nikoCrime",
+      "value": "##nikoimg9;Hmmm, sim. ##newbox;Aqui rolou um crime."
+    },
+    {
+      "key": "MelissaStijn",
+      "value": "##nameStijn;##cam0;##voice0;Quer mergulhar? ##voice1; ##newbox;##nameMelissa;##cam1;Vai você primeiro. ##voice0;##newbox;##nameStijn;##cam0;Vai você primeiro!"
+    },
+    {
+      "key": "culley",
+      "value": "##nameCulley;Minha boia, minha pobre boia!"
+    },
+    {
+      "key": "culleyPost",
+      "value": "##nameCulley;Sou um menino grande. Sei nadar sozinho."
+    },
+    {
+      "key": "hatkid",
+      "value": "##nameHat Kid;##fx0;Ah, oi! ##newbox;Estou dando uma pausa. ##newbox;Você cuida dessa coisa toda de pular. Beleza?"
+    },
+    {
+      "key": "frogFloaty",
+      "value": "##nameVacation Frog;##fx0;Claro que sei nadar! ##fx0;Sou um sapo! ##newbox;Essa boia é só enfeite . . ."
+    },
+    {
+      "key": "Fizzy",
+      "value": "##nameFizzy the Frog;##fx0;Opa, e aí! ##newbox;Eu sou o Fizzy, o sapo! ##newbox;1 2 3, 1 2 3! ##newbox;Vocês não querem pular comigo?! ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;Escuta, garoto. ##newbox;Não me pagam o suficiente para te distrair o dia inteiro. "
+    },
+    {
+      "key": "townGull2",
+      "value": "##nameMom gull;Meu bebê é o melhor! Ele voou sozinho desde Turbine Town até aqui!"
+    },
+    {
+      "key": "townGull3",
+      "value": "##nameMom gull;Meu bebê é o melhor! Ele vai crescer e ser contador na sede da Tadpole inc.!"
+    },
+    {
+      "key": "babyGull",
+      "value": "##nameBaby gull;que . . . sono . . ."
+    },
+    {
+      "key": "babyGull2",
+      "value": "##nameBaby gull;Farinha é meu númelo favorito."
+    },
+    {
+      "key": "Britney",
+      "value": "##nameBritney;Dizem que as banheiras fumegantes da The Bathhouse são a coisa mais relaxante do mundo. ##newbox;Eu digo que nada supera água de piscina morninha."
+    },
+    {
+      "key": "bunkid1",
+      "value": "##nameClint;Será que eles enchem isso aí com\ncuspe de sapo de verdade?"
+    },
+    {
+      "key": "bunkid2",
+      "value": "##nameCoco;Clover disse que o mais baixo não era tão alto assim. ##newbox;Pois é alto, sim! Aah, odeio altura. ##newbox;Posso até parecer que estou sorrindo, mas garanto . . . ##newbox;##fx0;esta é uma cara de pavor."
+    },
+    {
+      "key": "bunkid4",
+      "value": "##nameClover;Eu sou o próximo, tá? ##newbox;Nem pense em furar a fila! ##newbox;Você vai se arrepender. ##newbox;Meu pai é matador de aluguel, sabia?"
+    },
+    {
+      "key": "bundad",
+      "value": "##nameDavid D. Carota;Ah, você é um desses 'amigos profissionais', né? ##newbox;Parece emocionante. ##newbox;Eu sou só um humilde sebeiro. ##newbox;Tipo um jardineiro. Mas, hã . . . ##newbox;mais específico."
+    },
+    {
+      "key": "bunmom",
+      "value": "##nameMarry D. Carota;Olá, olá! ##newbox;Estamos só passeando com as crianças. ##newbox;Elas se divertem enquanto o David e eu levamos numa boa. ##newbox;Elas adoram correr, quer dizer, andar com cuidado, ao redor da piscina. "
+    },
+    {
+      "key": "dirk",
+      "value": "##nameDirk;Ótima ideia vir à piscina hoje, Wollie. ##newbox;O clima está hamsterífico! ##newbox;##nameWollie;##cam1;##fx0;##voice1;Hamsterífico? ##newbox;Somos porquinhos-da-índia, seu bobo."
+    },
+    {
+      "key": "nikoPink",
+      "value": "##nikoimg9;Um sapo grande e um sapo pequeno. . . ##newbox;Acho que o pequeno é o filhote deles? ##newbox;##nikoimg0;Mas não sou cientista de sapos."
+    },
+    {
+      "key": "nikoBall",
+      "value": "Eu jogava futebol. . . ##newbox;era bem 'bolado'. ##newbox;##nikoimg3;he he"
+    },
+    {
+      "key": "trainfrog",
+      "value": "##nameTrain frog;Nossa, eu amo muito trens! ##newbox;Sabia que antigamente, ##newbox;se você tivesse passagem de terceira classe, ##newbox;viajava num vagão de carga de madeira, sem teto? ##newbox;Um dia de chuva estragava qualquer viagem de trem."
+    },
+    {
+      "key": "handsomeFrog",
+      "value": "##nameHandsome frog;Quer cair na piscina e ver quem aguenta mais tempo sem respirar? ##newbox;Tenho certeza de que eu ganharia. ##newbox;Não só porque sou um sapo. ##newbox;Mas porque . . . ##newbox;##fx0;##talkerimg1;Estou prendendo a respiração desde o momento em que vi você."
+    },
+    {
+      "key": "kioskNomoney",
+      "value": "##nameDispatcher;Quer ir para a Bathhouse? ##newbox;Tem um monte de neve nos trilhos, então não vai rolar. ##newbox;Custa 5 moedas para limpar."
+    },
+    {
+      "key": "kioskBuy",
+      "value": "##nameDispatcher;Quer ir para a Bathhouse? ##newbox;Custa 5 moedas para limpar a neve dos trilhos. ##addinput:Eu pago!;skip1; ##addinput:Nem pensar!;skip0; ##newbox;Beleza, até mais. ##end;##newbox; Fantástico. ##fx1;  ##newbox; Vou mandar você para a Bathhouse agora mesmo. ##newbox;Até mais. ##newbox;##fx0;  "
+    },
+    {
+      "key": "kioskBought",
+      "value": "##nameDispatcher; Você pode ir à Bathhouse quando quiser. ##newbox;É só pegar um trem e escolher o destino."
+    },
+    {
+      "key": "frogFlowerHint1",
+      "value": "##namehint Frog;Flores te dando trabalho? ##newbox;Quer uma dica?##addinput:Sem spoilers!;skip0; ##addinput:Sim, por favor!;skip1; ##newbox;Ah, muito corajoso. ##end;##newbox;Pode parecer que você precisa usar cada semente da melhor forma, mas nem sempre é assim! ##newbox;Aqui, você precisa achar um lugar para cada semente que permita que as outras também cresçam."
+    },
+    {
+      "key": "frogFlowerHint2",
+      "value": "##namehint Frog;Essa é difícil, né? ##newbox;Quer uma dica?##addinput:Sem spoilers!;skip0; ##addinput:Sim, por favor!;skip1; ##newbox;Estou aqui quando precisar! ##end;##newbox;Reparou que o caminho da semente azul está bloqueado por flores? ##newbox;Você vai querer plantar a semente vermelha primeiro."
+    },
+    {
+      "key": "VlogFrog",
+      "value": "##namevlog Frog;Ela me mandou pegar o lado bom dela. ##newbox;##nikoimg9; Mas ela não para de se mexer!"
+    },
+    {
+      "key": "BugQuest",
+      "value": "##nameBlessley;Ah, a piscina. ##newbox;O lugar perfeito para caçar insetos. ##newbox;Está ouvindo esse barulho? ##newbox;As cigarras estão te chamando. ##newbox;Pode me trazer 30 delas?"
+    },
+    {
+      "key": "BugReward",
+      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Será que sinto cheiro de##sp5; . . .##sp0; insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÁ ELES! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Nossa! Estava delicioso. ##newbox;Valeu, queridinho. ##newbox;O zumbido deixa tudo mais picante. ##newbox;Toma um dinheiro, queridinho!"
+    },
+    {
+      "key": "BugPost",
+      "value": "##nameBlessley;##talkerimg1;Valeu, queridinho."
+    },
+    {
+      "key": "FlowerQuest",
+      "value": "##nameLittle Gabi;##nikoimg3;Achei esses 3 canteiros! ##newbox;Mas não consigo descobrir como plantar as flores. ##newbox;Argh!"
+    },
+    {
+      "key": "FlowerReward",
+      "value": "##nameLittle Gabi;##nikoimg8;Enquanto você estava ocupado, eu também descobri, sabia? ##newbox;##nikoimg6;Mesmo assim, você ajudou a plantar, então leva a recompensa."
+    },
+    {
+      "key": "FlowerPost",
+      "value": "##nameLittle Gabi;##nikoimg9;Espero que todas essas flores assustem muito o meu irmão Gunter!"
+    },
+    {
+      "key": "FlowerShovel",
+      "value": "##nameshovelin' Frog;Pegue a pá e pule para remover as flores e devolver os bulbos. ##nikoimg7;"
+    },
+    {
+      "key": "FlowerPlant",
+      "value": "##nameFlowery Frog;Pegue os bulbos e pule em um vaso para plantá-los! ##nikoimg7;"
+    },
+    {
+      "key": "BugQuest",
+      "value": "##nameBlessley;É hora da piscina, queridinho! ##newbox;Mas não vim para nadar. ##newbox;Estou procurando borboletas vermelhas raras. ##newbox;Consegue achar 30 para mim? ##newbox;Valeu!"
+    },
+    {
+      "key": "BugReward",
+      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Será que sinto cheiro de##sp5; . . .##sp0; insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;ME DÁ ELAS! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Muito doce. Muito bom. ##newbox;##talkerimg1;##fx2;Toma uma moeda pelo trabalho."
+    },
+    {
+      "key": "SerschelSearch",
+      "value": "##nameSerschel;##sp1;Ei, você aí!##nikoimg1; ##newbox;##nikoimg2;Viu uma tartaruga bonitona por aí? ##newbox;Ele é meu marido e tem o dom de se perder. ##newbox;Se encontrar, pode trazê-lo de volta para mim? ##newbox;Estou bem preocupado."
+    },
+    {
+      "key": "SerschelHappy",
+      "value": "##nameSerschel;##nikoimg5;VOCÊ ACHOU ELE! ##newbox;##nikoimg0;##sp1;Onde esse casca-grossa problemático estava dessa vez? ##newbox;##nikoimg2;Ele vive se perdendo desde que nos conhecemos. ##newbox;Mesmo depois de tantos anos, ainda fico preocupado quando ele some de vista."
+    },
+    {
+      "key": "LouistLost",
+      "value": "##nameLouist;##sp1;Hã, ah . . .##nikoimg2; ##newbox;O-olá, querido. ##newbox;Parece que eu me perdi!  ##newbox;Se não for incômodo, poderia me levar de volta ao meu marido? Ele é uma tartaruga. Igual a mim!##nikoimg3;  ##newbox;##nikoimg2;Para me pegar, é só esbarrar em mim! ##newbox;Mais uma coisa! ##newbox;Por favor, não pule nem mergulhe mais de 3 vezes."
+    },
+    {
+      "key": "LouistReward",
+      "value": "##nameLouist;##sp1;##nikoimg1;Viva, viva! ##newbox;Finalmente estou com meu querido marido de novo. ##newbox;Agora podemos continuar curtindo nossa viagenzinha. ##newbox;##nikoimg3;Obrigado do fundo do meu coração. ##newbox;Aqui está uma lembrancinha, um presente para você!"
+    },
+    {
+      "key": "LouistHappy",
+      "value": "##nameLouist;##sp1;Obrigado de novo, querido. ##newbox;Direção não é meu forte. ##newbox;Espero que o Serschel esteja bem. Ele se preocupa tanto. ##newbox;Preciso comprar uns doces para animá-lo."
+    },
+    {
+      "key": "hbcTravis",
+      "value": "##nameTrixie;##nikoimg7;Splish splash! ##newbox;##nikoimg0;Hora de mergulhar no ##nikoimg5;##voice2;##talkerimg1;##fx0;VÔLEI ##sp7; ##sp0;##fx0;AQUÁTICO  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;##newbox;Rebata a bola de volta para mim 5 vezes para ganhar. ##newbox;Não deixe ela cair na água! ##newbox;Eu? ##newbox;##nikoimg8;Não vou entrar na piscina. Não sou louca."
+    },
+    {
+      "key": "hbcTravisWin",
+      "value": "##nameTrixie;##nikoimg3;##talkerimg2;SPLISH SPLASH SPLOOSH! ##newbox;##nikoimg9;Você é tipo uma sereia com pernas. ##newbox;##talkerimg0;Acho que isso é só uma pessoa. Mas você é ótimo nisso mesmo assim. ##nikoimg6;##newbox;##nikoimg9;Pegue este picolé em formato de moeda. ##newbox;Sabor esquisito, pra ser sincera."
+    },
+    {
+      "key": "hbcTravisWon",
+      "value": "##nameTrixie;##nikoimg1;Valeu por jogar comigo! Foi desafialoso. ##newbox;##nikoimg6;Volte se quiser ficar ainda melhor no\n##nikoimg5;##voice2;##talkerimg1;##fx0;VÔLEI ##sp7; ##sp0;##fx0;AQUÁTICO  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;"
+    },
+    {
+      "key": "FischerAll",
+      "value": "##nameFischer;##nikoimg1;##talkerimg0;Pegamos todos os peixes! ##newbox;##nikoimg0;Muito obrigado pela ajuda. ##newbox;Gaste bem essa moeda!"
+    },
+    {
+      "key": "fish0",
+      "value": "##nameFischer;##talkerimg1;Nossa! Isto é . . . ##cam2;##nikoimg2;##newbox;##nikoimg5;um filhote de crocodilo? ##newbox;Cadê a sua mãe, pequenino? ##newbox;Não sobrevive mordendo sungas. ##newbox;##nikoimg1;##cam1;Pode ir!  ##sp3;. . . ##fx0;##nikoimg1;"
+    },
+    {
+      "key": "fish1",
+      "value": "##nameFischer;Nossa! Isto é . . . ##cam2;##nikoimg2;##newbox;##nikoimg7;um gramma loreto! ##newbox;Pode até ter cores divertidas, mas acho que não estava se divertindo na piscina. ##newbox;##nikoimg1;##talkerimg1;##cam1;Pronto, peixinho.  ##sp3;. . . ##fx0;##nikoimg1;"
+    },
+    {
+      "key": "fish2",
+      "value": "##nameFischer;##talkerimg1;Nossa! Isto é . . .  ##cam2;##nikoimg2;##newbox;##nikoimg7;um tubarão! ##newbox;Isto não é filme de ação barato, Sr. Tubarão. ##newbox;##nikoimg1;##cam1;Pode voltar para o oceano agora.  ##sp3;. . . ##fx0;##nikoimg1;"
+    },
+    {
+      "key": "fish3",
+      "value": "##nameFischer;##talkerimg1;Nossa! Isto é . . . ##cam2;##nikoimg2;##newbox;##nikoimg7;uma lula! ##newbox;##nikoimg0;Tenho umas canetas vazias em casa. ##newbox;Quem sabe você as encha um dia?  ##newbox;##nikoimg1;##cam1;Mas primeiro vamos te levar para o oceano.  ##sp3;. . . ##fx0;##nikoimg1;"
+    },
+    {
+      "key": "fish4",
+      "value": "##nameFischer;##talkerimg1;Nossa! Isto é . . . ##cam2;##nikoimg2;##newbox;##nikoimg1;uma tartaruga! ##newbox;##nikoimg0;Esta se parece muito com dois amigos meus. ##newbox;Você já os conheceu? ##newbox;##nikoimg1;##cam1;Até mais, tartaruga!  ##sp3;. . . ##fx0;##nikoimg1;"
+    },
+    {
+      "key": "FischerIdle",
+      "value": "##nameFischer;Ahoy! ##nikoimg1;##newbox;##talkerimg2;##nikoimg4;Perdi meu anzol de novo. ##newbox;Que pena. ##newbox;Eu ia ajudar a piscina a se livrar de uns peixes. ##newbox;Peixe não deveria ficar em piscina. ##newbox;Não faz bem para eles nem para os visitantes. ##newbox;##nikoimg7;##talkerimg1;Ei! ##newbox;##nikoimg6;Você pode ajudar, não pode?"
+    },
+    {
+      "key": "FischerNonFish",
+      "value": "##nameFischer;##talkerimg2;##nikoimg1;Nossa! Você pescou alguma coisa! ##nikoimg3;##newbox;##nikoimg4;##cam2;Mas acho que não é um peixe. ##newbox;##nikoimg0;Tudo bem! Não temos pressa."
+    },
+    {
+      "key": "FischerOldFish",
+      "value": "##nameFischer;##nikoimg2;Nossa! Você pescou um peixe! ##nikoimg3;##newbox;##nikoimg0;##cam2;Como já pegamos um desses antes, vou devolvê-lo ao oceano. ##nikoimg6;"
+    },
+    {
+      "key": "song0CantBuy",
+      "value": "##nameMusic Frog;##nikoimg1;Volte aqui quando tiver pelo menos 3 fitas cassete!"
+    },
+    {
+      "key": "song0NotBought",
+      "value": "##nameMusic Frog;##nikoimg1;Ei, você! ##newbox;Me dê 3 fitas cassete e eu coloco uma música legal. ##addinput:Não!;skip0; ##addinput:Sim, por favor!;skip1; ##newbox;Beleza, talvez depois. ##end;##newbox; Beleza, combinado! ##fx0;"
+    },
+    {
+      "key": "song0Bought",
+      "value": "##nameMusic Frog;##nikoimg1;É ISSO AÍ!"
+    },
+    {
+      "key": "song1CantBuy",
+      "value": "##nameMusic Frog;##nikoimg1;Volte aqui quando tiver pelo menos 3 fitas cassete!"
+    },
+    {
+      "key": "song1NotBought",
+      "value": "##nameMusic Frog;##nikoimg1;Ei, você! ##newbox;Me dê 3 fitas cassete e eu coloco uma música picante. ##addinput:Não!;skip0; ##addinput:Sim, por favor!;skip1; ##newbox;Beleza, talvez depois. ##end;##newbox; Beleza, combinado! ##fx0;"
+    },
+    {
+      "key": "song1Bought",
+      "value": "##nameMusic Frog;##nikoimg1;É ISSO AÍ!"
+    },
+    {
+      "key": "song2CantBuy",
+      "value": "##nameMusic Frog;##nikoimg1;Volte aqui quando tiver pelo menos 3 fitas cassete!"
+    },
+    {
+      "key": "song2NotBought",
+      "value": "##nameMusic Frog;##nikoimg1;Ei, você! ##newbox;Me dê 3 fitas cassete e eu coloco uma música saltitante. ##addinput:Não!;skip0; ##addinput:Sim, por favor!;skip1; ##newbox;Beleza, talvez depois. ##end;##newbox; Beleza, combinado! ##fx0;"
+    },
+    {
+      "key": "song2Bought",
+      "value": "##nameMusic Frog;##nikoimg1;É ISSO AÍ!"
+    },
+    {
+      "key": "poppy",
+      "value": "##namePoppy;Ei, é você! ##newbox;Fiz uma surpresa para o Paul e as crianças com um passeio à piscina. ##newbox;Mãe do ano, né?"
+    },
+    {
+      "key": "paul",
+      "value": "##namePaul;A Poppy disse que tinha uma surpresa para nós. ##newbox;Pegamos o trem e agora estamos na piscina. ##newbox;Foi uma surpresa tão grande que ninguém trouxe roupa de banho. ##newbox;Acho que as crianças estão se divertindo horrores mesmo assim."
+    },
+    {
+      "key": "flippy",
+      "value": "##nameFlippy;Ei, não precisa fazer essa cara de desconfiado. ##newbox;Estou fazendo um experimento científico. ##newbox;Estou esperando para ver quanto tempo aqueles porquinhos-da-índia levam para notar minha presença. ##newbox;São meus porquinhos-da-índia, sabe."
+    },
+    {
+      "key": "jippy",
+      "value": "##nameJippy;Esta fila já estava aqui quando chegamos e tenho a suspeita de que vai continuar quando formos embora. ##newbox;Ah, como a vida pode ser cruel."
+    },
+    {
+      "key": "mippy",
+      "value": "##nameMippy;##fx0;Tippy, por favor, desça! ##newbox;Se você cair e se machucar, nós dois ficamos de castigo! ##newbox;##nameTippy;##cam1; Mas eu sou como a princesa da sua história! ##newbox;Lutando contra a fera mecânica até o fim. ##newbox;##nameMippy;##cam0;##fx0; Você leu o meu caderno?!"
+    },
+    {
+      "key": "skippy",
+      "value": "##nameSkippy;Quando o velhinho vai mergulhar? ##newbox;Ele demora demais."
+    },
+    {
+      "key": "tippy",
+      "value": "##nameTippy;Oi! ##newbox;Estou no meio de uma batalha épica. ##newbox;Este ar-condicionado industrial vai dar o seu último suspiro, bem climatizado!"
+    }
+  ]
+}
