@@ -38,7 +38,7 @@
     },
     {
       "key": "stijnReward",
-      "value": "##nameStijn;Melissa! ##voice1;##newbox;##cam2;##nameMelissa;Você não é uma árvore de doces! ##voice0;##newbox;##cam1;##nameStijn;Eu preciso te falar uma coisa. ##newbox;. . . ##newbox;Eu gosto muito de você! ##newbox;Tipo, gosto gosto gosto! ##newbox;. . . ##newbox;Sabe? ##newbox;Então, quer sair comigo qualquer dia? ##newbox;Só nós dois? ##voice1;  ##newbox;##cam2;##nameMelissa; Deixa eu pensar. ##newbox;. . . ##newbox;. . .  . . . ##newbox;. . .  . . .  . . . ##newbox;O K ##voice0;##newbox;##cam1;##nameStijn;Aê! ##newbox;Valeu pela ajuda, garoto.  ##newbox;Fico te devendo uma.  ##newbox;Uma moeda, no caso."
+      "value": "##nameStijn;Melissa! ##voice1;##newbox;##cam2;##nameMelissa;Você não é uma árvore de doces! ##voice0;##newbox;##cam1;##nameStijn;Eu preciso te falar uma coisa. ##newbox;. . . ##newbox;Eu gosto muito de você! ##newbox;Tipo, gosto gosto gosto! ##newbox;. . . ##newbox;Sabe? ##newbox;Então, quer sair comigo qualquer dia? ##newbox;Só nós dois? ##voice1;  ##newbox;##cam2;##nameMelissa; Deixa eu pensar. ##newbox;. . . ##newbox;. . .  . . . ##newbox;. . .  . . .  . . . ##newbox;O K ##voice0;##newbox;##cam1;##nameStijn;Aê! ##newbox;Valeu pela ajuda, criança.  ##newbox;Fico te devendo uma.  ##newbox;Uma moeda, no caso."
     },
     {
       "key": "stijnPost",
@@ -54,11 +54,11 @@
     },
     {
       "key": "stijnsDad",
-      "value": "##nameStijn's dad;Você é amigo do Stijn? ##newbox;Você não faz parte daquela gangue, faz? Haha, brincadeira. ##newbox;Não tem nada de errado em tomar um leite de morango e se expressar artisticamente."
+      "value": "##nameStijn's dad;Você anda com o Stijn? ##newbox;Você não faz parte daquela gangue, faz? Haha, brincadeira. ##newbox;Não tem nada de errado em tomar um leite de morango e se expressar artisticamente."
     },
     {
       "key": "stijnsMom",
-      "value": "##nameStijn's mom;O Stijn tem um amigo?! ##newbox;Bom, teve aqueles dois também. ##newbox;A panda e o azul. ##newbox;Você é com certeza o amigo menos peludo do Stijn."
+      "value": "##nameStijn's mom;O Stijn fez amizade?! ##newbox;Bom, teve aqueles dois também. ##newbox;A panda e o azul. ##newbox;Você com certeza é a amizade menos peluda do Stijn."
     },
     {
       "key": "trainFrog",
@@ -66,7 +66,7 @@
     },
     {
       "key": "tree1",
-      "value": "##nameTreeman;Olá, amiguinho. ##newbox;Estou com uma coceira o dia todo. ##newbox;Acho que tem alguma coisa presa nas minhas agulhas. ##newbox;Você pode me ajudar a tirar? ##newbox;É só mergulhar em mim com toda a força."
+      "value": "##nameTreeman;Olá, criaturinha. ##newbox;Estou com uma coceira o dia todo. ##newbox;Acho que tem alguma coisa presa nas minhas agulhas. ##newbox;Você pode me ajudar a tirar? ##newbox;É só mergulhar em mim com toda a força."
     },
     {
       "key": "tree2",
@@ -86,19 +86,19 @@
     },
     {
       "key": "treeEnd",
-      "value": "##nameTreeman;Aaah, era isso! ##newbox;Obrigado, amiguinho. ##newbox;Seja lá o que estava me incomodando tanto, pode ficar com isso."
+      "value": "##nameTreeman;Aaah, era isso! ##newbox;Obrigado, criaturinha. ##newbox;Seja lá o que estava me incomodando tanto, pode ficar com isso."
     },
     {
       "key": "treePost",
-      "value": "##nameTreeman;Olá, meu pequeno coçador de agulhas."
+      "value": "##nameTreeman;Olá, criaturinha coça-agulhas."
     },
     {
       "key": "treeFrog",
-      "value": "##namePine frog;Eu só tava cuidando da minha vida, parceiro."
+      "value": "##namePine frog;Eu só tava cuidando da minha vida, parça."
     },
     {
       "key": "MysteriousDoe",
-      "value": "##nameMysterious Doe;##nikoimg2;Você conhece o segredo da floresta? ##addinput:Não;skip0; ##addinput:Claro;skip1;##newbox;Nem eu. ##end;##newbox;##nikoimg5;Então você também sabe que o seu rosto tem o formato inconfundível de um mentiroso! ##fx0;##nikoimg5;##end;"
+      "value": "##nameMysterious Doe;##nikoimg2;Você conhece o segredo da floresta? ##addinput:Não;skip0; ##addinput:Claro;skip1;##newbox;Nem eu. ##end;##newbox;##nikoimg5;Então você também sabe que o seu rosto tem o formato inconfundível de quem mente! ##fx0;##nikoimg5;##end;"
     },
     {
       "key": "TurbineStag",
@@ -126,7 +126,7 @@
     },
     {
       "key": "DiveDoe",
-      "value": "##nameDivin' Doe;Veio nadar também? ##newbox;Ou só pular de pedra em pedra? ##newbox;Curta o rolê, pequeno."
+      "value": "##nameDivin' Doe;Veio nadar também? ##newbox;Ou só pular de pedra em pedra? ##newbox;Curta o rolê, pessoinha."
     },
     {
       "key": "caveDoe",
@@ -150,19 +150,19 @@
     },
     {
       "key": "BugQuest",
-      "value": "##nameBlessley;Querido! ##newbox;Meus seguidores e eu estamos dando um tempo da civilização. De volta à natureza! ##newbox;Sabia que esta floresta está cheia de libélulas picantes? ##newbox;Vou precisar de umas 30 delas pra me sentir em sintonia com a mãe terra. ##newbox;Agora xô. Tenho um vlog pra gravar. ##newbox;Valeu."
+      "value": "##nameBlessley;Docinho! ##newbox;Meus seguidores e eu estamos dando um tempo da civilização. De volta à natureza! ##newbox;Sabia que esta floresta está cheia de libélulas picantes? ##newbox;Vou precisar de umas 30 delas pra me sentir em sintonia com a mãe terra. ##newbox;Agora xô. Tenho um vlog pra gravar. ##newbox;Valeu."
     },
     {
       "key": "BugReward",
-      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Será que eu sinto cheiro##sp5; . . .##sp0; de insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÊ ELES! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Picante? Mais pra molenga. ##newbox;Cadê a mordida? ##newbox;Obrigada, querido. Você juntou um monte. ##newbox;##talkerimg1;##fx2;Toma uma moeda pelo trabalho."
+      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Será que eu sinto cheiro##sp5; . . .##sp0; de insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÊ ELES! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Picante? Mais pra molenga. ##newbox;Cadê a mordida? ##newbox;Obrigada, docinho. Você juntou um monte. ##newbox;##talkerimg1;##fx2;Toma uma moeda pelo trabalho."
     },
     {
       "key": "graffitiQuestNina",
-      "value": "##nameNina;Estamos tendo aulas de arte com um verdadeiro mestre! ##newbox;Virar mestre em uma arte é tão . . . ##newbox;Rebelde! ##newbox;Vamos pintar, pequeno rebelde."
+      "value": "##nameNina;Estamos tendo aulas de arte com um verdadeiro mestre! ##newbox;Virar mestre em uma arte é tão . . . ##newbox;Rebelde! ##newbox;Bora pintar, pestinha rebelde."
     },
     {
       "key": "graffitiRewardNina",
-      "value": "##nameNina;##talkerimg1;##nikoimg1;UAU UAU UAU! ##newbox;Isso é O MELHOR. ##nikoimg3;##newbox;Eu sabia que você levava jeito, seu pequeno rebelde. ##newbox;Toma isto!"
+      "value": "##nameNina;##talkerimg1;##nikoimg1;UAU UAU UAU! ##newbox;Isso é O MELHOR. ##nikoimg3;##newbox;Eu sabia que você levava jeito, sua pestinha rebelde. ##newbox;Toma isto!"
     },
     {
       "key": "graffitiTooFewNina",
@@ -174,15 +174,15 @@
     },
     {
       "key": "BugPost",
-      "value": "##nameBlessley;##talkerimg1;Valeu, querido."
+      "value": "##nameBlessley;##talkerimg1;Valeu, docinho."
     },
     {
       "key": "DustanReward",
-      "value": "##nameDustan;Então você é um alpinista? ##newbox;##nikoimg3;Eu devia esperar nada menos do meu ##nikoimg5;##fx0;##talkerimg1;rival. ##newbox;##nikoimg0;##talkerimg0;Aceito minha derrota com orgulho. Aqui está sua recompensa."
+      "value": "##nameDustan;Então você escala montanhas? ##newbox;##nikoimg3;Não esperava menos de você, ##nikoimg5;##fx0;##talkerimg1;rival. ##newbox;##nikoimg0;##talkerimg0;Aceito minha derrota com orgulho. Aqui está sua recompensa."
     },
     {
       "key": "DustanPost",
-      "value": "##nameDustan;Pra ser sincero, ##newbox;##nikoimg2;a vista aqui de cima é ótima. ##newbox;##nikoimg9;Talvez até um pouco melhor com a sua companhia. ##newbox;##nikoimg4;Mas você continua sendo meu rival! Então que a gente não se encontre mais!"
+      "value": "##nameDustan;Pra ser sincero, ##newbox;##nikoimg2;a vista aqui de cima é ótima. ##newbox;##nikoimg9;Talvez até um pouco melhor com a sua companhia. ##newbox;##nikoimg4;Mas a gente continua sendo rivais! Então que a gente não se encontre mais!"
     },
     {
       "key": "SerschelSearch",
@@ -234,7 +234,7 @@
     },
     {
       "key": "hbcTravisWin",
-      "value": "##nameTrixie;##talkerimg2;UAU! Você é doido! ##nikoimg8;##newbox;##nikoimg2;Tipo, doido de ficar lá em cima nas árvores. ##nikoimg3;##newbox;##nikoimg6;##talkerimg0;Volte se quiser aprimorar suas habilidades de ##sp2;##talkerimg1;##nikoimg5;##voice2;SPORTVIVAL ##talkerimg0;##sp0;##voice0;##nikoimg0;.##newbox;Ah, e leve esta folha em formato de moeda que acabei de achar."
+      "value": "##nameTrixie;##talkerimg2;UAU! Você é fora da casinha! ##nikoimg8;##newbox;##nikoimg2;Tipo, lá em cima nas árvores, fora da casinha. ##nikoimg3;##newbox;##nikoimg6;##talkerimg0;Volte se quiser aprimorar suas habilidades de ##sp2;##talkerimg1;##nikoimg5;##voice2;SPORTVIVAL ##talkerimg0;##sp0;##voice0;##nikoimg0;.##newbox;Ah, e leve esta folha em formato de moeda que acabei de achar."
     },
     {
       "key": "hbcTravisWon",
@@ -250,11 +250,11 @@
     },
     {
       "key": "fish1",
-      "value": "##nameFischer;Nossa! Isto é . . . ##cam2;##nikoimg2;##newbox;um Bagre! Um gato como eu e peixe como você. ##nikoimg8;##newbox;##nikoimg0;Brincadeira, jovenzinho,##voice1; ho ho ho! ##newbox;##nikoimg1;##talkerimg1;##voice0;##cam1;Pro lago você vai.  ##sp3;. . . ##fx0;##nikoimg1;"
+      "value": "##nameFischer;Nossa! Isto é . . . ##cam2;##nikoimg2;##newbox;um Bagre! Um gato como eu e peixe como você. ##nikoimg8;##newbox;##nikoimg0;Tô só brincando,##voice1; ho ho ho! ##newbox;##nikoimg1;##talkerimg1;##voice0;##cam1;Pro lago você vai.  ##sp3;. . . ##fx0;##nikoimg1;"
     },
     {
       "key": "fish2",
-      "value": "##nameFischer;##talkerimg1;Nossa! Isto é . . .  ##cam2;##nikoimg2;##newbox;um lúcio! ##newbox;Boa pescaria, garoto. ##newbox;##nikoimg1;##cam1;Vamos soltar no lago!  ##sp3;. . . ##fx0;##nikoimg1;"
+      "value": "##nameFischer;##talkerimg1;Nossa! Isto é . . .  ##cam2;##nikoimg2;##newbox;um lúcio! ##newbox;Boa pescaria, criança. ##newbox;##nikoimg1;##cam1;Vamos soltar no lago!  ##sp3;. . . ##fx0;##nikoimg1;"
     },
     {
       "key": "fish3",
@@ -266,7 +266,7 @@
     },
     {
       "key": "FischerIdle",
-      "value": "##nameFischer;##talkerimg1;Surpresa! ##nikoimg7;##newbox;##talkerimg2;##nikoimg4;Perdi meu anzol de novo. ##newbox;Parece que estou fisgado em perder meu anzol. ##newbox;##nikoimg6;##talkerimg0;Você está fisgado em ser substituto de anzol?"
+      "value": "##nameFischer;##talkerimg1;Surpresa! ##nikoimg7;##newbox;##talkerimg2;##nikoimg4;Perdi meu anzol de novo. ##newbox;Parece que estou fisgado em perder meu anzol. ##newbox;##nikoimg6;##talkerimg0;A ideia de virar anzol te fisgou?"
     },
     {
       "key": "FischerNonFish",
@@ -282,7 +282,7 @@
     },
     {
       "key": "paul",
-      "value": "##namePaul;Ei, garoto! ##newbox;Estamos só curtindo uma exploração pela floresta. ##newbox;. . . ##newbox;Não conte pros outros, mas . . . ##newbox;##talkerimg1;a gente tá completamente perdido! ##newbox;Achei que conhecia o caminho, mas não conheço. ##newbox;Por acaso você não tem um sinalizador de emergência, tem?"
+      "value": "##namePaul;Ei, você! ##newbox;Estamos só curtindo uma exploração pela floresta. ##newbox;. . . ##newbox;Não conte pros outros, mas . . . ##newbox;##talkerimg1;a gente tá completamente perdido! ##newbox;Achei que conhecia o caminho, mas não conheço. ##newbox;Por acaso você não tem um sinalizador de emergência, tem?"
     },
     {
       "key": "flippy",

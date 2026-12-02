@@ -42,7 +42,7 @@
     },
     {
       "key": "monkey3",
-      "value": "##nameMarshal;Fungo fungo ##newbox;Você tem cheiro de quem andou por tudo que é lugar! ##newbox;Fungo fungo ##newbox;uma cidade ##newbox;Fungo fungo ##newbox;uma floresta ##newbox;Fungo fungo ##newbox;Eca! ##newbox;E uma piscina. ##newbox;Você é um macaco fedido!"
+      "value": "##nameMarshal;Fungo fungo ##newbox;Você tem cheiro de quem andou por tudo que é lugar! ##newbox;Fungo fungo ##newbox;uma cidade ##newbox;Fungo fungo ##newbox;uma floresta ##newbox;Fungo fungo ##newbox;Eca! ##newbox;E uma piscina. ##newbox;Que fedor de macaco!"
     },
     {
       "key": "steamyStag",
@@ -78,11 +78,11 @@
     },
     {
       "key": "bunkid4",
-      "value": "##nameClover;Você também gosta de arte, é? ##newbox;Ou veio só desenhar sacanagem? ##newbox;Tô de olho em você, camarada!"
+      "value": "##nameClover;Você também gosta de arte, é? ##newbox;Ou veio só desenhar besteira? ##newbox;Tô de olho em você, camarada!"
     },
     {
       "key": "bundad",
-      "value": "##nameDavid D. Carota;Hã? ##newbox;Nossos filhos estão conversando com um gângster? ##newbox;Tenho certeza de que estão bem. ##newbox;Além disso, é nosso dia de folga."
+      "value": "##nameDavid D. Carota;Hã? ##newbox;Nossos filhos estão conversando com alguém da máfia? ##newbox;Tenho certeza de que estão bem. ##newbox;Além disso, é nosso dia de folga."
     },
     {
       "key": "bunmom",
@@ -106,7 +106,7 @@
     },
     {
       "key": "paulQuest",
-      "value": "##namePaul;Ah, a Poppy mandou você? ##newbox;##talkerimg2;Ela deve achar que deu tudo errado. ##newbox;Eu sou perfeitamente qualificado para cuidar de crianças, sabia? ##newbox;Estamos nos divertindo à beça. ##newbox;Tem a Tippy e a Mippy, ##newbox;o Jippy e a Flippy, ##newbox;e . . . ##newbox;e . . . ##newbox;##talkerimg1;S k i p p y ? ##newbox;##fx0;CADÊ O SKIPPY? ##newbox;##fx0;EU ESTRAGUEI TUDO, ##newbox;##fx0;ESTRAGUEI TUDO DE VEZ. ##newbox;Preciso achar o Skippy, onde será que ele está. ##newbox;Você parece esperto! ##newbox;Pode me ajudar a procurar por ele?"
+      "value": "##namePaul;Ah, a Poppy mandou você? ##newbox;##talkerimg2;Ela deve achar que deu tudo errado. ##newbox;Eu sou perfeitamente qualificado para cuidar de crianças, sabia? ##newbox;Estamos nos divertindo à beça. ##newbox;Tem a Tippy e a Mippy, ##newbox;o Jippy e a Flippy, ##newbox;e . . . ##newbox;e . . . ##newbox;##talkerimg1;S k i p p y ? ##newbox;##fx0;CADÊ O SKIPPY? ##newbox;##fx0;EU ESTRAGUEI TUDO, ##newbox;##fx0;ESTRAGUEI TUDO DE VEZ. ##newbox;Preciso achar o Skippy, onde será que ele está. ##newbox;Você parece uma pessoa esperta! ##newbox;Pode me ajudar a procurar por ele?"
     },
     {
       "key": "paulPanic",
@@ -154,7 +154,7 @@
     },
     {
       "key": "graffitiQuestStijn",
-      "value": "##nameStijn;##nikoimg2;Relaxa, carinha. ##newbox;A Nina quer parecer durona, mas . . .##nikoimg2;##newbox;Ontem fomos tirar uma licença. ##nikoimg0;"
+      "value": "##nameStijn;##nikoimg2;Relaxa, criança. ##newbox;A Nina quer parecer durona, mas . . .##nikoimg2;##newbox;Ontem fomos tirar uma licença. ##nikoimg0;"
     },
     {
       "key": "graffitiQuestMelissa",
@@ -162,11 +162,11 @@
     },
     {
       "key": "graffitiRewardNina",
-      "value": "##nameNina;##talkerimg1;##nikoimg1;UAU UAU UAU! ##newbox;Isso é O MELHOR. ##nikoimg3;##newbox;Eu sabia que você levava jeito, seu pequeno rebelde. ##newbox;Toma isto!"
+      "value": "##nameNina;##talkerimg1;##nikoimg1;UAU UAU UAU! ##newbox;Isso é O MELHOR. ##nikoimg3;##newbox;Eu sabia que você levava jeito, sua pestinha rebelde. ##newbox;Toma isto!"
     },
     {
       "key": "graffitiRewardStijn",
-      "value": "##nameStijn;##talkerimg1;##nikoimg1;Ótimo trabalho, carinha! ##newbox;Você é muito bom nisso. ##nikoimg3;"
+      "value": "##nameStijn;##talkerimg1;##nikoimg1;Ótimo trabalho, criança! ##newbox;Você manda muito bem nisso. ##nikoimg3;"
     },
     {
       "key": "graffitiRewardMelissa",
@@ -186,7 +186,7 @@
     },
     {
       "key": "tbhJess",
-      "value": "##nameJess;Você não parece vestido para uma casa de banho. ##nikoimg4;##newbox; Ei, relaxa. Não é nada demais. ##nikoimg0;##newbox; Mas pular nas banheiras assim é um pouco. . . ##newbox;Hmm ##newbox;##sp2;anti-higiênico##nikoimg4;"
+      "value": "##nameJess;Você não está com roupa de casa de banho. ##nikoimg4;##newbox; Ei, relaxa. Não é nada demais. ##nikoimg0;##newbox; Mas pular nas banheiras assim é um pouco. . . ##newbox;Hmm ##newbox;##sp2;anti-higiênico##nikoimg4;"
     },
     {
       "key": "tbhMiki",
@@ -202,7 +202,7 @@
     },
     {
       "key": "mahjongFrog",
-      "value": "##nameMahjong Frogs;##fx0;Ai não! Como vocês nos acharam? ##newbox;##cam1;##fx0;O chefe não devia saber da nossa sala de descanso secreta. ##newbox;##cam2;##fx0;Você vai ficar quieto, né? ##newbox;##cam3;##fx0;Ah, a gente garante que vai."
+      "value": "##nameMahjong Frogs;##fx0;Ai não! Como vocês nos acharam? ##newbox;##cam1;##fx0;O chefe não devia saber da nossa sala de descanso secreta. ##newbox;##cam2;##fx0;Você não vai contar pra ninguém, né? ##newbox;##cam3;##fx0;Ah, a gente garante que não."
     },
     {
       "key": "GamerQuest",
@@ -222,15 +222,15 @@
     },
     {
       "key": "BugQuest",
-      "value": "##nameBlessley;Ah, você ama um banho quentinho, querido? ##newbox;Eu não. Estou aqui por causa dos insetos. ##newbox;Vagalumes, para ser precisa. ##newbox;Venha me ver quando tiver 30 deles. ##newbox;Valeu!"
+      "value": "##nameBlessley;Ah, você ama um banho quentinho, docinho? ##newbox;Eu não. Estou aqui por causa dos insetos. ##newbox;Vagalumes, para ser precisa. ##newbox;Venha me ver quando tiver 30 deles. ##newbox;Valeu!"
     },
     {
       "key": "BugReward",
-      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Estou sentindo cheiro##sp5; . . .##sp0; de insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÁ ELES! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Minhas entranhas estão brilhando. ##newbox;Fabuloso. ##newbox;Você devia provar um também, querido. ##newbox;##talkerimg1;##fx2;Pegue esta moeda."
+      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Estou sentindo cheiro##sp5; . . .##sp0; de insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÁ ELES! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Minhas entranhas estão brilhando. ##newbox;Fabuloso. ##newbox;Você devia provar um também, docinho. ##newbox;##talkerimg1;##fx2;Pegue esta moeda."
     },
     {
       "key": "BugPost",
-      "value": "##nameBlessley;##talkerimg1;Valeu, querido."
+      "value": "##nameBlessley;##talkerimg1;Valeu, docinho."
     },
     {
       "key": "VlogFrog",
@@ -286,7 +286,7 @@
     },
     {
       "key": "MoomyReward",
-      "value": "##nameMoomy;##nikoimg1;Uau! Você ficou tão pequeno que parecia ter sumido. ##newbox;##nikoimg3;Ótimo trabalho achando todas essas sementes de girassol."
+      "value": "##nameMoomy;##nikoimg1;Uau! Você encolheu tanto que parecia ter sumido. ##newbox;##nikoimg3;Ótimo trabalho achando todas essas sementes de girassol."
     },
     {
       "key": "MoomyPost",
@@ -294,11 +294,11 @@
     },
     {
       "key": "tbhTravis",
-      "value": "##nameTravis;##nikoimg1;Ei! Estou vendo um campeão? ##nikoimg6;##newbox;##nikoimg5;##voice2;##talkerimg1;##fx0;VÔLEI ##sp7; ##sp0;##fx0;LONGO  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;é um esporte novinho em folha, criado por mim! ##newbox;##voice1;He he he ##newbox;##voice0;É bem simples: ##newbox;##nikoimg1;Não deixe a bola do ##nikoimg5;##voice2;##talkerimg1;##fx0;VÔLEI ##sp7; ##sp0;##fx0;LONGO  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;bater na madeira. ##newbox;Quero ver você chegar a 5 passes!"
+      "value": "##nameTravis;##nikoimg1;Ei! Estou vendo uma lenda do esporte? ##nikoimg6;##newbox;##nikoimg5;##voice2;##talkerimg1;##fx0;VÔLEI ##sp7; ##sp0;##fx0;LONGO  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;é um esporte novinho em folha, criado por mim! ##newbox;##voice1;He he he ##newbox;##voice0;É bem simples: ##newbox;##nikoimg1;Não deixe a bola do ##nikoimg5;##voice2;##talkerimg1;##fx0;VÔLEI ##sp7; ##sp0;##fx0;LONGO  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;bater na madeira. ##newbox;Quero ver você chegar a 5 passes!"
     },
     {
       "key": "tbhTravisWin",
-      "value": "##nameTravis;##talkerimg1;##sp5;##fx1;O QUÊ O QUÊ O QUÊÊÊ? ##sp0;##newbox;##talkerimg0;##nikoimg3;A quadra não é comprida o bastante, ou você é BOM ASSIM? ##newbox;##nikoimg1;Aqui vai outro presente. ##newbox;Continue me surpreendendo, campeão!"
+      "value": "##nameTravis;##talkerimg1;##sp5;##fx1;O QUÊ O QUÊ O QUÊÊÊ? ##sp0;##newbox;##talkerimg0;##nikoimg3;A quadra não é comprida o bastante, ou você é BOM ASSIM? ##newbox;##nikoimg1;Aqui vai outro presente. ##newbox;Continue me surpreendendo, fera!"
     },
     {
       "key": "tbhTravisWon",

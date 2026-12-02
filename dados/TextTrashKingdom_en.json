@@ -34,7 +34,7 @@
     },
     {
       "key": "HQGull",
-      "value": "##nameGull friend;Há um tempo fui num tour pela sede da Tadpole Inc. ##newbox;Foi impressionante e tudo mais . . .  ##newbox;mas quando perguntei onde ficava o banheiro, disseram que eles mijavam na lagoa. ##newbox;Que nojo! ##newbox;Acabei largando um barro no voo de volta. ##newbox;Como uma ave respeitável."
+      "value": "##nameGull friend;Há um tempo fui num tour pela sede da Tadpole Inc. ##newbox;Foi impressionante e tudo mais . . .  ##newbox;mas quando perguntei onde ficava o banheiro, disseram que eles faziam xixi na lagoa. ##newbox;Que nojo! ##newbox;Acabei fazendo o serviço no voo de volta. ##newbox;Como uma ave respeitável."
     },
     {
       "key": "townGullNoline",
@@ -42,11 +42,11 @@
     },
     {
       "key": "babyGull",
-      "value": "##nameBaby gull;Você tem duas opções, amigão. ##newbox;Ou me dá comida, ##newbox;ou some da ##fx0;PORRA DA MINHA FRENTE!!"
+      "value": "##nameBaby gull;Você tem duas opções, parça. ##newbox;Ou me dá comida, ##newbox;ou some da ##fx0;CRÓÓÓ DA MINHA FRENTE!!"
     },
     {
       "key": "Britney",
-      "value": "##nameBritney;E aí, parceiro? ##newbox;Só curtindo o tempo. ##newbox;Sem ondas grandes, mais um dia de bobeira com a barriga cheia de petiscos. ##newbox;Não vou reclamar."
+      "value": "##nameBritney;E aí, parça? ##newbox;Só curtindo o tempo. ##newbox;Sem ondas grandes, mais um dia de bobeira com a barriga cheia de petiscos. ##newbox;Não vou reclamar."
     },
     {
       "key": "cultureGull",
@@ -62,7 +62,7 @@
     },
     {
       "key": "dragonPost",
-      "value": "##nameWind Dragon;Olá, pequenino. ##newbox;Tudo certo?"
+      "value": "##nameWind Dragon;Olá, pessoinha. ##newbox;Tudo certo?"
     },
     {
       "key": "pellyQuest",
@@ -70,15 +70,15 @@
     },
     {
       "key": "pellyReward",
-      "value": "##namePelly the Engineer;O vento voltou. ##newbox;Você teve algo a ver com isso? ##newbox;Hehe, seria impossível. ##newbox;Valeu por tentar, mesmo assim. ##newbox;Toma um trocado, amigão."
+      "value": "##namePelly the Engineer;O vento voltou. ##newbox;Você teve algo a ver com isso? ##newbox;Hehe, seria impossível. ##newbox;Valeu por tentar, mesmo assim. ##newbox;Toma um trocado, parça."
     },
     {
       "key": "pellyPost",
-      "value": "##namePelly the Engineer;Esses malditos chefes, né?"
+      "value": "##namePelly the Engineer;Esses benditos chefes, né?"
     },
     {
       "key": "MelissaStijn",
-      "value": "##nameMelissa;##cam1;##voice0;Caramba, turbinas eólicas são enormes de perto! ##voice1;##newbox;##nameStijn;##cam0;Nem me fale. Me deu inspiração para uma batida foda. ##voice2;##newbox;Pts kts pts kts pts kts! ##voice0;  ##newbox;##nameMelissa;##cam1;. . .  ##newbox;Parece que você só está cuspindo."
+      "value": "##nameMelissa;##cam1;##voice0;Caramba, turbinas eólicas são enormes de perto! ##voice1;##newbox;##nameStijn;##cam0;Nem me fale. Me deu inspiração para uma batida irada. ##voice2;##newbox;Pts kts pts kts pts kts! ##voice0;  ##newbox;##nameMelissa;##cam1;. . .  ##newbox;Parece que você só está cuspindo."
     },
     {
       "key": "tipGull1",
@@ -102,7 +102,7 @@
     },
     {
       "key": "townGull2",
-      "value": "##nameFriendly gull;Bem-vindo a Turbine Town! ##newbox;##cam1;Batizada em homenagem à nossa majestosa turbina eólica. ##newbox;##cam2;A cidade é toda feita de contêineres. ##newbox;##cam0;Como eles vieram parar aqui? ##newbox;Ficamos pedindo um monte de petiscos online. ##newbox;Depois de um tempo, a transportadora simplesmente largou tudo na ilha, contêiner e tudo. ##newbox;Imóvel de graça!"
+      "value": "##nameFriendly gull;Boas-vindas a Turbine Town! ##newbox;##cam1;Batizada em homenagem à nossa majestosa turbina eólica. ##newbox;##cam2;A cidade é toda feita de contêineres. ##newbox;##cam0;Como eles vieram parar aqui? ##newbox;Ficamos pedindo um monte de petiscos online. ##newbox;Depois de um tempo, a transportadora simplesmente largou tudo na ilha, contêiner e tudo. ##newbox;Imóvel de graça!"
     },
     {
       "key": "townGull3",
@@ -130,15 +130,15 @@
     },
     {
       "key": "BugQuest",
-      "value": "##nameBlessley;Oi, querido! ##newbox;Por que estou neste lixão, você pergunta? ##newbox;Aqui é o melhor lugar para achar deliciosas borboletas verdes e vermelhas. ##newbox;Pode trazer 30 delas para mim? ##newbox;Vlw!"
+      "value": "##nameBlessley;Oi, docinho! ##newbox;Por que estou neste lixão, você pergunta? ##newbox;Aqui é o melhor lugar para achar deliciosas borboletas verdes e vermelhas. ##newbox;Pode trazer 30 delas para mim? ##newbox;Vlw!"
     },
     {
       "key": "BugReward",
-      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Estou sentindo cheiro##sp5; . . .##sp0; de insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÁ ELES! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Meio salgado demais. Boa textura. ##newbox;##talkerimg1;##fx2;Toma uma moeda, querido."
+      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Estou sentindo cheiro##sp5; . . .##sp0; de insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÁ ELES! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Meio salgado demais. Boa textura. ##newbox;##talkerimg1;##fx2;Toma uma moeda, docinho."
     },
     {
       "key": "BugPost",
-      "value": "##nameBlessley;##talkerimg1;Vlw, querido."
+      "value": "##nameBlessley;##talkerimg1;Vlw, docinho."
     },
     {
       "key": "FlowerQuest",
@@ -162,7 +162,7 @@
     },
     {
       "key": "DustanReward",
-      "value": "##nameDustan;É você, meu ##fx0;##talkerimg1;rival. ##newbox;##talkerimg0;Você me encontrou mais uma vez. ##nikoimg3;##newbox;##nikoimg2;Minha jornada em busca de terreno inexplorado ainda não acabou. ##newbox;Você leva sua recompensa. Eu continuo minha busca. ##nikoimg6;"
+      "value": "##nameDustan;É você, ##fx0;##talkerimg1;rival. ##newbox;##talkerimg0;Você me encontrou mais uma vez. ##nikoimg3;##newbox;##nikoimg2;Minha jornada em busca de terreno inexplorado ainda não acabou. ##newbox;Você leva sua recompensa. Eu continuo minha busca. ##nikoimg6;"
     },
     {
       "key": "DustanPost",
@@ -182,7 +182,7 @@
     },
     {
       "key": "LouistReward",
-      "value": "##nameLouist;##sp1;##nikoimg1;##fx1;Merci! ##newbox;##nikoimg2;Nossas viagens estão longe de acabar. ##newbox;##nikoimg7;Aqui está um doce de metal para você, querido."
+      "value": "##nameLouist;##sp1;##nikoimg1;##fx1;Merci! ##newbox;##nikoimg2;Nossas viagens estão longe de acabar. ##newbox;##nikoimg7;Aqui está um doce de metal para você, meu bem."
     },
     {
       "key": "LouistHappy",
@@ -194,7 +194,7 @@
     },
     {
       "key": "hbcTravisWin",
-      "value": "##nameTrixie;##nikoimg1;##talkerimg2;Ei ei ei! Você conseguiu! ##newbox;##talkerimg0;Você é um mestre dos céus. ##newbox;Volte se quiser melhorar suas habilidades de ##nikoimg5;##voice2;##talkerimg1;##fx0;VÔLEI ##sp7; ##sp0;##fx0;AÉREO  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;. ##newbox;Ah, ##sp6; ##sp0;pegue este troféu em forma de moeda. Você merece."
+      "value": "##nameTrixie;##nikoimg1;##talkerimg2;Ei ei ei! Você conseguiu! ##newbox;##talkerimg0;Os céus são seus. ##newbox;Volte se quiser melhorar suas habilidades de ##nikoimg5;##voice2;##talkerimg1;##fx0;VÔLEI ##sp7; ##sp0;##fx0;AÉREO  ##sp7; ##sp0;##talkerimg0;##voice0;##nikoimg0;. ##newbox;Ah, ##sp6; ##sp0;pegue este troféu em forma de moeda. Você merece."
     },
     {
       "key": "hbcTravisWon",

@@ -14,11 +14,11 @@
     },
     {
       "key": "detectiveQuest",
-      "value": "##nameFrogtective;Ei, novato! ##newbox;Eu sou o Frogtective. ##newbox;Você também está nesse caso? ##newbox;Bom, prepare-se, é meio macabro. ##newbox;Olha só, a boia deste pobre garoto foi . . . ##newbox;##fx2;ASSASSINADA!  ##voice2;##newbox;##nameCulley;##cam1;Minha boia, minha pobre boia!  ##voice0;##newbox;##nameFrogtective;##cam0;Casos assim fazem a gente pensar. ##newbox;Como o mundo chegou a este ponto? ##newbox;Mas agora não é hora de se distrair. ##newbox;##cam3;##fx3;##name???;é que eu preciso fazer xixi ##newbox;##nameFrogtective;##cam0;. . . ##newbox;Não, temos um caso para resolver! ##newbox;##fx4;Você! ##newbox;Novato. ##newbox;##cam2;Vá examinar a cena do crime e veja o que descobre. ##newbox;##cam0;Volte aqui quando tiver dado uma boa olhada. "
+      "value": "##nameFrogtective;Ei, recruta! ##newbox;Eu sou o Frogtective. ##newbox;Você também está nesse caso? ##newbox;Bom, prepare-se, é meio macabro. ##newbox;Olha só, a boia deste pobre garoto foi . . . ##newbox;##fx2;ASSASSINADA!  ##voice2;##newbox;##nameCulley;##cam1;Minha boia, minha pobre boia!  ##voice0;##newbox;##nameFrogtective;##cam0;Casos assim fazem a gente pensar. ##newbox;Como o mundo chegou a este ponto? ##newbox;Mas agora não é hora de se distrair. ##newbox;##cam3;##fx3;##name???;é que eu preciso fazer xixi ##newbox;##nameFrogtective;##cam0;. . . ##newbox;Não, temos um caso para resolver! ##newbox;##fx4;Você! ##newbox;Recruta. ##newbox;##cam2;Vá examinar a cena do crime e veja o que descobre. ##newbox;##cam0;Volte aqui quando tiver dado uma boa olhada. "
     },
     {
       "key": "detectiveReward",
-      "value": "##nameFrogtective;Espero que tenha dado uma boa olhada. ##newbox;Porque vamos resolver este caso aqui e agora! ##fx4;##newbox;Vamos repassar o que sabemos. ##newbox;Primeiro, quem é a vítima? ##addinput:Eu;skip1; ##addinput:A boia;skip0; ##addinput:A sociedade;skip1; ##newbox;##fx5;Correto! ##skip1;##newbox;Gosto do seu raciocínio. Mas sabemos que foi a boia deste garoto que foi assassinada. ##newbox;Segundo, qual é a arma do crime? ##addinput:Insultos;skip1; ##addinput:Canhão laser;skip1; ##addinput:Tesoura;skip0; ##newbox;Correto! ##fx5;##skip1;##newbox;É uma ideia bonita, mas vamos dizer que foi algo mais realista. Tipo uma tesoura! ##newbox;Por fim, há alguma prova que diga quem ou o quê cometeu este crime? ##addinput:As pegadas!;skip0; ##addinput:A areia meio escura!;skip1; ##addinput:A tesoura!;skip1; ##addinput:A fita amarela!;skip1; ##newbox;Sim! ##fx5;##skip1;##newbox;Não exatamente . . . ##newbox;##cam3;Se olharmos de perto essas pegadas, acho que resolvemos o caso. ##newbox;São pegadas inconfundíveis de um coelho! ##newbox;##cam0;Isso significa que o culpado é ##newbox;. . . ##newbox;. . . ##newbox;. . . ##newbox;##fx1;Este coelhinho! ##newbox;O próprio dono da boia! ##voice2;##newbox;##nameCulley;##cam1;Eu . . . ##newbox;Eu . . . ##newbox;EU CONFESSO! ##newbox;FUI EU QUEM ASSASSINOU A BOIA. ##newbox;MINHA MÃE DISSE QUE EU TINHA QUE USÁ-LA. ##newbox;MAS JÁ TENHO IDADE PARA NADAR SOZINHO. ##newbox;SOU UM MENINO GRANDE!  ##voice0;##newbox;##nameFrogtective;##cam0;##fx7;Caso encerrado. ##newbox;Ótimo trabalho, novato. ##newbox;Precisamos de mais gente como você do nosso lado. ##newbox;Tenho uma coisinha para você. "
+      "value": "##nameFrogtective;Espero que tenha dado uma boa olhada. ##newbox;Porque vamos resolver este caso aqui e agora! ##fx4;##newbox;Vamos repassar o que sabemos. ##newbox;Primeiro, quem é a vítima? ##addinput:Eu;skip1; ##addinput:A boia;skip0; ##addinput:A sociedade;skip1; ##newbox;##fx5;Correto! ##skip1;##newbox;Gosto do seu raciocínio. Mas sabemos que foi a boia deste garoto que foi assassinada. ##newbox;Segundo, qual é a arma do crime? ##addinput:Insultos;skip1; ##addinput:Canhão laser;skip1; ##addinput:Tesoura;skip0; ##newbox;Correto! ##fx5;##skip1;##newbox;É uma ideia bonita, mas vamos dizer que foi algo mais realista. Tipo uma tesoura! ##newbox;Por fim, há alguma prova que diga quem ou o quê cometeu este crime? ##addinput:As pegadas!;skip0; ##addinput:A areia meio escura!;skip1; ##addinput:A tesoura!;skip1; ##addinput:A fita amarela!;skip1; ##newbox;Sim! ##fx5;##skip1;##newbox;Não exatamente . . . ##newbox;##cam3;Se olharmos de perto essas pegadas, acho que resolvemos o caso. ##newbox;São pegadas inconfundíveis de um coelho! ##newbox;##cam0;Isso significa que o culpado é ##newbox;. . . ##newbox;. . . ##newbox;. . . ##newbox;##fx1;Este coelhinho! ##newbox;O próprio dono da boia! ##voice2;##newbox;##nameCulley;##cam1;Eu . . . ##newbox;Eu . . . ##newbox;EU CONFESSO! ##newbox;FUI EU QUEM ASSASSINOU A BOIA. ##newbox;MINHA MÃE DISSE QUE EU TINHA QUE USÁ-LA. ##newbox;MAS JÁ TENHO IDADE PARA NADAR SOZINHO. ##newbox;SOU UM MENINO GRANDE!  ##voice0;##newbox;##nameFrogtective;##cam0;##fx7;Caso encerrado. ##newbox;Ótimo trabalho, recruta. ##newbox;Precisamos de mais gente como você do nosso lado. ##newbox;Tenho uma coisinha para você. "
     },
     {
       "key": "detectivePost",
@@ -50,7 +50,7 @@
     },
     {
       "key": "Fizzy",
-      "value": "##nameFizzy the Frog;##fx0;Opa, e aí! ##newbox;Eu sou o Fizzy, o sapo! ##newbox;1 2 3, 1 2 3! ##newbox;Vocês não querem pular comigo?! ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;Escuta, garoto. ##newbox;Não me pagam o suficiente para te distrair o dia inteiro. "
+      "value": "##nameFizzy the Frog;##fx0;Opa, e aí! ##newbox;Eu sou o Fizzy, o sapo! ##newbox;1 2 3, 1 2 3! ##newbox;Vocês não querem pular comigo?! ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;. . .  ##newbox;Escuta, criança. ##newbox;Não me pagam o suficiente para te distrair o dia inteiro. "
     },
     {
       "key": "townGull2",
@@ -142,11 +142,11 @@
     },
     {
       "key": "BugReward",
-      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Será que sinto cheiro de##sp5; . . .##sp0; insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÁ ELES! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Nossa! Estava delicioso. ##newbox;Valeu, queridinho. ##newbox;O zumbido deixa tudo mais picante. ##newbox;Toma um dinheiro, queridinho!"
+      "value": "##nameBlessley;##talkerimg1;##nikoimg1;Será que sinto cheiro de##sp5; . . .##sp0; insetos? ##nikoimg6;##voice2;##sp3;##newbox;##nikoimg5;##talkerimg2;##fx1;ME DÁ ELES! ##newbox;##sp1;##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##talkerimg3;  ##talkerimg4;##fx0;  ##sp0; ##voice0;##newbox; . . . ##talkerimg1;##newbox;Nossa! Estava delicioso. ##newbox;Valeu, docinho. ##newbox;O zumbido deixa tudo mais picante. ##newbox;Toma um dinheiro, docinho!"
     },
     {
       "key": "BugPost",
-      "value": "##nameBlessley;##talkerimg1;Valeu, queridinho."
+      "value": "##nameBlessley;##talkerimg1;Valeu, docinho."
     },
     {
       "key": "FlowerQuest",
@@ -154,7 +154,7 @@
     },
     {
       "key": "FlowerReward",
-      "value": "##nameLittle Gabi;##nikoimg8;Enquanto você estava ocupado, eu também descobri, sabia? ##newbox;##nikoimg6;Mesmo assim, você ajudou a plantar, então leva a recompensa."
+      "value": "##nameLittle Gabi;##nikoimg8;Enquanto você se ocupava com isso, eu também descobri, sabia? ##newbox;##nikoimg6;Mesmo assim, você ajudou a plantar, então leva a recompensa."
     },
     {
       "key": "FlowerPost",
@@ -170,7 +170,7 @@
     },
     {
       "key": "BugQuest",
-      "value": "##nameBlessley;É hora da piscina, queridinho! ##newbox;Mas não vim para nadar. ##newbox;Estou procurando borboletas vermelhas raras. ##newbox;Consegue achar 30 para mim? ##newbox;Valeu!"
+      "value": "##nameBlessley;É hora da piscina, docinho! ##newbox;Mas não vim para nadar. ##newbox;Estou procurando borboletas vermelhas raras. ##newbox;Consegue achar 30 para mim? ##newbox;Valeu!"
     },
     {
       "key": "BugReward",
@@ -186,7 +186,7 @@
     },
     {
       "key": "LouistLost",
-      "value": "##nameLouist;##sp1;Hã, ah . . .##nikoimg2; ##newbox;O-olá, querido. ##newbox;Parece que eu me perdi!  ##newbox;Se não for incômodo, poderia me levar de volta ao meu marido? Ele é uma tartaruga. Igual a mim!##nikoimg3;  ##newbox;##nikoimg2;Para me pegar, é só esbarrar em mim! ##newbox;Mais uma coisa! ##newbox;Por favor, não pule nem mergulhe mais de 3 vezes."
+      "value": "##nameLouist;##sp1;Hã, ah . . .##nikoimg2; ##newbox;O-olá, meu bem. ##newbox;Parece que eu me perdi!  ##newbox;Se não for incômodo, poderia me levar de volta ao meu marido? Ele é uma tartaruga. Igual a mim!##nikoimg3;  ##newbox;##nikoimg2;Para me pegar, é só esbarrar em mim! ##newbox;Mais uma coisa! ##newbox;Por favor, não pule nem mergulhe mais de 3 vezes."
     },
     {
       "key": "LouistReward",
@@ -194,7 +194,7 @@
     },
     {
       "key": "LouistHappy",
-      "value": "##nameLouist;##sp1;Obrigado de novo, querido. ##newbox;Direção não é meu forte. ##newbox;Espero que o Serschel esteja bem. Ele se preocupa tanto. ##newbox;Preciso comprar uns doces para animá-lo."
+      "value": "##nameLouist;##sp1;Obrigado de novo, meu bem. ##newbox;Direção não é meu forte. ##newbox;Espero que o Serschel esteja bem. Ele se preocupa tanto. ##newbox;Preciso comprar uns doces para animá-lo."
     },
     {
       "key": "hbcTravis",
@@ -202,7 +202,7 @@
     },
     {
       "key": "hbcTravisWin",
-      "value": "##nameTrixie;##nikoimg3;##talkerimg2;SPLISH SPLASH SPLOOSH! ##newbox;##nikoimg9;Você é tipo uma sereia com pernas. ##newbox;##talkerimg0;Acho que isso é só uma pessoa. Mas você é ótimo nisso mesmo assim. ##nikoimg6;##newbox;##nikoimg9;Pegue este picolé em formato de moeda. ##newbox;Sabor esquisito, pra ser sincera."
+      "value": "##nameTrixie;##nikoimg3;##talkerimg2;SPLISH SPLASH SPLOOSH! ##newbox;##nikoimg9;Você é tipo uma sereia com pernas. ##newbox;##talkerimg0;Acho que isso é só uma pessoa. Mas você manda muito bem nisso mesmo assim. ##nikoimg6;##newbox;##nikoimg9;Pegue este picolé em formato de moeda. ##newbox;Sabor esquisito, pra ser sincera."
     },
     {
       "key": "hbcTravisWon",
@@ -290,7 +290,7 @@
     },
     {
       "key": "flippy",
-      "value": "##nameFlippy;Ei, não precisa fazer essa cara de desconfiado. ##newbox;Estou fazendo um experimento científico. ##newbox;Estou esperando para ver quanto tempo aqueles porquinhos-da-índia levam para notar minha presença. ##newbox;São meus porquinhos-da-índia, sabe."
+      "value": "##nameFlippy;Ei, não precisa fazer essa cara de desconfiança. ##newbox;Estou fazendo um experimento científico. ##newbox;Estou esperando para ver quanto tempo aqueles porquinhos-da-índia levam para notar minha presença. ##newbox;São meus porquinhos-da-índia, sabe."
     },
     {
       "key": "jippy",

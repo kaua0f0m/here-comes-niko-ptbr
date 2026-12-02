@@ -426,7 +426,7 @@
     },
     {
       "key": "DustanFirstTime",
-      "value": "##nameDustan;##nikoimg2; . . . ##newbox;O que você está fazendo aqui em cima? ##newbox;Estou procurando lugares que só eu consigo alcançar.  ##newbox;Achei que tinha encontrado. Mas você também está aqui. ##newbox;Suponho que isso faça de você meu ##fx0;##talkerimg1;rival. ##newbox;##talkerimg0;Bem jogado, rival. Que nos encontremos de novo. ##nikoimg3;##newbox;Isto é pra você."
+      "value": "##nameDustan;##nikoimg2; . . . ##newbox;O que você está fazendo aqui em cima? ##newbox;Estou procurando lugares que só eu consigo alcançar.  ##newbox;Achei que tinha encontrado. Mas você também está aqui. ##newbox;Suponho que isso nos torne ##fx0;##talkerimg1;rivais. ##newbox;##talkerimg0;Bem jogado, rival. Que nos encontremos de novo. ##nikoimg3;##newbox;Isto é pra você."
     },
     {
       "key": "waveTrigger",
@@ -434,7 +434,7 @@
     },
     {
       "key": "letter1",
-      "value": "Que droga. É como se eu fosse um fantasma. Nada do que eu falo tem resposta. Eles acham que eu sou maluco. Talvez eu seja um pouco maluco, mas isso é problema deles, pra ser sincero. \n-Niko"
+      "value": "Que droga. É como se eu fosse um fantasma. Nada do que eu falo tem resposta. Eles acham que eu perdi o juízo. Talvez eu tenha perdido um pouco, mas isso é problema deles, pra ser sincero. \n-Niko"
     },
     {
       "key": "letter2",
@@ -446,7 +446,7 @@
     },
     {
       "key": "letter4",
-      "value": "Estou tão sozinho. Meus pais me trancaram no quarto. Mandar estas mensagens é a única comunicação que tenho. Não que eu espere muita resposta. \n-Niko"
+      "value": "Me sinto tão só. Meus pais me trancaram no quarto. Mandar estas mensagens é a única comunicação que tenho. Não que eu espere muita resposta. \n-Niko"
     },
     {
       "key": "letter5",
@@ -458,15 +458,15 @@
     },
     {
       "key": "letter7",
-      "value": "Sinto sua falta, Niko!! Achei algumas das suas garrafas. Tudo isso é um SACO!! >:( \nTenho perguntado por aí de todo jeito que sei. \nQuando você conseguir escapar, venha me ver! Estou bolando um plano de fuga incrível. \nVocê é o melhor, Niko. Não esqueça disso. <3 \n-Sara"
+      "value": "Sinto sua falta, Niko!! Achei algumas das suas garrafas. Tudo isso é um SACO!! >:( \nTenho perguntado por aí de todo jeito que sei. \nQuando você conseguir escapar, venha me ver! Estou bolando um plano de fuga incrível. \nVocê é demais, Niko. Não esqueça disso. <3 \n-Sara"
     },
     {
       "key": "letter8",
-      "value": "OI, GENTE!! Meu amigo Niko precisa de um lugar novo pra morar. Se souberem de algum barato, me liguem. Merci beaucoup!! >:) \n-Sara"
+      "value": "OI, GENTE!! Minha pessoa favorita, Niko, precisa de um lugar novo pra morar. Se souberem de algum barato, me liguem. Merci beaucoup!! >:) \n-Sara"
     },
     {
       "key": "letter9",
-      "value": "OI, GENTE!! Meu amigo Niko está procurando emprego. Ele é bom basicamente em tudo. Vão contratar!! Senão . . .  >:) \n-Sara"
+      "value": "OI, GENTE!! Minha pessoa favorita, Niko, está procurando emprego. Niko manda bem em basicamente tudo. Contratem!! Senão . . .  >:) \n-Sara"
     },
     {
       "key": "letter10",
@@ -498,7 +498,7 @@
     },
     {
       "key": "noteBlessley",
-      "value": "Trabalho incrível, querido!\nVenha falar comigo, tenho uma coisinha pra você."
+      "value": "Trabalho incrível, docinho!\nVenha falar comigo, tenho uma coisinha pra você."
     },
     {
       "key": "noteGamer",
@@ -522,7 +522,7 @@
     },
     {
       "key": "noteDispatcher",
-      "value": "Você tem moedas suficientes.\nFale comigo quando estiver pronto."
+      "value": "Você tem moedas suficientes.\nFale comigo quando quiser."
     },
     {
       "key": "notePepperAlmostEnough",
@@ -570,7 +570,7 @@
     },
     {
       "key": "nikoTTHaring",
-      "value": "##nikoimg5;Que diabos aquele sapo está fazendo? ##newbox;##nikoimg9;É isso que chamam de 'haring happen'?"
+      "value": "##nikoimg5;O que é que aquele sapo está fazendo? ##newbox;##nikoimg9;É isso que chamam de 'haring happen'?"
     },
     {
       "key": "nikoTTGate",
@@ -618,7 +618,7 @@
     },
     {
       "key": "nikoBHNinja",
-      "value": "##nikoimg9;Acho que não posso estar aqui em cima. ##newbox;##nikoimg3;Toda essa furtividade me faz sentir um ninja . . . ##newbox;##nikoimg5;Ou um criminoso."
+      "value": "##nikoimg9;Acho que não posso estar aqui em cima. ##newbox;##nikoimg3;Toda essa furtividade parece coisa de ninja . . . ##newbox;##nikoimg5;Ou de bandido."
     },
     {
       "key": "nikoBHEcho",
@@ -670,7 +670,7 @@
     },
     {
       "key": "nameLOST_AT_SEA",
-      "value": "Perdido no mar"
+      "value": "À deriva"
     },
     {
       "key": "descLOST_AT_SEA",
@@ -678,7 +678,7 @@
     },
     {
       "key": "nameHOPELESS_ROMANTIC",
-      "value": "Romântico incurável"
+      "value": "Coração romântico"
     },
     {
       "key": "descHOPELESS_ROMANTIC",
@@ -686,7 +686,7 @@
     },
     {
       "key": "nameEMLOYEE_OF_THE_MONTH",
-      "value": "Funcionário do mês!"
+      "value": "Destaque do mês!"
     },
     {
       "key": "descEMLOYEE_OF_THE_MONTH",
@@ -694,7 +694,7 @@
     },
     {
       "key": "nameBOTTLED_UP",
-      "value": "Engarrafado"
+      "value": "Tudo engarrafado"
     },
     {
       "key": "descBOTTLED_UP",
@@ -722,7 +722,7 @@
     },
     {
       "key": "Gary0",
-      "value": "##nameGary;Olá! Prazer em conhecê-lo. ##newbox;Bem-vindo ao meu querido jardim. ##newbox;Ou pelo menos o que restou dele. ##newbox;Veja bem, com o passar dos anos, ##newbox;a maior parte afundou nas ondas. ##newbox;Você toparia ajudar uma velha alma? ##newbox;##cam1;Por favor, vá até lá e pegue aquela semente pra mim."
+      "value": "##nameGary;Olá! Que prazer te conhecer. ##newbox;Boas-vindas ao meu querido jardim. ##newbox;Ou pelo menos o que restou dele. ##newbox;Veja bem, com o passar dos anos, ##newbox;a maior parte afundou nas ondas. ##newbox;Você toparia ajudar uma velha alma? ##newbox;##cam1;Por favor, vá até lá e pegue aquela semente pra mim."
     },
     {
       "key": "Gary1",

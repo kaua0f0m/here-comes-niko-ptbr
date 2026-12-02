@@ -10,7 +10,7 @@
     },
     {
       "key": "mataMeet",
-      "value": "##nameMata;Ei, vizinho! ##newbox;Você acabou de se mudar, né? ##newbox;Tenho a impressão de que não pretende ficar muito tempo. ##newbox;Mas preciso dizer. ##newbox;Este lugar é bem aconchegante. ##newbox;Quem sabe ele não cresce em você. ##newbox;Ah, é melhor você ir. ##newbox;##cam1;Tem um sapo de óculos te procurando. ##newbox;##cam0;Até mais!"
+      "value": "##nameMata;Ei, vizinhança! ##newbox;Você acabou de se mudar, né? ##newbox;Tenho a impressão de que não pretende ficar muito tempo. ##newbox;Mas preciso dizer. ##newbox;Este lugar é bem aconchegante. ##newbox;Quem sabe ele não cresce em você. ##newbox;Ah, é melhor você ir. ##newbox;##cam1;Tem um sapo de óculos te procurando. ##newbox;##cam0;Até mais!"
     },
     {
       "key": "kioskNomoney",
@@ -54,11 +54,11 @@
     },
     {
       "key": "everyoneCheer",
-      "value": "##cam1;VOCÊ ESTÁ CONTRATADO! ##fx0;"
+      "value": "##cam1;A VAGA É SUA! ##fx0;"
     },
     {
       "key": "pepperParty",
-      "value": "##namePepper;##fx0;##talkerimg6;Surpresa! Você está contratado! ##newbox;##extratalkerimg2;Você passou no período de teste com louvor. ##newbox;Organizei esta festa para te dar as boas-vindas à família. ##newbox;##extratalkerimg3;Você não acredita no quão rápido eu tive que nadar para chegar antes de você. ##newbox;Estou exausta. ##newbox;##talkerimg5;Vá dar uma volta. Tem muita gente que quer te ver. ##newbox;##extratalkerimg2;Estou tão orgulhosa de você."
+      "value": "##namePepper;##fx0;##talkerimg6;Surpresa! A vaga é sua! ##newbox;##extratalkerimg2;Você passou no período de teste com louvor. ##newbox;Organizei esta festa para te dar as boas-vindas à família. ##newbox;##extratalkerimg3;Você não acredita no quão rápido eu tive que nadar para chegar antes de você. ##newbox;Estou exausta. ##newbox;##talkerimg5;Vá dar uma volta. Tem muita gente que quer te ver. ##newbox;##extratalkerimg2;Estou tão orgulhosa de você."
     },
     {
       "key": "MoomyParty",
@@ -66,7 +66,7 @@
     },
     {
       "key": "BlessleyParty",
-      "value": "##nameBlessley;QUERIDO!##fx0; VOCÊ ARRUMOU UM EMPREGO!##fx0; ##newbox;Tem que registrar esse momento, né, Vlog Frog! ##voice1;##newbox;##nameVlog Frog;##cam1;OK! ##voice2;##sp3; ##fx1; ##fx1; ##fx1; ##fx1; ##fx1; ##fx1; ##fx1;"
+      "value": "##nameBlessley;DOCINHO!##fx0; VOCÊ ARRUMOU UM EMPREGO!##fx0; ##newbox;Tem que registrar esse momento, né, Vlog Frog! ##voice1;##newbox;##nameVlog Frog;##cam1;OK! ##voice2;##sp3; ##fx1; ##fx1; ##fx1; ##fx1; ##fx1; ##fx1; ##fx1;"
     },
     {
       "key": "VlogFrogParty",
@@ -86,7 +86,7 @@
     },
     {
       "key": "TravisParty",
-      "value": "##nameTravis;##fx0;Surpresa! ##newbox;Quando você for um grande figurão dos negócios, não esqueça o fogo no seu coração que é o vôlei. ##newbox;Afinal, você é o campeão."
+      "value": "##nameTravis;##fx0;Surpresa! ##newbox;Quando você for uma estrela dos negócios, não esqueça o fogo no seu coração que é o vôlei. ##newbox;Afinal, o troféu é seu."
     },
     {
       "key": "TrixieParty",
@@ -98,7 +98,7 @@
     },
     {
       "key": "MaiParty",
-      "value": "##nameMai;Ei, ei, ei! ##newbox;Finalmente a gente consegue conversar. ##newbox;Ver você andando por aí sendo um amigo tão bom para todo mundo. ##newbox;É INSPIRADOR! ##newbox;Você é o mais legal."
+      "value": "##nameMai;Ei, ei, ei! ##newbox;Finalmente a gente consegue conversar. ##newbox;Ver você andando por aí sendo uma companhia tão boa para todo mundo. ##newbox;É INSPIRADOR! ##newbox;Você é demais."
     },
     {
       "key": "GunterParty",
@@ -126,11 +126,11 @@
     },
     {
       "key": "StijnParty",
-      "value": "##nameStijn;Ei, garoto. ##newbox;Arrumou um emprego, é? ##newbox;Você está crescendo rápido. ##newbox;Não esqueça de tirar um momento para absorver tudo isso, tá?"
+      "value": "##nameStijn;Ei, criança. ##newbox;Arrumou um emprego, é? ##newbox;Você está crescendo rápido. ##newbox;Não esqueça de tirar um momento para absorver tudo isso, tá?"
     },
     {
       "key": "MelissaParty",
-      "value": "##nameMelissa;Olha só você! ##newbox;Um figurão dos negócios. ##newbox;Ouvi dizer que você é amigo profissional. ##newbox;Parece o trabalho perfeito para você."
+      "value": "##nameMelissa;Olha só você! ##newbox;Uma estrela dos negócios. ##newbox;Ouvi dizer que você é amigo profissional. ##newbox;Parece o trabalho perfeito para você."
     },
     {
       "key": "FischerParty",
@@ -138,7 +138,7 @@
     },
     {
       "key": "FrogKingParty",
-      "value": "##nameFrog King;Bem-vindo à equipe. ##newbox;Com um pouco de esforço, você pode virar o funcionário do mês."
+      "value": "##nameFrog King;Boas-vindas à equipe. ##newbox;Com um pouco de esforço, o título de funcionário do mês pode ser seu."
     },
     {
       "key": "PoppyParty",
@@ -146,11 +146,11 @@
     },
     {
       "key": "PaulParty",
-      "value": "##namePaul;Parabéns, parabéns. ##newbox;Você me impressiona, garoto."
+      "value": "##namePaul;Parabéns, parabéns. ##newbox;Você me impressiona, viu?"
     },
     {
       "key": "FrogtectiveParty",
-      "value": "##nameFrogtective;Parece que a Pepper mandou você para casa só para te surpreender com esta festa enorme. ##newbox;Ela sabia que você estava contratado desde o começo. ##newbox;Caso encerrado!"
+      "value": "##nameFrogtective;Parece que a Pepper mandou você para casa só para te surpreender com esta festa enorme. ##newbox;Ela sabia desde o começo que a vaga era sua. ##newbox;Caso encerrado!"
     },
     {
       "key": "MataParty",
